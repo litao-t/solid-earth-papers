@@ -52,6 +52,187 @@ const publicationModes = {
 
 const reports = [
   {
+    "id": "geophysical-research-letters-53-23",
+    "date": "2026-11-30",
+    "journal": "Geophysical Research Letters",
+    "issue": "Volume 53, Issue 23",
+    "issueDate": "2026-12-16",
+    "source": "",
+    "articles": [
+      {
+        "title": "Better Together: Combining EMIT Spectroscopy With Traditional Geologic Mapping",
+        "doi": "10.1029/2026gl122413",
+        "authors": "M. L. Myers, Z. M. Cleghorn, C. A. DeMarais, R. Valli, A. K. Schweiger",
+        "abstract": "Data collected from NASA's Earth Surface Mineral Dust Source Investigation (EMIT) provides one of the first opportunities to use imaging spectroscopy to map geologic units from space. Based on the hypothesis that there exist predictable linkages between geochemical characteristics of the bedrock geology and the spectra of the land surface, we used EMIT imagery coupled with the geologic map of the McDermitt Caldera, NV, to train partial least squares discriminant analysis models for differentiating geologic units. Model validation showed mixed but consistent outcomes, with some units predicted with up to ∼90% accuracy. Consolidating geologic units based on their chemical compositions and textural similarities helped increase classification accuracy overall, but some units remained poorly predicted. When available, we found remarkable improvement of poorly predicted units through the inclusion of vegetation spectra that were originally omitted. This suggests that reflectance spectra of vegetation are influenced by the unique chemical composition of subsurface bedrock.",
+        "keyPoints": [
+          "We used data from the EMIT imaging spectrometer on the International Space Station and partial least squares discriminant analysis to differentiate geologic units",
+          "Using surface reflectance data from EMIT we are able to predict most geologic units with moderate to high accuracy",
+          "We found that adding vegetation spectra rather than filtering them out improved our ability to predict geologic units"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl122413",
+        "journal": "Geophysical Research Letters",
+        "region": "McDermitt Caldera, Nevada",
+        "method": "Imaging spectroscopy; partial least squares discriminant analysis",
+        "onlineDate": "2026-11-25",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL122413",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Reduced Elastic Anisotropy of New Hydrous MgSiO <sub>4</sub> H <sub>2</sub> Polymorphs in the Lower Mantle",
+        "doi": "10.1029/2026gl125318",
+        "authors": "Jiajun Jiang, Taku Tsuchiya",
+        "abstract": "Phase H (MgSiO 4 H 2 ) is a dense hydrous magnesium silicate that may carry water into the deep mantle and influence seismic heterogeneity in subducted slabs. Recent studies identified two new MgSiO 4 H 2 polymorphs, α‐ and β‐MgSiO 4 H 2 , as promising structures for phase H, yet their elastic properties remain unknown. Here, we calculate their elastic properties using first‐principles methods. α‐MgSiO 4 H 2 exhibits seismic velocities comparable to those of the initially proposed P 2/ m structure, whereas β‐MgSiO 4 H 2 is distinctly slower, especially for shear waves. Dehydration of α‐ and potentially metastable β‐MgSiO 4 H 2 may cause abrupt velocity jumps that may contribute to mid‐lower‐mantle seismic discontinuities. Both new polymorphs are substantially less anisotropic than P 2/ m ‐MgSiO 4 H 2 , with reductions up to ∼50%, while remaining more anisotropic than most major lower‐mantle minerals. These results call for re‐examining the seismological role of phase H in light of the elasticity of the new polymorphs rather than the exceptionally anisotropic P 2/ m model.",
+        "keyPoints": [
+          "We investigate the elastic properties of newly recognized α‐ and β‐MgSiO4H2 polymorphs using first‐principles calculations",
+          "α‐ and β‐MgSiO4H2 are up to ∼50% less anisotropic than P2/m phase H, yet remain more anisotropic than most lower mantle minerals",
+          "Dehydration of α‐ and β‐MgSiO4H2 may produce detectable velocity jumps and contribute to mid‐lower mantle seismic anomalies"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl125318",
+        "journal": "Geophysical Research Letters",
+        "region": "Lower mantle",
+        "method": "First-principles calculations",
+        "onlineDate": "2026-11-25",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL125318",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "From Flow to Fabric: Finite Strain and Fabric Development in the Earth's Inner Core Driven by Anisotropic Thermal Conductivity of Iron Crystals",
+        "doi": "10.1029/2026gl124452",
+        "authors": "Prajna Paramita Das, Daniel Frost, Bruce Buffett",
+        "abstract": "Earth's inner core is seismically anisotropic with the fast axis aligned with the rotation vector. This property is attributed to crystallographic preferred orientation (CPO) of iron crystals. We previously showed that anisotropic thermal conductivity of iron crystals can generate large‐scale flow within the inner core through thermally driven buoyancy. Here, we quantify the finite strain induced by this flow and whether the deformation can explain observed seismic anisotropy. We model flow using the geodynamic code ASPECT and quantify the accumulated deformation using Lagrangian tracer particles. We relate finite strain to CPO development for iron aggregates with a viscoplastic self‐consistent formulation and find that the large‐scale flow can produce key features of the observed seismic anisotropy. However, thermal stratification in the inner core suppresses radial flow and significantly reduces strain accumulation. This suggests that CPO would form earlier in inner core evolution when stratification was weaker.",
+        "keyPoints": [
+          "Anisotropic thermal conductivity of iron crystals can drive large‐scale inner core flow",
+          "Finite strain from this flow produces iron crystal alignment, consistent with cylindrical inner core anisotropy",
+          "Thermal stratification suppresses strain accumulation, limiting late‐stage development of inner core anisotropy"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl124452",
+        "journal": "Geophysical Research Letters",
+        "region": "Earth’s inner core",
+        "method": "Geodynamic modeling; crystal fabric modeling",
+        "onlineDate": "2026-11-26",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL124452",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Crustal Modification Consistent With Slab‐Tearing Propagation Beneath the Sumatran Forearc",
+        "doi": "10.1029/2026gl124434",
+        "authors": "Yinglin Wang, Youqiang Yu, Jiaji Xi, Karyono Karyono, Muzli Muzli, Frederik Tilmann, Hongfeng Yang, Stephen S. Gao, Kelly H. Liu",
+        "abstract": "Understanding forearc crustal structure in oceanic subduction zones is essential for evaluating how inherited incoming‐plate heterogeneity modulates slab geometry, fluid transport, and seismic behavior. Here, we present 13 receiver‐function estimates of slab Moho depth and V p / V s ratio from 20 broadband stations across the Sumatran forearc islands. The receiver functions image paired negative and positive conversions interpreted as arising from the upper boundary of the subducted hydrated oceanic crust and the slab Moho, respectively. Slab Moho depths vary from 28 to 35 km, and the slab crustal layer averages ∼9.5 km thick. A localized maximum in slab‐Moho depth, stronger slab‐interface conversions, elevated V p / V s ratios, and reduced shallow seismicity occur near the Investigator Fracture Zone. Integrated with previous geophysical and petrological constraints, these observations suggest fluid‐assisted crustal modification associated with possible slab‐tearing propagation and may mark a distinct forearc segment.",
+        "keyPoints": [
+          "Receiver functions image a thick subducting oceanic crust beneath the Sumatran forearc",
+          "Along‐strike slab geometry and forearc properties are consistent with possible slab tearing along the Investigator Fracture Zone",
+          "High Vp/Vs ratios and reduced shallow seismicity suggest fluid‐assisted forearc weakening near the fracture zone"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl124434",
+        "journal": "Geophysical Research Letters",
+        "region": "Sumatran forearc",
+        "method": "Receiver functions",
+        "onlineDate": "2026-11-27",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL124434",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Vadose Zone Storage and Hydraulic Transmission Govern Groundwater Drought Propagation",
+        "doi": "10.1029/2026gl126423",
+        "authors": "Haochen Yuan, Xiuyu Liang, Jianli Chen, Chengyan Wen, Yunqiu Zhou, Chunmiao Zheng",
+        "abstract": "Groundwater drought is characterized by prolonged persistence and delayed recovery, reflecting slow propagation of meteorological drought through the subsurface. However, the mechanisms governing this propagation remain poorly understood. A coupled unsaturated‐saturated flow model is developed to show that groundwater drought propagation is governed by a vadose zone storage and transmission trade‐off. A thicker vadose zone increases drought duration, severity, recovery time, and propagation time, whereas higher conductivity shortens drought persistence, promotes more frequent events, and accelerates signal transmission. A dry rainfall regime amplifies drought persistence and delays recovery, while a humid climate produces more frequent but shorter drought events and propagation time. Soil type further modulates these controls through differences in water retention and transmission. Under strong vadose zone filtering, event‐scale correspondence between meteorological and groundwater droughts progressively weakens, leading to groundwater drought decoupling. These physically derived relationships are supported by observations from 132 U.S. basins.",
+        "keyPoints": [
+          "Storage and hydraulic transmission exert opposing controls on groundwater drought persistence and propagation",
+          "Strong vadose zone filtering can shift groundwater drought from delayed transmission toward event‐scale decoupling",
+          "Dry climates strengthen subsurface memory, producing fewer but longer‐lasting groundwater droughts"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl126423",
+        "journal": "Geophysical Research Letters",
+        "region": "United States",
+        "method": "Coupled unsaturated-saturated flow modeling",
+        "onlineDate": "2026-11-27",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL126423",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
+        "doi": "10.1029/2025gl120784",
+        "authors": "Ian Delaney, Samuel Toucanne, Julia Wellner, Irina Overeem, Marjolein Gevers, Brahimsamba Bomou, J. Paul Liu, Ethan Pierce, Brandee Carlson, Loïc Biderbost, Faye Perchanok, Jules Bredon, Kristian K. Kjeldsen, Samuel L. Jaccard",
+        "abstract": "The Greenland Ice Sheet (GrIS) supplies significant sediment to marine environments, but its controls remain unclear. Sediment delivery can reflect climate‐sensitive glacier dynamics and melt, yet may also be dominated by episodic events including glacial lake outburst floods. Sediment cores from two Greenland fjords show event layers that we interpret as flood‐related deposits that could account for up to 20% or 39% of total sediment mass accumulated in the fjords over the studied decades. Sediment characteristics show a proximal–distal gradient in sedimentation and sorting away from the glacier. Individual events can export sediment volumes that may exceed typical annual catchment‐scale erosion rates. These coarse layers are recognized in proximal fjord basins, whereas the finer fraction may be transported more distally where they become indistinguishable from background sedimentation. Thus, GrIS sediment export responds to both climatic forcing and sporadic high‐magnitude floods, which may themselves arise from second‐order effects of climate.",
+        "keyPoints": [
+          "Low‐density turbidity currents in Greenland Ice Sheet fjords are interpreted as records of flood events",
+          "Floods may account for up to 20% or 39% of the sediment export from two Greenland marine‐terminating glacier fjords",
+          "Sediment export responds to climate‐driven melt and lake‐drainage floods, which may individually exceed annual export"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2025gl120784",
+        "journal": "Geophysical Research Letters",
+        "region": "Disko Bay, Greenland",
+        "method": "Sediment core analysis",
+        "onlineDate": "2026-11-28",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025GL120784",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Semi‐Automated Detection of Dynamically Triggered Coupling Changes: New Insights From Southern Cascadia",
+        "doi": "10.1029/2026gl124650",
+        "authors": "Angikar Roy, Noel M. Jackson",
+        "abstract": "We present a semi‐automated method to detect step‐like changes in velocity at GNSS stations coincident with the times of regional earthquakes and apply it to southern Cascadia. Inversions of surface velocity changes reveal dynamically triggered coupling changes on the plate interface in patches that appear to be independent of the locations and focal mechanisms of the triggering earthquakes. Our method reproduces the two earlier detections of this newly recognized phenomenon (Materna et al., 2019, https://doi.org/10.1029/2019gl084395 ) and finds four additional examples. Unlike typical transient deformations that decay over time, these step‐like velocity changes endure for years with no visible temporal decay. Deepening the mystery, our inversions show an additional offshore coupling change patch that is present in some, but not all, of the coupling change events. We propose that dynamic stressing may allow transient flow of pore fluids between different regions of the plate interface, altering the coupling state.",
+        "keyPoints": [
+          "Abrupt shifts in GNSS velocity reveal temporal changes in fault coupling, potentially mediated by dynamic shaking from regional earthquakes",
+          "Fault coupling is not constant during the interseismic period and models require updates to improve earthquake hazard assessments",
+          "A semi‐automated detection method enables rapid identification and measurement of coupling changes, applicable to any tectonic setting"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl124650",
+        "journal": "Geophysical Research Letters",
+        "region": "Southern Cascadia",
+        "method": "GNSS; fault coupling inversion",
+        "onlineDate": "2026-11-28",
+        "volume": "53",
+        "issueNumber": "23",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL124650",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geodesy-crustal-deformation",
+          "seismology-earthquakes"
+        ]
+      }
+    ]
+  },
+  {
     "id": "proceedings-of-the-national-academy-of-sciences-of-the-united-states-of-america-123-49",
     "date": "2026-11-23",
     "journal": "Proceedings of the National Academy of Sciences of the United States of America",
@@ -85,8 +266,692 @@ const reports = [
     ]
   },
   {
+    "id": "proceedings-of-the-national-academy-of-sciences-of-the-united-states-of-america-123-48",
+    "date": "2026-11-30",
+    "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+    "issue": "Volume 123, Issue 48",
+    "issueDate": "2026-12-01",
+    "source": "",
+    "articles": [
+      {
+        "title": "Conditions for runaway ruptures during reservoir operations: Magnitude–frequency distribution implications and application to Groningen",
+        "doi": "10.1073/pnas.2625955123",
+        "authors": "Qian Shi, Alexis Sáez, Linxuan Li, Kyungjae Im, Stephen Bourne, Jan van Elk, Jean-Philippe Avouac",
+        "abstract": "We present a theoretical analysis of an induced seismic rupture propagating from a gas reservoir into the underburden. We use linear elastic fracture mechanics to determine the conditions for self-arrested or runaway ruptures. We derive a phase diagram in which the model parameters (the reservoir thickness, the reservoir pressure depletion, background stress, and fracture energy) are combined into two dimensionless parameters. We apply the analysis to the seismicity induced by gas extraction from the Groningen gas field, where earthquakes have remained confined to the close vicinity of the reservoir. We invert the observations for the model parameters. They indicate subcritical initial stress on the underburden faults, meaning that runaway ruptures are possible in principle, but the conditions required for such events to have happened were most likely not met in reality. The model reproduces the spatial and temporal patterns of observed maximum earthquake magnitudes, and the significant deficit of M > 3.0 events compared to the expectation from the Gutenberg–Richter relationship. This tapering implies that the expected maximum magnitude is nearly insensitive to the total number of induced earthquakes and strongly controlled by the reservoir thickness and pressure depletion. Because the forecast is probabilistic and accounts for uncertainties in the model parameters, it does not exclude runaway ruptures; but such events are found to be unlikely. The model offers an operational framework to forecast earthquake magnitudes by constraining the physical model with measurable parameters.",
+        "keyPoints": [
+          "Fracture-mechanics analysis constrained by Groningen seismicity reproduces maximum-magnitude patterns and the deficit of M > 3 events, indicating that runaway-rupture conditions were probably not met.",
+          "Expected maximum magnitude depends strongly on reservoir thickness and pressure depletion rather than earthquake count; the probabilistic framework forecasts magnitudes while retaining a low probability of runaway rupture."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1073/pnas.2625955123",
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "region": "Groningen gas field, Netherlands",
+        "method": "Linear elastic fracture mechanics; probabilistic parameter inversion",
+        "onlineDate": "2026-11-23",
+        "volume": "123",
+        "issueNumber": "48",
+        "pdfLink": "https://www.pnas.org/doi/pdf/10.1073/pnas.2625955123",
+        "pdfLinkSource": "publisher-pattern",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Breakdown of the classical rupture theory and earthquake propagation in the “forbidden” super-Rayleigh range",
+        "doi": "10.1073/pnas.2631141123",
+        "authors": "Anna Pomyalov, Fabian Barras, Eran Bouchbinder",
+        "abstract": "Earthquakes propagating faster than the shear wave-speed are commonly thought to undergo a supershear transition upon which they discontinuously jump from the sub-Rayleigh regime to the supershear one. The super-Rayleigh regime, i.e., the range of propagation speeds between the Rayleigh and shear wave-speeds, is regarded as “forbidden” by the two-dimensional classical rupture theory. Here, we revisit the assumptions underlying the classical theory and develop a rupture theory that takes into account the dependence of the fault strength (frictional resistance) on the slip rate. The theory quantitatively agrees with numerical simulations nearly up to the Rayleigh wave-speed. Yet, very close to the latter, numerical rupture solutions change their character due to frictional rate nonlinearity, involving rate-strengthening friction, and rupture continuously propagates through the “forbidden” super-Rayleigh range into the supershear regime, without a sharp supershear transition. These results demonstrate that frictional rate dependence, generically observed in experiments, can have profound implications for fast earthquake propagation.",
+        "keyPoints": [
+          "Rupture theory and numerical simulations show that nonlinear slip-rate-dependent friction can allow continuous propagation through the super-Rayleigh range into supershear speeds.",
+          "Experimentally common rate dependence can therefore alter fast earthquake propagation without the abrupt supershear transition required by classical two-dimensional rupture theory."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1073/pnas.2631141123",
+        "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+        "region": "",
+        "method": "Rupture theory; numerical simulations",
+        "onlineDate": "2026-11-25",
+        "volume": "123",
+        "issueNumber": "48",
+        "pdfLink": "https://www.pnas.org/doi/pdf/10.1073/pnas.2631141123",
+        "pdfLinkSource": "publisher-pattern",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "journal-of-geophysical-research-solid-earth-131-12",
+    "date": "2026-11-30",
+    "journal": "Journal of Geophysical Research: Solid Earth",
+    "issue": "Volume 131, Issue 12",
+    "issueDate": "2026-12-01",
+    "source": "",
+    "articles": [
+      {
+        "title": "Rheological Controls on Vertical Slab Tear Evolution and Its Transient Surface Response",
+        "doi": "10.1029/2026jb034831",
+        "authors": "Karli Stevenson, Russell Pysklywec, Xiaowen Liu, Ömer Bodur, Oğuz Göğüş",
+        "abstract": "Vertical slab tearing is an inherent yet poorly constrained process in subduction dynamics, with significant implications for mantle circulation, surface topography, and magmatism. Here, we investigate how variations in mantle rheology modulate the initiation, widening, and surface expression of vertical slab tearing using 49 three‐dimensional numerical experiments conducted with ASPECT. Our models are configured after the Aegean–Cyprus subduction system, where a vertical tear has been linked to transient surface uplift and heating in western Anatolia between 15.9 and 8.9 Ma. By systematically varying a linear scaling factor for the viscosities of the continental mantle lithosphere (CML), sublithospheric mantle (SLM), and oceanic mantle lithosphere, we isolate the influence of rheology on tear dynamics and its surface expressions. Decreased viscosities promote earlier tear initiation and faster widening, with SLM viscosity exerting a stronger control than CML viscosity on tear timing and peak mantle flow velocities through the vertical tear. All models exhibit a transient pulse of rapid toroidal flow following rupture, typically lasting 5–6 Myr, with peak velocities ranging from approximately 35–60 cm/yr depending on SLM rheology. Dynamic surface uplift caused by flow through the tear ranges from 60 to 500 m, with maximum uplift lagging peak mantle velocity. Post‐tear temperature increases at lithospheric depths are up to 180 K, with heating strongly influenced by CML viscosity. The results demonstrate that mantle rheology significantly modulates vertical tear widening and the timing and extent of tear‐induced surface signals, and have important implications for interpreting slab tear signatures in natural subduction systems.",
+        "keyPoints": [
+          "Mantle rheology controls rate of vertical slab tearing, flow velocities through the tear, extent of uplift, and increases in temperature",
+          "Vertical tears drive a mantle flow pulse lasting 5–6 Myr, with peak velocities of 35–60 cm/yr, driving dynamic uplift that lags peak flow",
+          "Post‐tear lithospheric temperature increases of up to 180 K are most strongly controlled by continental mantle lithosphere viscosity"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034831",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Aegean–Cyprus subduction system",
+        "method": "Three-dimensional geodynamic modeling",
+        "onlineDate": "2026-11-25",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034831",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Effects of Surface Skin Formation on Thermal Radiation From Lava Domes Based on a Viscoplastic Model",
+        "doi": "10.1029/2026jb034721",
+        "authors": "Takafumi Maruishi, Tomofumi Kozono, Hiroyuki A. Shimizu",
+        "abstract": "Radiant energy density, defined as radiated heat energy per unit erupted volume, is widely used to estimate erupted volume from thermal observations of lava domes, but its marked decrease with silica content remains poorly understood. Conventional radiation models assume vertically uniform temperatures and steady thermal conditions, yet cannot explain the observed low radiant energy density, indicating that transient surface cooling must be considered. Air cooling forms a cooled thermal boundary layer at the upper lava surface, referred to here as a surface skin, while the interior remains hot. We develop a shallow‐layer model that couples unsteady surface‐skin growth with viscoplastic spreading and computes radiative heat flux across ranges of silica content and thermal conductivity. The model identifies two regimes: high thermal conductivity, in which conduction homogenizes temperature across the dome thickness, and low thermal conductivity, in which cooling remains confined to the thin surface skin. In the low‐conductivity regime, total radiative heat loss is primarily controlled by radiating surface area. Silica‐rich lava has greater yield strength and spreads over a smaller area, resulting in lower radiant energy density. Timescale comparisons indicate that natural lava domes typically fall within the low‐conductivity regime, and the observed decrease in radiant energy density for silica‐rich lava aligns with model predictions. These results demonstrate that accounting for surface‐skin formation and yield‐strength‐governed spreading is essential for estimating lava volume from thermal observations.",
+        "keyPoints": [
+          "We develop a viscoplastic model for lava dome radiation that incorporates air‐cooled surface skin formation",
+          "The model explains why thermal radiation decreases with increasing silica content",
+          "These results improve erupted volume estimates from observations of radiated thermal energy for lava domes"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034721",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "",
+        "method": "Viscoplastic lava-dome modeling",
+        "onlineDate": "2026-11-26",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034721",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "volcanology-magmatism-geothermal",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Revealing a Doublet Moho Beneath the Songliao Basin Using a Physics‐Guided Deep Learning Approach for Passive Seismic Body Wave Detection",
+        "doi": "10.1029/2025jb033690",
+        "authors": "Xin Fang, Zhongyuan Jin, Meiwen Chen",
+        "abstract": "Resolving the deep crustal architecture of the Songliao Basin is critical for understanding the mechanisms of Mesozoic lithospheric thinning, yet traditional seismic methods often fail to resolve fine‐scale structures like the Moho due to sediment reverberations or limited coverage. To overcome these limitations, we introduce SeisDualNet, a novel dual‐input deep learning framework designed to extract weak body‐wave signals from surface‐wave‐dominated passive seismic noise. By employing a physics‐guided training strategy with Hybrid data sets, the model mitigates the scarcity of high‐quality labels and improves body‐wave classification performance on field data. Applying SeisDualNet to 14.9 days of passive data from the Songke‐2 well site successfully yielded a high‐resolution deep reflection profile extending to 16 s two‐way travel time. The fidelity of this imaging method is ultimately highlighted by its revelation of a distinct “Doublet Moho” structure—two coherent reflectors at 10.5 and 11.4 s two‐way travel time which are otherwise obscured in conventional brute‐force stacks. We interpret this feature as a 3‐km‐thick Crust‐Mantle Transition Zone that may be related to magmatic underplating associated with the Cretaceous extension driven by the Paleo‐Pacific Plate rollback. This result demonstrates that our deep learning‐enhanced workflow provides a reliable, cost‐effective pathway for uncovering complex lithospheric modifications.",
+        "keyPoints": [
+          "SeisDualNet enables passive‐source deep seismic reflection imaging by selecting body‐wave‐dominated segments from ambient noise",
+          "A distinct Doublet Moho is imaged near the Songke‐2 well site, defining an interpreted ∼3‐km‐thick CMTZ",
+          "The inferred CMTZ is consistent with lower‐crustal modification related to Mesozoic magmatic underplating"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2025jb033690",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Songliao Basin, China",
+        "method": "Deep learning; passive seismic reflection",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2025JB033690",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Multitechnique Deep Seismic Imaging of the Petit‐Spot Volcanoes Province in the Japan Trench Area From Wide‐Angle OBS Data",
+        "doi": "10.1029/2026jb034281",
+        "authors": "Andrzej Górszczyk, Yousef Amirzadeh, Gou Fujie, Serge Sambolian",
+        "abstract": "Petit‐spot volcanoes form on top of bending oceanic lithosphere near subduction trenches and provide a window into melt migration and crustal‐scale deformation in intraplate settings. Despite extensive geological and geochemical studies, the deep‐crustal structures associated with petit‐spot formation remain poorly constrained. In this study, we leverage a multi‐technique seismic imaging analysis of dense wide‐angle ocean‐bottom seismometer data acquired in the outer‐rise region of the Japan Trench. Our workflow is designed to make comprehensive use of the seismic information recorded in wide‐angle data set. It integrates first‐arrival traveltime tomography, followed by full‐waveform inversion to produce a high‐resolution P‐wave velocity model of the crust and upper mantle. The velocity model is further validated and interpreted using reverse‐time migration and kinematic migration, which provide complementary reflectivity images and structural constraints. The resulting models resolve the sedimentary cover, oceanic crust, Moho discontinuity, and the uppermost mantle. In addition, we identify several faults and fault‐zone structures extending from the seafloor or abyssal hill morphology down to the Moho and below. The strong agreement among velocity anomalies, reflectivity images, and migrated reflector geometries indicates that some of these structures represent preexisting lithosphere‐scale pseudofault system associated with fossilized propagating‐spreading ridge. These structures may have provided mechanically weak pathways for fluid and magma migration, with plate‐bending–related extensional stresses potentially enhancing their permeability and facilitating petit‐spot volcanism.",
+        "keyPoints": [
+          "Joint traveltime tomography and full‐waveform inversion of dense ocean‐bottom seismometer data resolve crust and upper mantle velocity structure",
+          "Reverse‐time migration and kinematic migration validate Moho depth and image deep fault‐related reflectivity",
+          "Lithosphere‐scale faulting beneath the outer‐rise region might act as a conduit for magma ascent related to petit‐spot volcanism"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034281",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Japan Trench outer rise",
+        "method": "Ocean-bottom seismology; full-waveform inversion; migration",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034281",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "volcanology-magmatism-geothermal",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Microstructural Evolution of San Carlos Olivine Aggregates Deformed to High Strain in Torsion",
+        "doi": "10.1029/2026jb034417",
+        "authors": "Cameron D. Meyers, David L. Kohlstedt",
+        "abstract": "Detailed microstructural analyses of olivine aggregates experimentally deformed to large strains at high temperature provide a high‐resolution view of deformation‐induced microstructural evolution across ranges of stress and strain. Data were collected from evacuated hot‐pressed, nearly pore‐free San Carlos olivine aggregates deformed in torsion at 1,250°C under a confining pressure of 300 MPa in a gas‐medium apparatus. The resulting evolution of grain size, grain‐shape preferred orientation (shape preferred orientation), and crystallographic preferred orientation (CPO) were analyzed with electron backscattered diffraction mapping. A grain‐size piezometer was determined using the radial stress gradient that results during torsional deformation of cylindrical samples. Stress is smallest and grains are largest at the axial center, while stress is largest and grains are smallest at the outer radius, reflecting the piezometric relationship between grain size and stress resulting from dynamic recrystallization. Grain sizes in deformed samples are significantly smaller than predicted by published recrystallized grain‐size piezometers but instead correspond well with published subgrain‐size piezometers. After high‐strain deformation, subgrain size is similar to grain size, indicating that recrystallization by subgrain rotation controls grain size in our experiments. The evolution of CPO with increasing strain along the radius was quantified using standard measures of fabric strength and eigenvalue analyses. Initially, fabric evolution is protracted and complex. However, at an equivalent strain of ∼2 (shear strain of ∼3.5), the fabric geometry transitions to distinctly A‐type, which strengthens with increasing strain. This protracted CPO evolution reflects the competition among different dislocation slip systems. Therefore, these data provide a benchmark for micromechanical models of the physics of CPO evolution.",
+        "keyPoints": [
+          "High strain torsion experiments on olivine aggregates were conducted to investigate microstructural evolution during deformation",
+          "A grain‐size piezometer was determined using the radial stress gradient that results during torsional deformation of cylindrical samples",
+          "The evolution of crystallographic preferred orientation with increasing strain was quantified from tangential and radial sections"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034417",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "",
+        "method": "High-temperature torsion experiments; electron backscatter diffraction",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034417",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Controls on the Tectonic Evolution of the Early Earth: 1. Composite Rheology",
+        "doi": "10.1029/2026jb034559",
+        "authors": "Charitra Jain, Stephan V. Sobolev",
+        "abstract": "In this study, the influence of three different rheological setups on the dynamics of early Earth is investigated using 2D global compressible convection models. In the first setup, viscous deformation includes only diffusion creep. In the second setup, deformation in the upper mantle is accommodated by composite rheology, which is a combination of diffusion creep and dislocation creep. In the third setup, based on classical modeling studies, a composite proxy rheology is prescribed using dislocation creep at a constant strain rate devised to stabilize and speed up computations. Irrespective of the rheology considered, all models exhibit a fluctuating mobile‐lid regime with plume‐induced lithospheric subduction for the initial 200–300 Myr. Afterward, they transition to a ridge‐only regime featuring short (from several Myr to a few tens of Myr) episodes of high mobility, sometimes with global resurfacing events. When dislocation creep is included, models have higher surface mobility, experience longer and more frequent resurfacing events, produce more continental crust, and are more efficient at planetary cooling when compared with diffusion creep only models. Models that combine diffusion creep with either a dislocation creep or a dislocation creep proxy yield similar long‐term thermochemical planetary evolution and continental crust production. At the same time, composite proxy rheology models are computationally less expensive and less prone to producing over‐thickened oceanic crust in 2D geometry, and are therefore a reasonable approximation for composite rheology in large‐scale global models.",
+        "keyPoints": [
+          "Composite rheology leads to more efficient planetary cooling, higher surface mobility, and higher continental crust production",
+          "Rapid crustal growth and recycling in Hadean and early Archean during periods of mobile‐lid regime associated with plume‐induced subduction",
+          "Dislocation creep proxy assuming constant strain rate speeds up computations and avoids producing over‐thickened oceanic crust in 2D models"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034559",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Early Earth",
+        "method": "Two-dimensional mantle convection modeling",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034559",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Controls on the Tectonic Evolution of the Early Earth: 2. Contrasted Effects of Water",
+        "doi": "10.1029/2026jb034564",
+        "authors": "Charitra Jain, Stephan V. Sobolev",
+        "abstract": "Many aspects of solid Earth's evolution such as crustal growth, tectonic regime and the onset of plate tectonics remain debated. Here, the influence of water on Earth's dynamics is investigated using 2D global compressible convection models. These models show a tectonic regime fluctuating between mobile‐lid, plutonic‐squishy‐lid and ridge‐only during the Hadean and early Archean, accompanied by rapid crustal growth and intensive crustal recycling. As the water budget of the mantle and the surface remains poorly constrained, different ingassed values of water are tested, which show a strong correlation with continental crust production. Upon incorporating water‐dependent density, these models showcase a significant drop in surface mobility and are less efficient at planetary cooling. This happens due to an excess of water in the oceanic crust, which makes it buoyant and less prone to subduction. Once the surface rocks are partially saturated to better fit the petrological constraints and the viscosity of rocks is reduced in the presence of water, subduction becomes active and a fluctuating tectonic regime is observed again. Models initialized with the effective frictional strength of 0.1 and a partial saturation of surface rocks reproduce the Nb/U and Ce/Pb measurements from new geochemical data obtained from 3.2 Ga old melt inclusions in olivines from komatiites. Finally, the reduction in effective friction of the oceanic lithosphere during the mid‐Archean, resembling the lubrication effect of continental sediments, helps to stabilize the mobile‐lid regime, thereby indicating a transition to plate tectonics.",
+        "keyPoints": [
+          "Decreasing density of water‐bearing rocks promotes oceanic crustal buoyancy which tends to diminish subduction activity and surface mobility",
+          "Higher likelihood of mobile‐lid regime since the mid‐Archean owing to water‐induced viscosity reduction and increased sediment availability",
+          "Active, variable in time and space, crust production and recycling occurred in the Hadean and Eoarchean, explaining recent geochemical data"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034564",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Early Earth",
+        "method": "Two-dimensional mantle convection modeling",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034564",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Measuring the Strength of an Intraslab Fault (I): Seismicity‐Based Estimates for the 2003 M7.1 Miyagi Sequence",
+        "doi": "10.1029/2026jb034845",
+        "authors": "Lucile Costes, Blandine Gardonio, David Marsan",
+        "abstract": "While intraslab seismicity is abundant and offers critical insights into the mechanical state and internal processes of subduction zones, the triggering mechanisms and stress conditions of intraslab earthquakes remain poorly constrained. In this perspective, we analyze the aftershock sequence of the 26 May 2003 M7.1 Miyagi earthquake (∼70 km depth), which persisted until the present, to assess the stress state of the NE Japan slab. Located just down‐dip of the 2011 M w 9.1 Tohoku megathrust rupture, this sequence, because of its high aftershock productivity, provides a unique opportunity to examine the response of an intraslab fault to a large, well‐characterized stress perturbation, here provided by the M w 9.1 mainshock. In this paper, we focus on variations of seismicity rates both within the intraslab aftershock sequence and the above slip interface. We enhance the seismicity catalog using a Template Matching approach and present several graphical and statistical tools to evaluate the quality of the new detections and filter them. The seismicity rate, modeled using an Omori‐Utsu law, shows only a modest and short‐lived increase within the aftershock volume of the M7.1 earthquake after the Tohoku earthquake, in contrast to the strong and prolonged reactivation of the overlying plate interface. Our results provide new insights into the debate on the reactivation of intermediate‐depth seismicity by the Tohoku earthquake. Moreover, this minor intraslab reactivation suggests that the medium at this specific location may be strong, that is, may resist to relatively large stresses. The stress state and fault strength are further investigated in a companion paper.",
+        "keyPoints": [
+          "The temporal evolution of the 2003 M7.1 Miyagi aftershock sequence was analyzed in relation to the 2011 Mw 9.1 Tohoku earthquake",
+          "A template matching procedure was applied to complement the initial catalog, giving a particular attention to validate the new detections",
+          "Following the Mw 9.1 earthquake, only a modest and short‐lived increase in intraslab seismicity rate is observed, suggesting a strong fault"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034845",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Miyagi, Japan",
+        "method": "Template matching; seismicity-rate analysis",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034845",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Enhancement Flow for Ambient Noise Surface Waves and its Application to Unveil the Changbaishan Crustal Magmatic‐Hydrothermal Reservoirs",
+        "doi": "10.1029/2026jb034943",
+        "authors": "Deng Pan, Ji Gao, Haijiang Zhang",
+        "abstract": "Ambient noise analysis using short‐period seismic dense arrays often struggles to retrieve reliable long‐period (>20 s) Green's functions due to complex noise source distributions, limited low‐frequency instrument sensitivity, and limited observation duration. To mitigate these issues, we propose a hierarchical workflow that integrates station‐pair‐based processing with virtual shot gather (VSG)‐based spatial coherency enhancement. The station‐pair‐based processing stage includes data selection, denoising, and optimal stacking based on the temporal coherency of individual inter‐station noise cross‐correlation functions (NCFs), whereas the VSG‐based processing stage exploits the spatial consistency of surface waves to suppress incoherent noise via wavefield decomposition. By applying this workflow to a 1‐month seismic array data set across the Changbaishan volcanic field (CBVF) in northeast China, the signal‐to‐noise ratio of NCF can be effectively improved by a factor of 3–10 and the usable Rayleigh‐wave period can be successfully extended up to 22 s. Surface‐wave inversion using the dispersion measurements reveals a multi‐level magmatic‐hydrothermal system beneath Tianchi caldera, including a shallow hydrothermal reservoir that spatially overlaps the 2002–2005 unrest seismicity, a middle‐upper crustal magma reservoir at 4–14 km depth that likely serves as the thermal engine and has an estimated melt fraction of 8.1%–11.7%, and a possible magmatic conduit in the middle‐to‐lower crust. These results demonstrate that exploiting both temporal and spatial coherency of NCFs can improve ambient noise tomography of deep volcanic systems using short‐duration dense arrays.",
+        "keyPoints": [
+          "A hierarchical workflow is proposed for short‐duration dense arrays based on temporal and spatial coherency of ambient noise surface waves",
+          "The proposed flow can improve the signal to noise ratios of cross‐correlation functions by 3–10 times and extend the period up to 22 s",
+          "Application to two linear arrays at Tianchi reveals a multilevel magmatic‐hydrothermal system that may extend into the mid‐to‐lower crust"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb034943",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Changbaishan, China",
+        "method": "Ambient noise tomography",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB034943",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "volcanology-magmatism-geothermal"
+        ]
+      },
+      {
+        "title": "Mapping the Ivrea Geophysical Body Beneath the Western Alps Using Receiver Functions Analysis",
+        "doi": "10.1029/2026jb035072",
+        "authors": "J. M. Confal, S. Pondrelli, S. Salimbeni, N. Piana Agostinetti",
+        "abstract": "We use receiver function (RF) analysis of 66 teleseismic data sets to constrain the extent and anisotropic properties of the Ivrea Geophysical Body (IGB) beneath the Western Alps. The IGB is one of the most prominent examples of shallow mantle material within continental crust; however, its geometry, composition and tectonic significance remain the subject of debate, despite its well‐known positive gravity anomaly. Using teleseismic waves recorded from temporary and permanent seismic networks, we perform a RF analysis that indicates the presence of anisotropic mantle materials at shallow depth, associated with the IGB, in terms of P ‐to‐ s converted energy out of the radial plane. We characterize the anisotropic rock volumes solving an inverse problem using a Neighborhood Algorithm. The results show that 35 out of the 66 RF data sets, together with five additional stations from a previous study, display coherent anisotropic characteristics directly above but slightly larger than the high‐gravity anomaly and can be associated with the IGB. These stations exhibit strong anisotropy (∼15%) and a coherent fast‐axis pattern that systematically rotates from south to north, following the arcuate geometry of the Alpine trench. The depth distribution of the anisotropic interfaces constrains the IGB as a continuous lithospheric‐scale body approximately 170 km long, 30–50 km wide, and 20–45 km thick, with an upper boundary as shallow as 1 km depth. The whole body dips slightly toward the east. Seismic velocities and anisotropy suggest a predominantly mantle‐derived composition, consistent with a peridotitic protolith variably overprinted by serpentinite‐rich shear zones.",
+        "keyPoints": [
+          "Harmonic receiver functions (RFs) constrain the extent and anisotropic properties of the Ivrea Geophysical Body (IGB)",
+          "IGB shows a continuous, shallow mantle‐derived body with strong anisotropy and a coherent fast‐axis pattern",
+          "High‐frequency harmonic RFs resolve strong anisotropy at depths as shallow as 1 km"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb035072",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Western Alps",
+        "method": "Harmonic receiver functions",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB035072",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Pulsed Uplift and Southeastward Propagation of the Northeastern Tibetan Plateau During the Middle to Late Miocene",
+        "doi": "10.1029/2026jb035380",
+        "authors": "Bingshuai Li, Maodu Yan, Junling Pei, Weilin Zhang, Xiaomin Fang, Yi Chen, Jing Bao",
+        "abstract": "The Cenozoic evolution of the Altyn Tagh Fault (ATF) remains controversial, yet it is crucial for understanding the tectonic development of the Tibetan Plateau. Adjacent arcuate thrust belts preserve deformational records that can constrain the ATF's strike‐slip history. This study presents a detailed paleomagnetic rotation analysis of the Subei arcuate thrust belt, located along the eastern ATF, to elucidate its formation and refine the Cenozoic evolution of the ATF. We collected 1,454 drill‐core samples from Cenozoic sediments across three profiles: Wugequanzi (west), Tiejianggou (central) and Erdaoshui (southeast). Stepwise thermal demagnetization successfully isolated 890 characteristic remanent magnetization directions from 97 sites. These directions yielded positive fold and/or reversal tests, likely indicating primary magnetizations. Significant counterclockwise rotations of ∼60° occurred at Wugequanzi and Tiejianggou in the central‐western part of the belt during ∼15–9 Ma. In contrast, an insignificant rotation of ∼5° was detected at the Erdaoshui profile to the southeast. The rotational difference between the two halves of the belt is akin to its ∼60–70° geometric curvature, with a positive oroclinal test, supporting an oroclinal bending origin for the Subei arcuate belt during the mid‐late Miocene. This bending was most likely driven by rapid sinistral strike‐slip faulting along the ATF, with its sinistral shear transitioning from being concentrated along the fault to becoming distributed across the northeastern Tibetan Plateau. This phase of tectonic deformation was not only concentrated along the ATF but also prevalent throughout the northeastern Tibetan Plateau, supporting a model of pulsed growth with southeastward propagation during the mid‐late Miocene.",
+        "keyPoints": [
+          "The central‐western Subei arcuate thrust belt experienced significant counterclockwise rotations during mid‐late Miocene",
+          "Sinistral strike‐slip faulting along the Altyn Tagh Fault induced oroclinal bending of the Subei arcuate thrust belt during mid‐late Miocene",
+          "Tectonic deformation on the northeastern Tibetan Plateau has propagated southeastward since the middle Miocene"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb035380",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Northeastern Tibetan Plateau",
+        "method": "Paleomagnetic rotation analysis",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB035380",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Locating a Landslide at Ngauruhoe (New Zealand): Comparison of Seismic Amplitude‐Based Methods and Seismo‐Acoustic Arrival Times",
+        "doi": "10.1029/2026jb035602",
+        "authors": "L. M. Watson, O. D. Lamb",
+        "abstract": "Mass movements such as landslides, lahars, and pyroclastic density currents pose substantial hazards, but can be difficult to locate when they occur in remote regions with limited visibility and/or overnight. These flows generate seismic and acoustic signals that are characterized by emergent onsets, making the location of events challenging. Amplitude‐based seismic methods address this problem by using the spatial pattern of amplitudes across a network rather than relying on arrival‐time picks. Here, we analyzed a suspected landslide signal recorded at Ngauruhoe, New Zealand, on 21 March 2026 using two amplitude‐based methods, Amplitude Source Location and Seismic Amplitude Ratio Analysis, together with a third method based on differential arrival times between seismic and infrasound waves. This is the first time all three localization methods have been compared, and they all placed the source on the eastern flank of the volcano. The amplitude‐based methods can be applied through time to track the evolving seismic source and are computationally efficient enough for real‐time use. These results show that both seismic amplitude methods and differential seismic‐infrasound arrival‐time methods can provide rapid first‐order localization of emergent mass‐movement signals for operational monitoring.",
+        "keyPoints": [
+          "A suspected landslide was detected on the flank of Ngauruhoe volcano, New Zealand, by seismo‐acoustic sensors up to 20 km distance",
+          "Absolute and relative seismic amplitudes and differential arrival times between seismic and infrasound signals give similar locations",
+          "Amplitude‐based localization methods are sufficiently computationally efficient to be run in real‐time for operational monitoring"
+        ],
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026jb035602",
+        "journal": "Journal of Geophysical Research: Solid Earth",
+        "region": "Ngauruhoe, New Zealand",
+        "method": "Seismic amplitude localization; seismo-acoustic arrival times",
+        "onlineDate": "2026-11-27",
+        "volume": "131",
+        "issueNumber": "12",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026JB035602",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics",
+          "seismology-earthquakes",
+          "volcanology-magmatism-geothermal"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "communications-earth-environment-2026-11",
+    "date": "2026-11-30",
+    "journal": "Communications Earth & Environment",
+    "issue": "November 2026",
+    "issueDate": "2026-11-29",
+    "source": "",
+    "articles": [
+      {
+        "title": "Transitional calcite-aragonite stacking as a signature of hexagonal aragonite in biogenic and inorganic deposits",
+        "doi": "10.1038/s43247-026-04166-8",
+        "authors": "Péter Németh, Attila Demény, Péter Pekker, Aleksander Rečnik, Vesna Ribić, Pavel N. Gavryushkin, Maksim Banaev, Marco Bruno, Christoph Spötl, Michael Pettauer, Martin Dietzel, Levente Illés, Mihály Pósfai",
+        "abstract": "Aragonite abundantly crystallizes in marine and continental environments and occurs ubiquitously in biominerals, despite being metastable under ambient conditions. To resolve this apparent contradiction, we studied the crystal structure of aragonite that grew on calcite of biogenic (Berger Károly cave; Hungary) and inorganic (Sonnenberg; Italy and Erzberg; Austria) origin, in a range of natural settings and temperatures. Electron microscopy measurements show (001) stacking faults (SFs) in the first-grown aragonite. Structural modeling combined with theory-based optimization suggests that the crystal structure of this new type of SF can be explained by the presence of (0001) calcite-like layers within aragonite. Abundant (0001) calcite twins occur in the last-grown calcite, and hexarag, the hypothetical hexagonal polymorph of aragonite, was identified across the calcite twin interfaces. Oxygen isotope data indicate that both the Berger-Károly and Sonnenberg samples formed under non-equilibrium conditions, whereas the Erzberg aragonite formed near equilibrium, possibly explaining the defect-free structure. The presence of (001) SFs and (0001) calcite twins testifies to the formation of transitional calcite-aragonite structures, suggests the occurrence of a hexarag precursor phase, and provides new insights into the long-debated mechanism of metastable aragonite formation in dynamically evolving (bio)geologic environments.",
+        "keyPoints": [
+          "Electron microscopy and structural modeling reveal calcite-like stacking layers in early aragonite and hexagonal aragonite across calcite twin interfaces in natural deposits.",
+          "Transitional calcite–aragonite structures support a precursor pathway for metastable aragonite formation under evolving geological conditions."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04166-8",
+        "journal": "Communications Earth & Environment",
+        "region": "Berger Károly cave, Hungary; Sonnenberg, Italy; Erzberg, Austria",
+        "method": "Electron microscopy; structural modeling; oxygen isotope analysis",
+        "onlineDate": "2026-11-02",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Sedimentary controls on pyrite sulfur isotopes in euxinic settings",
+        "doi": "10.1038/s43247-026-04178-4",
+        "authors": "Virgil Pasquier, Itay Halevy, Johanna Marin-Carbonne, Clive Jones, Jennifer Houghton, Alexander V. Dubinin, Alexey Klyuvitkin, David A. Fike",
+        "abstract": "Pyrite is widely used to reconstruct ancient euxinic (anoxic and sulfidic) conditions, yet whether its sulfur isotope composition ( δ 34 S) preserves primary water-column signals remains debated. Here, we show combined bulk and microscale δ 34 S data from pyrite grains collected across the Black Sea water-column and deep-basin sediments. Water-column-derived pyrite consists exclusively of framboidal grains with narrow size and δ 34 S ranges, consistent with formation from local aqueous sulfide and minimal alteration during nucleation and settling. Upon sedimentation, however, these grains undergo progressive textural and isotopic modification. With increasing burial, framboids are supplemented by larger, more 34 S-enriched recrystallized grains formed during dissimilatory sulfate reduction in diffusion-limited sedimentary microenvironments. Only ≈17% of pyrite grains that match WC framboids in size, texture, and δ 34 S signature retain a water-column-consistent isotopic composition in the uppermost sediment, declining to ≤4% at depth. Sulfide profiles and gene abundances further indicate that most water-column sulfide diffuses upward from sediments. Consequently, δ 34 S records from black shales likely integrate complex diagenetic histories rather than reflect direct snapshots of WC chemistry.",
+        "keyPoints": [
+          "Bulk and microscale sulfur isotope data show that Black Sea pyrite undergoes progressive recrystallization and isotopic modification after deposition.",
+          "Only about 17% of matching grains retain water-column-consistent signatures in uppermost sediment, falling to 4% or less at depth; black shale records therefore integrate diagenetic histories."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04178-4",
+        "journal": "Communications Earth & Environment",
+        "region": "Black Sea",
+        "method": "Bulk and microscale sulfur isotope analysis; sediment mineralogy",
+        "onlineDate": "2026-11-02",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Reduced, fluorine-enriched mantle preconditions giant tin mineralization",
+        "doi": "10.1038/s43247-026-04199-z",
+        "authors": "Jinyu Yan, Xinghua Ma, Honghui Wang, Jingwen Mao, Guiqing Xie, Bernd Lehmann, Yue Yin",
+        "abstract": "Mantle redox conditions and halogen budgets influence crustal ore formation, yet mantle domains beneath intraplate magmatic provinces remain poorly understood. Here we combine zircon oxybarometry and apatite halogen data from 1,515 zircon and 309 apatite grains in Mesozoic mafic rocks across South China to investigate the underlying mantle. We identify a previously unrecognized domain that produced reduced, fluorine-enriched mafic magmas. This domain lies distal to the Paleo-Pacific subduction front and coincides with the world-class South China tin province, contrasting with the more oxidized, less fluorine-enriched magmas of the continental-margin arc. We attribute this signature to metasomatic enrichment involving phlogopite-bearing assemblages. Such a mantle reservoir may precondition tin-fertile transcrustal magmatic systems by stabilizing divalent tin, suppressing tetravalent tin incorporation into early titanium-bearing minerals, and promoting tin enrichment in highly differentiated, fluorine-rich melts. These findings highlight the redox and halogen architecture of the mantle as a key deep-seated control on continental-scale tin metallogeny.",
+        "keyPoints": [
+          "Zircon and apatite data from South China identify a reduced, fluorine-enriched mantle domain spatially associated with the giant tin province.",
+          "This mantle reservoir may favor tin-fertile transcrustal magmatic systems by stabilizing divalent tin and enhancing enrichment in differentiated fluorine-rich melts."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04199-z",
+        "journal": "Communications Earth & Environment",
+        "region": "South China",
+        "method": "Zircon oxybarometry; apatite halogen analysis",
+        "onlineDate": "2026-11-04",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "volcanology-magmatism-geothermal"
+        ]
+      },
+      {
+        "title": "Sustained crustal helium enrichment associated with postseismic viscoelastic relaxation following the 2025 Myanmar earthquake",
+        "doi": "10.1038/s43247-026-04099-2",
+        "authors": "Hongyi He, Zhi Chen, Yujiang Li, Zihan Gao, Zhaofei Liu, Zhikeng Huang, Ke Zhang, Ying Li, Qingyong Luo",
+        "abstract": "Earthquakes can alter fluid flow far from a rupture, but the processes that sustain such changes for months remain uncertain. Here we report a sustained increase in gas-phase helium concentration at a thermal spring on the Red River Fault, about 600 kilometres from the 2025 magnitude 7.7 Myanmar earthquake. Minute-scale monitoring recorded intermittent fluctuations before the earthquake and a progressive concentration increase afterwards. Groundwater level, rainfall, atmospheric pressure and conservative estimates of instrumental drift do not reproduce this evolution. He–Ne isotope measurements from a nearby spring indicate that the added helium was predominantly radiogenic and crustal, with no resolvable increase in mantle contribution. Regional seismicity and stress calculations are consistent with time-dependent postseismic Coulomb stress loading of the Red River Fault, involving positive shear and extensional normal-stress changes. In the model, time-dependent lower-crustal relaxation produces postseismic stress changes comparable to the coseismic change within about a decade. Together, these observations suggest that prolonged crustal deformation, potentially reinforced by local earthquakes, contributed to the sustained far-field helium-concentration anomaly.",
+        "keyPoints": [
+          "Monitoring at a spring about 600 km from the 2025 Myanmar earthquake records sustained helium enrichment; nearby He–Ne isotope data indicate a predominantly crustal source.",
+          "Stress modeling and regional seismicity support prolonged postseismic deformation as a contributor to the far-field helium anomaly, without a resolvable rise in mantle helium."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04099-2",
+        "journal": "Communications Earth & Environment",
+        "region": "Red River Fault; Myanmar",
+        "method": "Continuous helium monitoring; He–Ne isotopes; Coulomb stress modeling",
+        "onlineDate": "2026-11-05",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "geodesy-crustal-deformation",
+          "volcanology-magmatism-geothermal"
+        ]
+      },
+      {
+        "title": "Rapid transient uplift driven by active slab tear, southern Calabria, Italy",
+        "doi": "10.1038/s43247-026-04207-2",
+        "authors": "Rebecca J. Dorsey, Nathan D. Brown, Sergio G. Longhitano, Marco Meschis, Domenico Chiarella, Charles P. Ogle",
+        "abstract": "Southern Italy preserves a well-studied record of deformation and uplift related to migrating oblique collision, trench retreat, and tearing of subducted ocean slabs. However, the surface expression of these processes is incompletely understood due to a lack of reliable ages for marine terraces > 200 m above sea level. Here we use luminescence methods to date marine terrace sands from 118 to 955 m elevation in southern Calabria and interpolate the results with surface mapping. Burial ages overlap across the full range of sampled elevations with a weighted mean of 118.8 ± 8.7 thousand years before present. Calculated uplift rates vary from < 1 to ~ 12 mm yr −1 and throw rates on active normal faults are 0.8–4.2 mm yr −1 . We infer that rapid uplift is an ongoing isostatic response to active tearing in the Ionian slab, consistent with recent geophysical observations and predictions of geodynamic models. These results are useful for assessment of geohazards in southern Calabria and northeast Sicily, one of the highest seismic risk areas in the Mediterranean region.",
+        "keyPoints": [
+          "Luminescence ages of marine terraces from 118 to 955 m elevation cluster near 118.8 ± 8.7 ka, implying uplift rates from less than 1 to about 12 mm per year in southern Calabria.",
+          "Rapid uplift is interpreted as an ongoing response to Ionian slab tearing, with implications for geohazard assessment in Calabria and northeast Sicily."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04207-2",
+        "journal": "Communications Earth & Environment",
+        "region": "Southern Calabria, Italy",
+        "method": "Luminescence dating; marine terrace mapping",
+        "onlineDate": "2026-11-06",
+        "volume": "7",
+        "pdfLink": "https://www.nature.com/articles/s43247-026-04207-2.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Late Quaternary drainage reorganization of the Sutlej River system at the Himalaya mountain-foreland transition",
+        "doi": "10.1038/s43247-026-04204-5",
+        "authors": "Vimal Singh, Sampat K. Tandon, Debojyoti Basu Roy, R. J. Singh, Parv Kasana, Kartika Goswami, Manoj K. Jaiswal, Sanjay Pandey, Gyanendra Rai, H. S. Saini, Arkaprabha Sarkar, Andrew Carter",
+        "abstract": "The relative influence of tectonics and climate on the long-term evolution of Himalayan river systems remains debated. We investigated the Sutlej River, a major snow-fed tributary of the Indus River at its exit from the Himalayan Front. Using an integrated dataset of geomorphic mapping, subsurface stratigraphy, and Optically Stimulated Luminescence geochronology, we identify a previously misidentified uplifted surface (the Ropar Surface), abandoned paleovalleys and fluvial terraces. Our results show that the Sutlej River on long-timescales occupied multiple flow strands, including a west and a south-flowing strand. This drainage configuration was forced by tectonic uplift along a transverse structural zone linking segments of the Main Frontal Thrust. Notably, this drainage reorganization occurred through river bifurcation and avulsion between >60 and 15 ka—significantly predating the mid-Holocene collapse of the Harappan Civilization. These findings indicate that abandonment of the paleo-Sutlej was a prolonged tectonically controlled process rather than a short-lived climate-driven event, thereby querying existing models of Himalayan river network reorganization in the mountain to foreland transition zone that emphasised climate driven processes.",
+        "keyPoints": [
+          "Geomorphic, stratigraphic and luminescence data indicate Sutlej drainage reorganization through bifurcation and avulsion between more than 60 and 15 ka.",
+          "Tectonic uplift along a transverse structural zone drove prolonged abandonment of the paleo-Sutlej, challenging interpretations of a short-lived climate-driven reorganization."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04204-5",
+        "journal": "Communications Earth & Environment",
+        "region": "Sutlej River; Himalayan Front",
+        "method": "Geomorphic mapping; subsurface stratigraphy; optically stimulated luminescence dating",
+        "onlineDate": "2026-11-07",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Radioactive fallout legacy of nuclear tests in soils of the Southern Hemisphere",
+        "doi": "10.1038/s43247-026-04218-z",
+        "authors": "Aydoğan Avcıoğlu, Gerald Dicen, Surya Gupta, Christine Alewell, Olivier Evrard, Pierre Sabatier, Hélène Angot, Rosalie Vandromme, Olivier Cerdan, Katrin Meusburger",
+        "abstract": "Fallout radionuclide (FRN) archived in soils are key tracers of soil redistribution, sediment dynamics, and associated carbon fluxes, yet their global application is limited by poorly constrained baselines in the Southern Hemisphere. Here, we present the first hemisphere-scale baseline and uncertainty maps of 137 Cs and 239+240 Pu soil inventories. Predictions exhibited lower spatial variability and relative uncertaintyfor 137 Cs across most landscapes, whereas 239+240 Pu showed greater spatial variability and larger relative uncertainty. The reconstructed inventories revealed strong latitudinal and topographic gradients, with the highest predicted fallout occurring in tropical and mountainous regions. We further show, under a standardized hypothetical 50% inventory-loss scenario, that uncertainty in low-inventory regions can propagate nonlinearly into soil erosion and carbon-budget estimates, producing carbon budget biases of up to 19.8 t C ha −1 . These findings provide a new benchmark for Southern Hemisphere fallout radionuclide applications and a scalable framework for integrating spatial uncertainty into sediment tracing, soil degradation assessment, and carbon cycle studies.",
+        "keyPoints": [
+          "Hemisphere-scale maps reconstruct caesium-137 and plutonium-239+240 soil inventories, revealing strong latitude and topography dependence and larger relative uncertainty for plutonium.",
+          "Under a hypothetical 50% inventory-loss scenario, propagated uncertainty can bias carbon budgets by up to 19.8 t C per hectare, supporting explicit uncertainty treatment in sediment tracing."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04218-z",
+        "journal": "Communications Earth & Environment",
+        "region": "Southern Hemisphere",
+        "method": "Fallout radionuclide inventory mapping; uncertainty propagation",
+        "onlineDate": "2026-11-07",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Sea level rise and subsidence compound flood risks on the century-old Treasure Island",
+        "doi": "10.1038/s43247-026-04158-8",
+        "authors": "Guoqiang Shi, Roland Bürgmann, Alessandro Ferretti, Qi Zhang, Zhendong Zhang, Zhuo Jiang",
+        "abstract": "Treasure Island, a century-old artificial landmass in San Francisco Bay, exemplifies the long-term climate vulnerabilities of reclaimed coastal lands under accelerating sea-level rise. Here we show, using historical records, multi-decadal satellite interferometric synthetic aperture radar, three-dimensional geomechanical modeling, and deep learning projections, that the island is undergoing persistent subsidence (5–11 mm yr−1) and lateral sliding (up to 6 mm yr−1) at its northwest corner. These patterns reflect the complex deformation within a compressible and heterogeneous foundation. Our analysis of land-water interactions projects that sea-level rise is likely to surpass subsidence as the dominant contributor to flood exposure by 2030, with high-emission scenarios indicating significant inland inundation risk by 2050. These findings reveal acute sustainability challenges for Treasure Island’s planned redevelopment and highlight the hidden risks inherent in aging artificial coastlines. While site-specific, this century-scale diagnostics provide a transferable framework for assessing relative sea-level rise and guiding adaptation on reclaimed coasts with similar geotechnical and climatic conditions.",
+        "keyPoints": [
+          "InSAR and geomechanical modelling reveal persistent subsidence of 5–11 mm/yr and lateral sliding up to 6 mm/yr at Treasure Island’s northwest corner.",
+          "Projected sea-level rise may overtake subsidence as the main flood-exposure driver by 2030, exposing redevelopment risks on reclaimed coasts."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04158-8",
+        "journal": "Communications Earth & Environment",
+        "region": "Treasure Island, San Francisco Bay",
+        "method": "InSAR; 3D geomechanical modelling; deep learning projections",
+        "onlineDate": "2026-11-12",
+        "researchAreas": [
+          "geodesy-crustal-deformation",
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Large-scale monitoring of Earth’s tidal response on the deep seafloor using fiber-optic sensing",
+        "doi": "10.1038/s43247-026-04189-1",
+        "authors": "Amine Mohammedi, Anthony Sladen, Hans-Georg Scherneck, Aurélien Ponte, Frédéric Bouchette, Jean-Paul Ampuero, Erlend Rønnekleiv, Sigmund Birkeland, Alexander Enzenhöfer",
+        "abstract": "The understanding of the seafloor tidal response in deep-sea environments remains sparse due to the logistical challenges associated with long-term deployment of sensors in such extreme environments. Here, we demonstrate the capability of Distributed Acoustic Sensing technology to monitor tidal deformation in the deep sea. Leveraging the thermal stability of the deep Mediterranean Sea and a signal processing approach for low-frequency noise suppression, we achieve a sensitivity on the order of picostrain per second. Although common-mode noise removal, a pivotal stage in data preprocessing, attenuates part of the tidal deformation signals, it effectively enhances the continuous monitoring of part of the Earth tides over tens of kilometers with kilometer-scale spatial resolution. This result is supported by agreement with theoretical predictions. These findings support the use of Distributed Acoustic Sensing for extracting sub-nanostrain signals at periods exceeding several hours, with potential applications to constraining the elastic and mechanical properties of the upper crust in offshore regions and calibrating ocean tide models.",
+        "keyPoints": [
+          "Deep-sea distributed acoustic sensing resolves tidal deformation over tens of kilometres with kilometre-scale resolution and picostrain-per-second sensitivity.",
+          "Agreement with tidal predictions supports offshore crustal monitoring, although common-mode noise removal attenuates part of the deformation signal."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04189-1",
+        "journal": "Communications Earth & Environment",
+        "region": "Deep Mediterranean Sea",
+        "method": "Distributed acoustic sensing; low-frequency noise suppression",
+        "onlineDate": "2026-11-13",
+        "researchAreas": [
+          "geodesy-crustal-deformation",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Large-scale lithium mineralisation in the West Kunlun-Songpan-Ganzi Belt and its relationship to crustal thickening and crust–mantle interaction",
+        "doi": "10.1038/s43247-026-04176-6",
+        "authors": "Yongbao Gao, Cheng Liu, Wenyuan Li, Huanhuan Wu, Leon Bagas, Keiko Hattori, Guangli Ren, Huilei Kong, Rui Cao, Mingguo Zhai, Jun Deng",
+        "abstract": "Growing lithium demand motivates understanding of the tectonic and magmatic processes that form giant pegmatite-type lithium deposits. We present three-dimensional magnetotelluric imaging across three districts of the ~2800-km-long West Kunlun-Songpan-Ganzi belt, revealing a consistent lithospheric-scale electrical structure underlying the mineralisation. Geophysical imaging combined with seismic data reveals thickened crust exceeding 70 km along Paleo-Tethys suture zones, dome-shaped high-conductivity anomalies in the middle to lower crust that may extend into the uppermost mantle, and upper-crustal zones that coincide with granitic plutons. The lithium deposits lie directly above the conductive anomalies within suture-bounded blocks. These features indicate that subduction and closure of the Paleo-Tethys Ocean were followed by post-collisional mantle-derived magmatism, with thickened crust promoting the protracted magmatic differentiation required for lithium enrichment while long-lived sutures served as trans-crustal conduits. Our results are consistent with the interpretation that crustal thickening and suture zones are the primary controls on giant pegmatite-type lithium deposits, providing a framework for exploration in orogenic belts worldwide.",
+        "keyPoints": [
+          "Magnetotelluric imaging across three districts links lithium deposits to crust thicker than 70 km, deep conductive anomalies and suture-bounded blocks.",
+          "The inferred combination of prolonged magmatic differentiation and trans-crustal suture conduits provides a tectonic framework for lithium exploration in orogenic belts."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04176-6",
+        "journal": "Communications Earth & Environment",
+        "region": "West Kunlun-Songpan-Ganzi Belt, China",
+        "method": "3D magnetotelluric imaging integrated with seismic data",
+        "onlineDate": "2026-11-18",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics",
+          "tectonics-geodynamics",
+          "volcanology-magmatism-geothermal"
+        ]
+      },
+      {
+        "title": "Long-term limits on maximum ice sheet thickness around central Antarctic Peninsula nunataks",
+        "doi": "10.1038/s43247-026-04202-7",
+        "authors": "Ryan North, Timothy T. Barrows, Klaus Wilcken, Finlay M. Stuart, Luigia Di Nicola, Anne Le Brocq, Christopher J. Fogwill",
+        "abstract": "Understanding past ice sheet sensitivity to long-term climate cycles is essential to predict future sea-level rise. The Antarctic Peninsula Ice Sheet (APIS) is changing rapidly in one of Antarctica’s fastest warming regions. However, APIS thickness changes are poorly understood because there are limited terrestrial records of deglaciation. Here, the gap is filled by measuring cosmogenic nuclide ( 10 Be, 26 Al and 21 Ne) concentrations in 34 bedrock and boulder samples from high elevation nunataks in the APIS interior. Samples near the current ice surface record repeated burial by non-erosive ice mostly since ~890 ka. Nuclide ratios indicate that surfaces more than 121 – 170 m above current ice levels at Mount Faith, Mount Sullivan, and Engel Peaks have been ice-free for millions of years, reaching production-decay-erosion equilibrium with erosion rates as low as 0.14 ± 0.02 m Myr -1 . These limits contrast with numerical models which predict >250 m of thinning since the last glacial maximum, suggesting they are overestimating sea-level contribution from the central and eastern Antarctic Peninsula.",
+        "keyPoints": [
+          "Cosmogenic nuclides from 34 bedrock and boulder samples indicate that surfaces 121–170 m above current ice levels at three Antarctic Peninsula nunataks remained ice-free for millions of years.",
+          "The exposure limits challenge models predicting more than 250 m of thinning since the last glacial maximum and suggest overestimated regional sea-level contributions."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04202-7",
+        "journal": "Communications Earth & Environment",
+        "region": "Central Antarctic Peninsula",
+        "method": "Cosmogenic 10Be, 26Al and 21Ne measurements",
+        "onlineDate": "2026-11-20",
+        "volume": "7",
+        "pdfLink": "https://www.nature.com/articles/s43247-026-04202-7.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Tectonic modulation of mid-Proterozoic black shale formation and carbon cycling in the North China Craton",
+        "doi": "10.1038/s43247-026-04226-z",
+        "authors": "Juye Shi, Quanyou Liu, Ming Jiang, Tailiang Fan, Zhiqian Gao, Yifan Li, Gongda Li, Xinyue Lin, Zhijun Jin",
+        "abstract": "Black shales are widely distributed throughout Earth history and serve as important archives of long-term carbon cycling and climate evolution. However, the formation of mid-Proterozoic black shales and their implications for long-term carbon cycling remain poorly constrained. Here we investigate representative mid-Proterozoic black shale successions from the North China Craton using integrated sedimentological, geochemical, and statistical analyses. Results indicate three successive enrichment stages linked to rift, passive-margin, and back-arc basin settings. Organic-matter enrichment during the rift stage was mainly controlled by redox conditions, with only minor δ¹³C carb shifts. In the passive-margin stage, enhanced productivity and preservation efficiency lowered δ¹³C carb to ~−4.4‰, whereas persistent anoxic–sulfidic conditions in the back-arc stage further reduced δ¹³C carb to ~−5.5‰. These three enrichment modes highlight a relatively stable yet dynamically modulated mid-Proterozoic carbon cycle, shaped by tectonic setting, nutrient supply, and episodic oxygenation. These findings improve our understanding of how tectonic setting influenced black shale formation, carbon burial, and climate evolution during the mid-Proterozoic.",
+        "keyPoints": [
+          "Integrated analyses identify three mid-Proterozoic black-shale enrichment stages tied to rift, passive-margin and back-arc settings in the North China Craton.",
+          "Tectonic setting modulated redox conditions, productivity and preservation, connecting basin evolution to organic-carbon burial and carbon-cycle variability."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04226-z",
+        "journal": "Communications Earth & Environment",
+        "region": "North China Craton",
+        "method": "Sedimentological, geochemical and statistical analyses",
+        "onlineDate": "2026-11-20",
+        "researchAreas": [
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Fault morphology bounds the scaling of injection induced seismicity",
+        "doi": "10.1038/s43247-026-04242-z",
+        "authors": "Zhen Zhong, Ziyu Liu, Yunjin Hu, Rui Yong, Mengke An",
+        "abstract": "Safe deployment of geo-energy technologies requires mitigating injection-induced seismicity. Current volume-based scaling laws fail to explain the multi-order-of-magnitude scatter in maximum seismic moment observed under identical injection parameters. Here we show fault morphology governs this variability by regulating fluid accommodation and local overpressurization. Using controlled fluid-injection experiments on systematically roughened faults, we identify a morphology-driven bifurcation in sliding behaviors. Smooth faults restrict along-fault pressure transmission, leading to reactivation under strongly heterogeneous pore-pressure conditions, whereas rough faults facilitate pressure redistribution and exhibit a more stepwise, episodic slip response, particularly at lower initial shear stress. We reveal that the ratio of total fault area to void space A / A nc directly dictates this hydromechanical divergence. By integrating this geometric constraint, we derive a refined scaling law that bounds the maximum seismic moment as a function of both injected volume and fault morphology. Our results provide a mechanistic link between fault morphology and seismic response and likely inform future assessments of injection-induced seismicity.",
+        "keyPoints": [
+          "Fluid-injection experiments show that smooth faults restrict pressure transmission, whereas rough faults redistribute pressure and favor episodic slip.",
+          "A scaling law incorporating fault area relative to void space bounds maximum seismic moment using both injection volume and fault morphology."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04242-z",
+        "journal": "Communications Earth & Environment",
+        "region": "",
+        "method": "Laboratory fluid-injection experiments",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Probabilistic multi-horizon spatiotemporal forecasting of injection-induced seismicity in geothermal systems",
+        "doi": "10.1038/s43247-026-04200-9",
+        "authors": "Zhengfa Bi, Nori Nakata",
+        "abstract": "Induced seismicity challenges sustainable geothermal development. Complex rock and fluid interactions complicate numerical flow modeling and mechanical failure analysis and limit forecast accuracy. We introduce QuakeCastNet, an interpretable deep learning framework for probabilistic multi-horizon forecasts of seismicity rates and spatial distributions. It combines historical seismicity with past and scheduled operations. With known future operations, QuakeCastNet improves rate forecasts at two geothermal sites with contrasting operational timescales. The network provides the early forecast advantage, while empirical decay adaptation addresses shut-in behavior absent from network training and supplies most overall improvement in an evaluation set dominated by shut-in cases. Temporal diagnostics indicate longer predictive memory at one site and a more immediate relationship with operations at the other. The spatial branch improves probabilistic forecasts of event locations relative to the statistical baseline, capturing redistribution within a persistent reservoir footprint and rapid reorganization of a compact stimulation cloud. These contrasts suggest site-specific response timescales that could inform operational strategies for mitigating induced-seismicity hazards.",
+        "keyPoints": [
+          "QuakeCastNet combines seismicity and past and scheduled operations to improve probabilistic rate and location forecasts at two geothermal sites.",
+          "Known future operations yield early forecast gains, while empirical decay adaptation supplies most improvement in shut-in-dominated tests; site-specific response times may inform hazard mitigation."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04200-9",
+        "journal": "Communications Earth & Environment",
+        "region": "",
+        "method": "Deep learning; probabilistic seismicity forecasting",
+        "onlineDate": "2026-11-24",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "volcanology-magmatism-geothermal"
+        ]
+      },
+      {
+        "title": "Subaerial volcanic trigger of ocean productivity recovery after the Toarcian Oceanic Anoxic Event",
+        "doi": "10.1038/s43247-026-04245-w",
+        "authors": "Yanjie Gong, Caineng Zou, Thomas J. Algeo, Ruoyu Sun, Zihu Zhang",
+        "abstract": "During the Toarcian Oceanic Anoxic Event (T-OAE, ~183 Ma), marine primary productivity (MPP) exhibited spatial heterogeneity, with limited organic carbon burial in many regions and unclear recovery mechanisms. Here we show isotopes, iron speciation, and redox data from Argentina’s Neuquén Basin, to investigate post-T-OAE MPP recovery in a back-arc setting. Zircon U–Pb ages agree with the ammonite record, correlating the section with the middle Toarcian bifrons–upper Toarcian thouarsense zones. Our results show that subaerial arc volcanism intensified weathering, raising CIA from ~49 to ~65, increasing phosphorus input. This phosphorus excess triggered nitrogen fixation (δ¹⁵Nbulk from +13.81‰ to +2.81‰), relieving nitrogen limitation and sustaining high MPP, with TOC rising from <1 wt% to 3.75 wt%. Enhanced organic burial shifted the sulfate reduction zone upward, boosting sulfate supply and isotopic fractionation (very negative δ³⁴Spy). We conclude that regional arc volcanism drove post-T-OAE MPP recovery by modulating weathering and nutrient cycling, offering insights into MPP recovery after major anoxia events.",
+        "keyPoints": [
+          "Isotope, iron-speciation and redox records link intensified subaerial arc volcanism to weathering and marine productivity recovery after the Toarcian Oceanic Anoxic Event.",
+          "Volcanically enhanced phosphorus delivery promoted nitrogen fixation and organic carbon burial, identifying a regional solid-Earth driver of post-anoxia recovery."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s43247-026-04245-w",
+        "journal": "Communications Earth & Environment",
+        "region": "Neuquén Basin, Argentina",
+        "method": "Isotope geochemistry; iron speciation; zircon U–Pb dating",
+        "onlineDate": "2026-11-29",
+        "volume": "7",
+        "pdfLink": "https://www.nature.com/articles/s43247-026-04245-w.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "volcanology-magmatism-geothermal"
+        ]
+      }
+    ]
+  },
+  {
     "id": "geophysical-research-letters-53-22",
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "journal": "Geophysical Research Letters",
     "issue": "Volume 53, Issue 22",
     "issueDate": "2026-11-28",
@@ -739,189 +1604,958 @@ const reports = [
           "seismology-earthquakes",
           "tectonics-geodynamics"
         ]
-      }
-    ]
-  },
-  {
-    "id": "nature-communications-2026-11",
-    "date": "2026-11-23",
-    "journal": "Nature Communications",
-    "issue": "November 2026",
-    "issueDate": "2026-11-20",
-    "source": "",
-    "articles": [
-      {
-        "title": "Earthquake-driven influx of organic matter enhances authigenic carbonate formation in hadal trenches",
-        "doi": "10.1038/s41467-026-79086-4",
-        "authors": "Yongxin Liu, Liguo Niu, Mingzhi Liu, Renbiao Tao, Chenxin Jing, Joel Johnson, Li Xu, Yong Guan, Yubin Hu, Min Luo, Ken Ikehara, Michael Strasser, Rui Bao",
-        "abstract": "Shallow marine carbonates are recognized as key agents in deep carbon cycling. However, the formation and burial of carbonates below the carbonate compensation depth still remain poorly understood. Here, we investigate carbonates from the > 7000 m water-depth Japan Trench hadal zone and find widespread authigenic calcium carbonate buried in these ultra-deep sediments. Stable and radiocarbon isotope depletions in the authigenic carbonates indicate an organic carbon (OC) source, likely primarily delivered by deep-sea landslides. Isotopic modeling suggests that subduction of these OC-derived carbonates can impart negative δ 13 C signatures to fluids released in the NE Japan subduction zone. The OC-derived carbonate flux in the Japan Trench is estimated to reach ~ 28.6 Tg C Myr –1 . We propose that earthquake-driven organic matter influx into the hadal zone may have facilitated sustained carbonate production. Thus, OC-derived authigenic carbonates in hadal trenches represent an underappreciated carbon sink and a potential mechanism for transferring OC into the deep Earth.",
-        "keyPoints": [
-          "Isotopic analyses identify organic-carbon-derived authigenic carbonates below 7,000 m in the Japan Trench, with an estimated flux of about 28.6 Tg C per million years.",
-          "Earthquake-driven organic matter delivery may sustain carbonate formation in hadal sediments, providing a carbon sink and a pathway for carbon transfer into the deep Earth."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79086-4",
-        "journal": "Nature Communications",
-        "region": "Japan Trench; northeast Japan",
-        "method": "Stable and radiocarbon isotope analysis; isotopic modeling",
-        "onlineDate": "2026-11-03",
-        "researchAreas": [
-          "earth-interior-rock-physics",
-          "tectonics-geodynamics"
-        ]
       },
       {
-        "title": "Scale-dependent pathways of the graphite-to-diamond transition",
-        "doi": "10.1038/s41467-026-79277-z",
-        "authors": "Di Wang, Bo Zhao, Xiaoran Zhang, Hui Liang, Hao Chen, Bingchao Yang, Xiaobing Liu, Quan Li, Yanming Ma",
-        "abstract": "The transformation from graphite to diamond is a paradigmatic pressure-induced structural phase transition in solids with fundamental insights in condensed matter physics, geoscience, and materials science. However, the atomistic pathway remains a subject of longstanding debate due to the challenge in observing the ultrafast nucleation process. To overcome the limitations of traditional high-pressure and high-temperature (HPHT) experiments, which rely on post-mortem analyses that obscure early-stage dynamics, here we combine metadynamics simulations with HPHT synthesis using dimensionally distinct carbon precursors to elucidate the microscopic nucleation and growth mechanisms. Our simulations reveal scale-dependent transformation pathways in which fluctuations in interlayer bonding precede the formation of persistent sp 3 -bonded diamond-like nuclei. Experimentally, by exploiting the radial confinement of multi-walled carbon nanotubes to suppress growth kinetics, we successfully capture the elusive nucleation stage, identifying 2–6 nm diamond nuclei. Using highly oriented pyrolytic graphite, we demonstrate a temperature-driven shift from interlayer to intralayer growth, which subsequently governs the genesis of twin boundaries and hexagonal diamond lamellae during final grain coalescence. These findings not only reconcile disparate theoretical models regarding the kinetic pathway but also establish a robust, precursor-mediated framework for the microstructural design of high-performance diamond materials.",
+        "title": "Episodic Recharge or Not? New Insights Into Aquifer Inflows",
+        "doi": "10.1029/2026gl126438",
+        "authors": "J. J. Butler, G. C. Bohling, S. Nozari, B. B. Wilson, D. O. Whittemore",
+        "abstract": "Many heavily pumped aquifers are under stress that threatens their long‐term viability, yet uncertainty about inflows hinders assessments of aquifer futures. Water‐well hydrographs can display periods of rises or diminishment of declines that are often interpreted as episodic recharge (enhanced precipitation‐driven inflows). Investigations in the High Plains aquifer (HPA), however, have found that net inflow (inflow minus outflow, excluding pumping) has been near constant for decades. These hydrograph patterns can thus frequently be explained by the relationship between pumping and net inflow with precipitation playing an indirect role. Examples from the HPA demonstrate plotting formats that differentiate between episodic recharge and unrelated episodic storage changes. Limited applications elsewhere hint at the ubiquity of temporal stability in net inflow, so more attention should be given to this phenomenon and the ramifications of misidentifying inflow mechanisms.",
         "keyPoints": [
-          "Metadynamics and high-pressure synthesis reveal scale-dependent graphite-to-diamond pathways; confined carbon nanotubes preserve diamond nuclei only 2–6 nm across.",
-          "A temperature-driven shift between interlayer and intralayer growth explains twin boundaries and hexagonal diamond lamellae, reconciling competing transformation models."
+          "Interpretation of water‐well hydrographs can enhance understanding of aquifer inflows at local and regional scales",
+          "Data plots can differentiate between episodic recharge and unrelated episodic storage change, so inflow mechanisms are correctly identified",
+          "The relationship between pumping and net inflow explains episodic storage changes, but precipitation may only play an indirect role"
         ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79277-z",
-        "journal": "Nature Communications",
-        "region": "Laboratory",
-        "method": "Metadynamics simulations; high-pressure high-temperature synthesis",
-        "onlineDate": "2026-11-03",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Pressure-driven regime shifts in graphitization rewrite carbon fate during metamorphism",
-        "doi": "10.1038/s41467-026-79246-6",
-        "authors": "Yuhui Wang, Suping Yao, Takashi Yoshino, Jian Cao, Xiaoling Wang, Xiang Qin, Yuqiu Yang, Ming Lei, Yang Liu, Chang Xu, Xi Zhang, Ning Zhu",
-        "abstract": "The fate of organic carbon at convergent margins depends in part on its transformation into relatively inert graphite, yet the influence of precursor composition remains poorly constrained. Here we show that two organic precursors, vitrinite and liptinite, follow distinct graphitization pathways under high-pressure and high-temperature conditions. Vitrinite undergoes progressive structural ordering, whereas liptinite transforms more slowly at intermediate pressures owing to inherited defects and inhibited structural coalescence. Although both precursors respond strongly to pressure, their chemistry governs transitions between the processes that ultimately limit transformation rates. In this work, we develop a precursor-specific kinetic framework that integrates graphitization along geological pressure-temperature histories. Applications to representative Alpine tectonic units indicate that graphitization can continue during post-peak decompression or reheating. Precursor-dependent path integration further influences the modeled partitioning between graphite-like carbon and low-order reactive carbon fluxes. These results highlight how precursor chemistry and geological history jointly control carbon ordering, retention potential, and flux partitioning at convergent margins.",
-        "keyPoints": [
-          "High-pressure and high-temperature experiments show distinct graphitization pathways for vitrinite and liptinite, with precursor chemistry controlling rate-limiting processes.",
-          "A precursor-specific kinetic framework predicts continued graphitization during decompression or reheating, linking geological history to carbon retention and flux partitioning."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79246-6",
-        "journal": "Nature Communications",
-        "region": "Alpine tectonic units; Laboratory",
-        "method": "High-pressure high-temperature experiments; kinetic modeling",
-        "onlineDate": "2026-11-04",
-        "researchAreas": [
-          "earth-interior-rock-physics",
-          "tectonics-geodynamics"
-        ]
-      },
-      {
-        "title": "Global MORBs reveal a warmer present-day ambient mantle and moderate secular cooling of Earth",
-        "doi": "10.1038/s41467-026-79310-1",
-        "authors": "Jérôme Ganne, Ross N. Mitchell, Xiaojun Feng, Prince O. Amponsah",
-        "abstract": "Earth’s mantle temperature controls melting, crust formation and planetary cooling, but its present-day ambient value remains debated. Most geodynamic models assume ~1350 ± 50 °C, calibrated indirectly from experiments and the 6–7 km thickness of oceanic crust. Here we show, using primary-magma thermobarometry on >16,000 mid-ocean ridge basalts—seafloor lavas erupted where tectonic plates diverge—that only ~1% preserve primitive compositions that constrain mantle temperature. Under reduced redox conditions, these melts imply ~1421 °C, a value that would generate crust much thicker than seismic observations unless part of the melt is retained or crystallizes below the seafloor. More oxidized conditions lower estimates to ~1390 °C, reconciling basalt chemistry, crustal thickness and thermobarometers. Comparison with Palaeoproterozoic basalts suggests <150 °C of mantle cooling over 2 billion years. Present-day mantle is therefore modestly warmer than the canonical assumption and is better described by a dominant temperature range, with variability, than by a single value.",
-        "keyPoints": [
-          "Thermobarometry of over 16,000 mid-ocean ridge basalts identifies about 1% as primitive; inferred ambient mantle temperatures vary from about 1,390 to 1,421 °C with redox assumptions.",
-          "More oxidized conditions reconcile basalt chemistry with oceanic crustal thickness, while comparison with Palaeoproterozoic basalts suggests less than 150 °C cooling over 2 billion years."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79310-1",
-        "journal": "Nature Communications",
-        "region": "Global mid-ocean ridges",
-        "method": "Primary-magma thermobarometry",
-        "onlineDate": "2026-11-04",
-        "researchAreas": [
-          "earth-interior-rock-physics",
-          "volcanology-magmatism-geothermal",
-          "tectonics-geodynamics"
-        ]
-      },
-      {
-        "title": "Crystal records of erupted vs. trapped magma in volcanic arcs",
-        "doi": "10.1038/s41467-026-78932-9",
-        "authors": "Daniela Parra-Encalada, Teresa Ubide, Gideon Rosenbaum, Yujin Jegal, Patricia Larrea, Emilce Bustos, Catharine Wang",
-        "abstract": "Arc andesites are hybrids generated by mixing of mafic and silicic magmas. The silicic endmember can contribute to crustal growth or trigger explosive eruptions, yet remains difficult to constrain due to limited representation in the erupted record. Here, we show that textural, elemental and isotopic records preserved in plagioclase can distinguish between trapped and erupted crystal mush, thus constraining conditions of magma storage vs. eruption in arc systems. We define the plagioclase eruptibility field, a narrow and recurrent anorthite range (An~61) that represents erupted melt across Central Andes volcanoes upon mafic recharge. The recycled plagioclase cargo is dominantly An~43, recording prolonged crystallisation and assimilation within silicic mushes. This pattern repeats in continental and composite arcs globally, indicating strong eruptive filtering of arc magmas and widespread occurrence of dormant felsic and mafic mushes that, in most cases, contribute to crustal growth; yet exceptionally, felsic mushes can rapidly remobilise to generate super-eruptions.",
-        "keyPoints": [
-          "Plagioclase records distinguish erupted melts near An~61 from recycled crystals near An~43, revealing selective eruption of arc magma mixtures.",
-          "The recurring crystal pattern indicates widespread dormant mushes that usually contribute to crustal growth but can occasionally remobilize into large eruptions."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-78932-9",
-        "journal": "Nature Communications",
-        "region": "Central Andes; global volcanic arcs",
-        "method": "Plagioclase textures, elemental and isotope analysis",
-        "onlineDate": "2026-11-09",
-        "volume": "17",
-        "pdfLink": "https://www.nature.com/articles/s41467-026-78932-9.pdf",
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl126438",
+        "journal": "Geophysical Research Letters",
+        "region": "High Plains aquifer",
+        "method": "Water-well hydrograph analysis",
+        "onlineDate": "2026-11-23",
+        "volume": "53",
+        "issueNumber": "22",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL126438",
         "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "volcanology-magmatism-geothermal",
-          "tectonics-geodynamics"
+          "geomagnetism-em-applied-geophysics"
         ]
       },
       {
-        "title": "Geophysical conditions favoring precursory slip before major earthquakes",
-        "doi": "10.1038/s41467-026-79533-2",
-        "authors": "Peng Dong, Kaiwen Xia, Aitaro Kato, Kazushige Obara, Zhigang Peng, Jianbing Peng",
-        "abstract": "Precursory slow slip holds potential for reliable earthquake forewarning, yet the conditions conducive to it remain elusive. While quite a number of large earthquakes on smooth megathrust faults are preceded by precursory slow slip, laboratory experiments suggest such slip is inhibited on smooth faults. Here we capture diverse preseismic slow slip behaviors through laboratory experiments, and show that the occurrence pattern of precursory slow slip is dictated by both fault roughness and stress. We find that energetic slow slip producing pronounced acceleration in preseismic moment release prevails on smooth faults under low stress but diminishes as stress increases. For rougher faults, multiple slow slips yield moderate to pronounced acceleration depending on stress. Our results extend previous observations by showing that under lower normal stress, precursor signals on smooth faults can be more pronounced than those on rougher faults, reconciling the contradiction between field and laboratory observations. Our findings provide a mechanism for the prevalence of precursory phase for large earthquakes on smooth, fluid-rich megathrust faults.",
+        "title": "Transforming Critical Water Pipelines Into Seismic Fault Movement Sensors",
+        "doi": "10.1029/2026gl123978",
+        "authors": "Maksymilian Jasiak, Yaobin Yang, Chien‐Chih Wang, Shih‐Hung Chiu, Linqing Luo, Peter Hubbard, Yuankun Xu, Youqi Zhang, Roland Bürgmann, Kenichi Soga",
+        "abstract": "Understanding the influence of fault slip on pipeline deformation at fault‐crossing locations is key to advancing our knowledge of fault movements and protecting critical pipelines. However, the inability to quantify fault movements and associated pipeline deformation makes these key interactions impossible to precisely characterize. To address this gap, we transformed a fiber optic cable‐instrumented pipeline crossing the Hayward Fault near Berkeley, California into a shape sensor. Pipeline deformation and fault movement are directly measured by combining distributed strain and temperature sensing with a Cosserat rod‐based shape reconstruction model. The results precisely capture approximately 4 mm/year of aseismic fault slip. This is the first documented field demonstration of long‐term aseismic fault slip monitoring using distributed fiber optic shape sensing deployed on a pipeline crossing an active fault. This study enables proactive geohazard monitoring by transforming existing pipeline infrastructure into highly sensitive seismic fault sensors.",
         "keyPoints": [
-          "Laboratory experiments show that fault roughness and stress jointly govern precursory slow slip; smooth faults produce strong precursors at low normal stress.",
-          "The stress dependence reconciles laboratory and field observations and offers a mechanism for precursory slip on smooth, fluid-rich megathrust faults."
+          "Fiber optic shape sensing directly measures pipeline deformation and fault movement where a water pipeline crosses the Hayward Fault",
+          "Long‐term observations precisely capture 4 mm/year of aseismic fault creep, consistent with independent creepmeter measurements",
+          "Critical pipeline infrastructure can be transformed into sensitive ground movement sensors to monitor fault slip"
         ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79533-2",
-        "journal": "Nature Communications",
-        "region": "Laboratory",
-        "method": "Laboratory fault-slip experiments",
-        "onlineDate": "2026-11-14",
-        "researchAreas": [
-          "seismology-earthquakes",
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Superionicity and premelting of iron-rich (Fe,Mg)O at Earth’s core-mantle boundary",
-        "doi": "10.1038/s41467-026-79523-4",
-        "authors": "Wei Zhang, Tao Wang, Guilin Liu, Zhongfa Zhou, Duck Young Kim, Yu He",
-        "abstract": "Core-mantle interactions are essential for understanding Earth’s interior dynamics and evolution. Experimental studies reveal that core-mantle reactions produce iron-rich (Fe,Mg)O (periclase‑wüstite solid solution). Here we show that Fe-rich (Fe,Mg)O exhibits pronounced superionic-onset and grain-boundary premelting behavior above ~0.9 T m ( T m : melting temperature). These effects are significant in (Fe x Mg 1-x )O (x > 0.8) under core-mantle boundary (CMB) conditions, causing elastic softening, enhanced elemental transport, and ultra-low viscosity. Enhanced diffusion may facilitate core-mantle reactions and the accumulation of Fe-rich material near the CMB, potentially contributing to a dense basal assemblage. Under mantle flow and/or thermal buoyancy, the low viscosity of connected Fe-rich (Fe,Mg)O could favor deformation and redistribution toward shallower depths. This process may contribute to the formation and evolution of some ultra-low velocity zones (ULVZs). The proposed scenario is consistent with the layered structures and inferred low viscosity of some ULVZs and suggests a potential role for Fe-rich (Fe,Mg)O in core-mantle material exchange and heat transfer.",
-        "keyPoints": [
-          "Fe-rich (Fe,Mg)O above about 0.9 of its melting temperature exhibits superionic onset and grain-boundary premelting at core–mantle boundary conditions, producing elastic softening, enhanced transport and very low viscosity.",
-          "Enhanced diffusion and low viscosity could facilitate core–mantle exchange and redistribution of Fe-rich material, potentially contributing to the formation and evolution of some ultra-low velocity zones."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79523-4",
-        "journal": "Nature Communications",
-        "region": "Earth core–mantle boundary",
-        "onlineDate": "2026-11-18",
-        "researchAreas": [
-          "earth-interior-rock-physics",
-          "tectonics-geodynamics"
-        ]
-      },
-      {
-        "title": "A framework-driven pathway to dehydration embrittlement in gypsum fault gouge",
-        "doi": "10.1038/s41467-026-79093-5",
-        "authors": "Nick Harpers, David Storz, Leander Fox, Arthur Ng, James Gilgannon, Damien Freitas, Lisa Eberhard, Roberto E. Rizzo, Benoit Cordonnier, Eranga Jayawickrama, Florian Fusseis",
-        "abstract": "Mineral dehydration can alter the mechanics and hydraulics of fault zones and affects even plate boundaries, yet direct observations of how mineral replacement reorganises the architecture of a shearing fault gouge remain limited. Here, we combine a direct shear experiment with time-resolved synchrotron-based microtomography (4DSμCT) and digital volume correlation (DVC) to track shear deformation during the transformation of gypsum to its hemihydrate. The dehydration reaction progressively reorganises the load-bearing grain framework during shear, producing a transition from distributed granular deformation of gypsum gouge to localised brittle faulting of hemihydrate. By direct correlation between evolving microstructures and macroscopic mechanical and hydraulic behaviour, our results show that dehydration can induce a rheological transition, driving strengthening, embrittlement, and shear localisation even under drained conditions. Framework reorganisation therefore provides a direct pathway by which dehydration reactions may promote instability in fault gouges, complementing models that attribute dehydration embrittlement primarily to transient pore-pressure increases.",
-        "keyPoints": [
-          "Direct shear, time-resolved microtomography and digital volume correlation show gypsum dehydration reorganizes the load-bearing framework, changing distributed deformation into localized brittle faulting.",
-          "Dehydration strengthens and embrittles gouge even under drained conditions, identifying framework reorganization as a route to fault instability beyond transient pore-pressure increases."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41467-026-79093-5",
-        "journal": "Nature Communications",
-        "method": "Direct shear experiment; time-resolved synchrotron microtomography; digital volume correlation",
-        "onlineDate": "2026-11-20",
-        "volume": "17",
-        "pdfLink": "https://www.nature.com/articles/s41467-026-79093-5.pdf",
+        "keyPointsSource": "official-publisher",
+        "link": "https://doi.org/10.1029/2026gl123978",
+        "journal": "Geophysical Research Letters",
+        "region": "Hayward Fault, California",
+        "method": "Distributed fiber optic shape sensing",
+        "onlineDate": "2026-11-24",
+        "volume": "53",
+        "issueNumber": "22",
+        "pdfLink": "https://agupubs.onlinelibrary.wiley.com/doi/pdf/10.1029/2026GL123978",
         "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "earth-interior-rock-physics",
+          "geodesy-crustal-deformation",
           "seismology-earthquakes"
         ]
       }
     ]
   },
   {
+    "id": "nature-geoscience-2026-11",
+    "date": "2026-11-30",
+    "journal": "Nature Geoscience",
+    "issue": "November 2026",
+    "issueDate": "2026-11-27",
+    "source": "",
+    "articles": [
+      {
+        "title": "Seismic evidence for double slab tears at the Neo-Tethyan subduction–collision transition",
+        "doi": "10.1038/s41561-026-02129-4",
+        "authors": "Haiqiang Lan, Gaoshan Guo, Ling Chen, Morteza Talebian, Lingkai Meng, Xiaofeng Liang, Bo Wan, Yang Chu, Yaguang Chen, Sebastien Chevrot, Jianfeng Yang, Frederic Mouthereau, Yifan Gao, Zimu Wu, Xu Wang, Naeim Mousavi, Jimin Sun",
+        "abstract": "The transition from oceanic subduction to continental collision is a key stage in the Wilson Cycle. Yet, key processes governing this transition remain unclear owing to sparse observations of structure at depth. One such process is detachment of the subducting slab, which influences both deformation and magmatism in the overriding plate. Here we present seismic tomographic images that we interpret as evidence for two slab tears beneath southeastern Iran, where the Neo-Tethys Ocean is closing. Specifically, we show that in the Makran subduction zone, the oceanic lithosphere has continuously subducted to depths of at least 450 km, whereas in the Zagros collision zone to the west, the continental lithosphere has subducted no deeper than 300 km, resulting in east–southward slab tearing and detachment. We further identify another slab tear that probably initiated at the junction between the Makran Trench and the transform boundary and has propagated southward as the continental plate advances northward. The coexistence of these two tearing modes provides a rare snapshot of the short-lived early transition from oceanic subduction to continental collision.",
+        "keyPoints": [
+          "Seismic tomography reveals two interpreted slab tears beneath southeastern Iran, where the Makran slab extends to at least 450 km and the Zagros slab reaches no deeper than 300 km.",
+          "Coexisting tearing modes record an early subduction-to-collision transition and help constrain how slab detachment affects overriding-plate deformation and magmatism."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41561-026-02129-4",
+        "journal": "Nature Geoscience",
+        "region": "Southeastern Iran; Makran; Zagros",
+        "method": "Seismic tomography",
+        "onlineDate": "2026-11-04",
+        "pdfLink": "https://www.nature.com/articles/s41561-026-02129-4.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Methane outburst driven by magma–sediment interactions at Fentale Volcano detected by satellite",
+        "doi": "10.1038/s41561-026-02137-4",
+        "authors": "E. W. Dualeh, J. Biggs, S. Sharma, J. Stix, W. Hutchison, G. Etiope, D. Jervis, L. Way, M. Dogniaux, J. D. Maasakkers, S. Aveni, D. Cusworth, B. Ireland, R. Grandin, M. Girard, A. Ramier, W. Zheng, T. Davis, K. Howell, D. Coppola, A. Hauck, R. D. Pancost, M. Nettles, E. Lewi",
+        "abstract": "Magmatic intrusions into sedimentary rocks can release carbon-based greenhouse gases, dominantly methane, and have been linked to rapid changes in past climate. However, modern volcanic systems typically emit very little methane, meaning that appropriate analogues are lacking. Here we report satellite measurements of an outburst of methane and carbon dioxide from a restless but non-erupting volcano in the East African Rift. Following a mega-dyke intrusion in 2025, Fentale Volcano (Ethiopia) released at least 38.2 ± 3.9 kt CH 4 over 3 months and at least 2.9 ± 1.0 MtCO 2 . The peak methane emission rate of 157 ± 41 t h −1 is comparable to major industrial blowouts and approximately four orders of magnitude higher than methane emission rates from other volcanic systems. The emissions coincided with localized ground subsidence and thermal anomalies within Fentale’s caldera. We propose that the intrusion disrupted an impermeable cap beneath which methane, derived from hydrocarbon-rich sediments, was trapped. This single outburst is small compared with annual emissions from natural and anthropogenic sources, but demonstrates an unrecognized source of episodic methane emissions, providing insight into greenhouse gas release from magmatic–sedimentary systems.",
+        "keyPoints": [
+          "Satellite observations show that Fentale released at least 38.2 ± 3.9 kt of methane over three months after a 2025 dyke intrusion, alongside subsidence and thermal anomalies.",
+          "Disruption of a methane-trapping cap above hydrocarbon-rich sediments offers an analogue for episodic greenhouse-gas release from magmatic-sedimentary systems."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41561-026-02137-4",
+        "journal": "Nature Geoscience",
+        "region": "Fentale Volcano, Ethiopia",
+        "method": "Satellite gas, deformation and thermal observations",
+        "onlineDate": "2026-11-19",
+        "pdfLink": "https://www.nature.com/articles/s41561-026-02137-4.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "volcanology-magmatism-geothermal",
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "A growing distorted plume at the Pacific LLVP’s margin",
+        "doi": "10.1038/s41561-026-02151-6",
+        "authors": "Huacong Wang, Yumei He, Mingming Li",
+        "abstract": "Mantle plumes transport heat and composition from the deepest mantle to the surface, influencing Earth’s long-term thermal and chemical evolution. However, their deep-rooted structures remain poorly imaged. Here, using high-resolution three-dimensional forward-waveform modelling, we detect a distorted low-velocity anomaly at the southeast margin of the Pacific large low-velocity province (LLVP). This structure has a shear-wave velocity reduction of −2% to −3% and extends from the core–mantle boundary to ~700 km above. The top section is ~2–3 times wider than its stem and protrudes southwards. It is also underlain by an ultra-low-velocity zone at its edge and bounded by a high-velocity zone. It resembles a growing mantle plume strongly deformed by mantle flows at the LLVP margin, although deformation of this margin could produce a similar geometry. Our findings indicate vigorous convection in the lowermost mantle, with thermal instabilities forming and being strongly deformed at/near LLVP margins, likely driven by the lateral motion of subducted slabs.",
+        "keyPoints": [
+          "Forward waveform modelling reveals a distorted low-velocity structure extending about 700 km above the core–mantle boundary at the Pacific LLVP margin.",
+          "The geometry is consistent with a growing plume deformed by mantle flow, although LLVP-margin deformation remains an alternative; it indicates vigorous lowermost-mantle convection."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41561-026-02151-6",
+        "journal": "Nature Geoscience",
+        "region": "Southeast margin of the Pacific LLVP",
+        "method": "3D forward waveform modelling",
+        "onlineDate": "2026-11-27",
+        "pdfLink": "https://www.nature.com/articles/s41561-026-02151-6.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ieee-transactions-on-geoscience-and-remote-sensing-2026-11",
+    "date": "2026-11-30",
+    "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+    "issue": "November 2026",
+    "issueDate": "2026-11-27",
+    "source": "",
+    "articles": [
+      {
+        "title": "Seismic Random Noise Suppression in Angle-Domain Gather Using Phase-Reconstructed Deconvolutive Adaptive S-Transform",
+        "doi": "10.1109/tgrs.2026.3749504",
+        "authors": "Xuefeng Wu, Huixing Zhang, Bingshou He",
+        "abstract": "Random noise is a kind of irregular interference that widely exists in seismic data, and suppressing random noise can effectively improve the data quality, which in turn improves the accuracy of subsequent data processing and interpretation. Usually, the random noise in angle domain gather is randomly distributed, while the effective signals have certain similarity. To address this characteristic, we propose an adaptive time-frequency filtering method based on the phase-reconstructed deconvolutive adaptive S-transform (PDAST). The method first applies Lucy-Richardson deconvolution to the adaptive fast sparse S-transform (AST) to enhance time-frequency resolution, yielding the deconvolutive adaptive S-transform (DAST). It then estimates the phase information via weighted least squares, resulting in a PDAST representation that combines high resolution with invertibility. Leveraging the similarity of effective signals in the angle-domain gather within the time-frequency domain, a two-dimensional time-frequency filter is constructed through multi-trace stacking and adaptive thresholding to effectively suppress random noise. Time-frequency analysis on synthetic signals shows that the proposed DAST and PDAST achieve good resolution and noise robustness, and the phase estimated by PDAST allows signal reconstruction with an error below 1%. Denoising tests on synthetic models further demonstrate that the method can effectively suppress both full-band and finite-band random noise while preserving the effective signals to the greatest extent. Finally, the method is applied to field angle-stacked data for noise suppression followed by Teager-Kaiser energy attribute extraction. The results confirm its strong applicability and practicality.",
+        "keyPoints": [
+          "Phase-reconstructed deconvolutive adaptive S-transform filtering suppresses random noise in angle-domain seismic gathers while preserving coherent signals.",
+          "Synthetic and field tests support improved seismic data quality; phase reconstruction produces signal reconstruction errors below 1%."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3749504",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "Seismic denoising; adaptive S-transform",
+        "onlineDate": "2026-11-02",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11770388.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Seismic Inversion Method Based on Anisotropic Spatial-Structure Kriging with Autocorrelation Parameters of Random Media",
+        "doi": "10.1109/tgrs.2026.3749631",
+        "authors": "Baoli Wang, Yongqiang Tan, Jianwu Sun, Guangzhi Zhang, Xingyao Yin",
+        "abstract": "Subsurface media generally exhibit heterogeneity and anisotropic characteristics. The assumption that the spatial structure of subsurface media is isotropic does not conform to the actual spatial structural features of subsurface media. Considering the varying trends of spatial data in different directions, this paper integrates random media theory with the simple Kriging method to establish an anisotropic spatial structure Kriging interpolation method based on statistical characteristic parameters. First, logging data and seismic data are utilized to estimate the statistical characteristic parameters, which are employed to calculate the spatial correlation lengths and covariance functions of the subsurface medium in various directions, thereby yielding Kriging interpolation results that better match the actual spatial structural characteristics of the subsurface medium. Furthermore, this paper incorporates the Kriging interpolation results into the inversion objective function based on Bayesian theory. By using the QA-MCMC inversion algorithm, perturbation updates are performed on the objective function to obtain inversion solutions that satisfy the posterior distribution. Through comparative experiments with the traditional Kriging interpolation method, model tests and real data applications demonstrate that the Kriging interpolation results obtained by the proposed method more closely conform to the actual anisotropic spatial structural characteristics of the subsurface medium. The inversion results exhibit clearer thin layers and better lateral continuity, further verifying the feasibility and practicality of the method presented in this paper.",
+        "keyPoints": [
+          "Anisotropic spatial-structure kriging constrained by random-media statistics improves seismic inversion with clearer thin layers and better lateral continuity.",
+          "Model and field tests show that direction-dependent covariance constraints better represent subsurface spatial structure than conventional kriging."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3749631",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "Seismic inversion; anisotropic kriging",
+        "onlineDate": "2026-11-02",
+        "volume": "64",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11770402.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Pre-stack Inverse <i>Q</i> Filtering Method Constrained by Reweighted L <sub>p</sub> -Norm Regularization",
+        "doi": "10.1109/tgrs.2026.3749633",
+        "authors": "Xin Huang, Dongyong Zhou, Linkun Shi, Xiaotao Wen, Bo Li",
+        "abstract": "Subsurface medium absorption causes seismic wave energy attenuation, waveform distortion, and bandwidth compression, which significantly degrade the resolution of seismic data. For pre-stack seismic data, stratigraphic absorption attenuation varies with wave propagation paths, further distorting AVA response characteristics, reducing the lateral continuity of gathers, and further impair high-accuracy prestack reservoir characterization. To address this issue, this paper proposes a novel pre-stack seismic inverseQfiltering method based on reweighted Lp-norm regularization. First, we derive the forward modeling formula of prestack gathers in attenuative media under the horizontally layered medium assumption. Second, attenuation compensation is formulated as an inverse problem, and the Lp-norm regularization term is reweighted simultaneously. Finally, the alternating direction method of multipliers (ADMM) is utilized to obtain the optimal solution to achieve attenuation compensation of prestack seismic data. Targeting the sparsity of reflection coefficients, the proposed method takes reflection coefficients as inversion compensation objectives. By combining a reweighting function with the Lp-norm sparsity constraint, a reweighting matrix is dynamically constructed during iterations to adaptively adjust the strength of sparsity regularization. This enables accurate capture of reflection features at stratigraphic interfaces and full exploitation of amplitude information carried by reflection coefficients, ultimately achieving high-precision seismic attenuation compensation. Numerical model tests and field applications demonstrate that, compared with post-stack compensation and conventional L1-norm constrained inverseQfiltering, the proposed method effectively corrects amplitude and phase distortions and accurately recovers the AVA characteristics of pre-stack gathers. It achieves superior overall accuracy and noise robustness, and can furnish reliable data support for high-precision pre-stack seismic inversion and reservoir prediction.",
+        "keyPoints": [
+          "Pre-stack inverse-Q filtering with reweighted Lp regularization corrects amplitude and phase distortion and recovers AVA characteristics in numerical and field tests.",
+          "Improved compensation accuracy and noise robustness support high-resolution pre-stack inversion and reservoir characterization."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3749633",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "Inverse Q filtering; regularization",
+        "onlineDate": "2026-11-02",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11770377.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "A Novel Ultradeep Transient Electromagnetic Logging Based on Multicomponent Electric Sources",
+        "doi": "10.1109/tgrs.2026.3750392",
+        "authors": "Xiaozhuang Wang, Jie Gao, Yuzhu Wang, Shizhen Ke, Jun Zhu",
+        "abstract": "An electric-source transient electromagnetic (TEM) logging method is proposed for short-spacing ultradeep detection. Using generalized reflection-transmission theory and a fixed Talbot algorithm, triaxial magnetic and electric TEM responses in layered media are derived. Simulated voltages, geosignals, and field diffusion patterns are analyzed to investigate the detection properties and underlying mechanisms. The results show that magnetic TEM logging has limited sensitivity to deep resistive targets due to shielding by near-zone conductive formations. In contrast, boundary coupling enables electric TEM logging to detect both conductive and resistive targets under arbitrary dip angles, with earlier boundary responses and slower voltage decay. Detection distances quantified using voltage and geosignal thresholds further confirm the advantages of electric TEM logging in extending the detectable target and improving the depth of investigation. Deep detection properties of TEM logging are insensitive to transmitter-receiver spacing, and theoretical detection distance can reach the hundred-meter scale under the simulated conditions. Furthermore, a time-domain response interpretation framework is developed to rapidly estimate formation resistivity, dip angle, and distance to boundary (DTB). This study provide a theoretical basis for optimizing ultradeep EM logging tools and supporting proactive geosteering.",
+        "keyPoints": [
+          "Modeled electric-source transient electromagnetic logging detects conductive and resistive boundaries across dip angles, avoiding the deep resistive-target limitations of magnetic responses.",
+          "Under simulated conditions, detection reaches hundred-meter distances; a time-domain interpretation framework estimates formation resistivity, dip and distance to boundary for geosteering."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3750392",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Layered formation models",
+        "method": "Electric-source transient electromagnetic logging; reflection-transmission modeling",
+        "onlineDate": "2026-11-04",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Fully and Partially Coherent Scatterers Detection: Theoretical Analysis and Performance Comparison on Very High Resolution SAR Data",
+        "doi": "10.1109/tgrs.2026.3750404",
+        "authors": "Simona Verde, Cosmin Danisor, Gianfranco Fornaro, Antonio Pauciullo",
+        "abstract": "Persistent Scatterers (PS) and Distributed Scatterers (DS) detection is a key step in Multitemporal Differential Interferometric Synthetic Aperture Radar (MT-DInSAR) processing for the monitoring from the space of slow displacements of ground scatterers on the Earth. Available detection approaches - Generalized Likelihood Ratio Test (GLRT), Squeeze-SAR (SqueeSAR) and Component Analysis and Selection SAR (CAE-SAR) based detectors - were all designed assuming the absence of decorrelation, i.e. they implement a Fully-Coherent Detection (FCD) scheme. Starting from the theoretical analysis available in the literature, in this work we derive a Partially-Coherent Detection (PCD) scheme able to cope with single and (unfiltered and filtered) multilook data. We compare, under a fixed false alarm level, FCD and PCD schemes on both simulated and real data associated to a X-Band COSMO-SkyMed interferometric dataset. The work aims to provides for the first time evidences on experimental data of the effect of weighting of complex interferometric pairs in the process of PS and DS detection. Presented results show that, accounting for scattering coherence according to well-known, albeit basic angular and temporal decorrelation models, may lead to improvements in the detection of PS and DS, at both full and reduced resolution.",
+        "keyPoints": [
+          "Partially coherent scatterer detection accounts for angular and temporal decorrelation in multitemporal differential InSAR.",
+          "Simulations and COSMO-SkyMed data show improved persistent and distributed scatterer detection, supporting monitoring of slow ground displacement."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3750404",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "SAR coherent-scatterer detection",
+        "onlineDate": "2026-11-04",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11774911.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Model Uncertainty Quantification in Seafloor Topography from Satellite Altimetry-Derived Gravity",
+        "doi": "10.1109/tgrs.2026.3750154",
+        "authors": "Ziwei Deng, Xiaohui Liu, Ling Peng, Chao Wang",
+        "abstract": "For mapping high-precision seafloor topography, inverting bathymetry from satellite altimetry-derived gravity data offers a highly cost-effective approach. To assess the quality and reliability of a seafloor topographic map, it is essential to quantify the uncertainty in inverted bathymetry. Existing inversion methods for bathymetry implicitly assume that errors follow an idealized white noise distribution. However, this assumption may be violated due to the inherent complexity and variability of deep-sea topography, with inversion residuals exhibiting spatial heterogeneity that correlates with topographic undulations. Building on advances in interval prediction, i.e., conformal prediction (CP), this study suggests a new inference framework for seafloor topography that incorporates locally weighted inductive conformal prediction (LWICP) to quantify uncertainty in seafloor topography mapping. The most outstanding advantage of LWICP is that it is data-driven and introduces a local weighting strategy to address spatial heterogeneity in inversion residuals, enabling spatially adaptive uncertainty quantification for bathymetric point predictions from different inversion models. LWICP is applicable to various bathymetry inversion methods, including three primary methods demonstrated in this paper. Experiments across three deep-sea study areas with distinct geomorphological characteristics in the Western Pacific show that the proposed LWICP method achieves empirical coverage rates of 90.03%–92.01% and 95.04%–95.58% at nominal confidence levels of 0.90 and 0.95, respectively. Compared with the three baseline uncertainty quantification methods, LWICP reduces the average uncertainty by 24.01%–38.43%, while adaptively capturing the dependence of inversion uncertainty on topographic variability. The source code for the proposed LWICP method is publicly available at https://doi.org/10.5281/zenodo.22139793.",
+        "keyPoints": [
+          "Locally weighted conformal prediction provides spatially adaptive uncertainty for gravity-derived bathymetry, with coverage close to nominal 90% and 95% levels in three Western Pacific areas.",
+          "Compared with three baseline approaches, average uncertainty falls by 24.01%–38.43% while retaining its dependence on seafloor relief."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3750154",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Western Pacific",
+        "method": "Satellite gravity bathymetry; locally weighted conformal prediction",
+        "onlineDate": "2026-11-05",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Fast Asymptotic Modeling of Remote Acoustic Reflections From TTI Reflectors in VTI Boreholes: Monopole Excitation",
+        "doi": "10.1109/tgrs.2026.3750643",
+        "authors": "Tian Lin, Jiaqi Xu, Hengshan Hu",
+        "abstract": "Acoustic remote-reflection logging is widely used for characterizing geological structures surrounding boreholes, but in anisotropic formations, reflected-wave propagation exhibits strong directional dependence and mode-coupling effects, and conventional numerical simulations become computationally expensive for large-scale remote-detection problems. Existing asymptotic studies mainly focus on isotropic or simplified anisotropic models, leaving a gap in fast analytical methods for reflections from tilted transversely isotropic (TTI) interfaces received in vertically transversely isotropic (VTI) boreholes. To address this, a high-frequency asymptotic method based on generalized ray theory and the method of steepest descent (MSD) is developed for remote reflections in VTI boreholes. Under far-field conditions, borehole radiation, interface reflection, and reflected-wave reentry are asymptotically treated via successive MSD approximations. Generalized ray theory with Snell’s law determines the reflection path, yielding a compact frequency-domain formulation that requires only a single inverse Fourier transform to obtain transient responses. Finite-difference simulations validate the asymptotic solution at the waveform level for TTI formations, demonstrating good agreement in reflected-wave arrivals and waveform characteristics under representative anisotropic conditions. The method is applied to the Mesaverde Group and Green River Formation to analyze remote reflection responses in realistic sedimentary environments.",
+        "keyPoints": [
+          "A generalized-ray asymptotic method models remote acoustic reflections from tilted anisotropic interfaces in vertically anisotropic boreholes.",
+          "Agreement with finite-difference simulations supports fast characterization of formations surrounding boreholes, with applications to Mesaverde and Green River sedimentary settings."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3750643",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Mesaverde Group; Green River Formation",
+        "method": "Borehole acoustics; anisotropic wave modeling",
+        "onlineDate": "2026-11-05",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11775856.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Multi-Parameter Seismic Petrophysical Inversion Constrained by Rock Physics Modeling in Tight Sandstone Gas Reservoirs",
+        "doi": "10.1109/tgrs.2026.3750947",
+        "authors": "Han Jin, Zhiqi Guo, Zhifang Yang, Danyu Zhao, Cai Liu",
+        "abstract": "Accurate estimation of petrophysical parameters is critical for characterizing tight sandstone gas reservoirs. However, the complex relationships between petrophysical attributes and frequency-dependent elastic behaviors pose considerable challenges to reliable seismic prediction. To tackle this problem, this study develops a rock-physics-constrained seismic petrophysical inversion framework for the quantitative estimation of multiple reservoir parameters. A key feature of the proposed method is the integration of a frequency-dependent rock physics model into the forward modeling operator of seismic inversion. This comprehensive model incorporates the effects of mineralogical composition, pore structure, and mixed fluid distribution, and computes low-frequency elastic properties to guarantee frequency consistency for seismic-band modeling. Additionally, a model-based workflow is adopted to estimate microcrack porosity and fluid-patch parameter from well log data. These calibrated parameters, together with well-log-derived clay content, porosity, gas saturation, and permeability, are utilized to build initial models via Kriging extrapolation for Bayesian stochastic nonlinear inversion. Synthetic tests under both noise-free and noisy scenarios verify that the proposed method can reliably estimate petrophysical parameters, with inverted results consistent with the true models. Field seismic data applications further demonstrate that the inverted results match well with logging measurements. Overall, the integration of frequency-dependent rock physics modeling and Bayesian stochastic nonlinear inversion enables robust and quantitative multi-parameter characterization of tight sandstone gas reservoirs.",
+        "keyPoints": [
+          "Frequency-dependent rock physics and Bayesian stochastic inversion jointly estimate multiple petrophysical parameters in tight sandstone gas reservoirs.",
+          "Synthetic and field tests recover parameters consistent with reference models and well logs, supporting quantitative reservoir characterization."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3750947",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "Seismic petrophysical inversion; rock physics",
+        "onlineDate": "2026-11-06",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780283.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Land-Ocean Transfer Learning for Global 1 Arc-Second DEM Super-Resolution",
+        "doi": "10.1109/tgrs.2026.3751156",
+        "authors": "Chaofan Yang, Chenhao Wu, Mingjun Yang, Bo Zhang, Danfeng Hong, Meng Zhang, Qi Wang, Xiaomeng Huang, Chenhu Huang, Haifeng Zhang",
+        "abstract": "High-resolution global digital elevation models (DEMs) are essential for coastal and marine research, yet publicly available global bathymetric DEMs remain limited to 15 arc-second resolution. Producing a seamless 1 arc-second global DEM is challenging because high-resolution marine DEM data are scarce and LR-HR DEM pairs often come from different elevation products. Unlike prior DEM super-resolution studies focused on regional or synthetic-degradation settings, we formulate global land–ocean reconstruction as real cross-product super-resolution and propose GSDEM, integrating land–ocean transfer learning with a Swin Transformer backbone, SimpleGate-based feed-forward design, and cascaded ×3 followed by ×5 reconstruction. GSDEM is pretrained on large-scale terrestrial DEMs and fine-tuned on coastal and marine DEMs to transfer terrain knowledge from land to ocean. Compared with marine-only training, land–ocean transfer learning reduces mean RMSE, MAE, and Slope RMSE by 18%, 19%, and 20%, respectively. Across ten spatially independent test regions, GSDEM achieves the lowest RMSE in all cases. Compared with representative CNN-, GAN-, and Transformer-based learning baselines, GSDEM reduces average RMSE, MAE, and Slope RMSE by 9%, 11%, and 12%, respectively, improves PSNR by up to 2.9 dB, and increases mean SSIM to 0.9985. Applying GSDEM to GEBCO 2025 generates GLOD-1s, a seamless global 1 arc-second land–ocean DEM of about 2.4 TB. ICESat-2 ATL24 validation yields an overall RMSE of 2.75 m, and NCEI trackline-based checks support stable deep-ocean reconstruction. GLOD-1s provides a high-resolution elevation baseline for global coastal and marine applications.",
+        "keyPoints": [
+          "Land–ocean transfer learning generates a global 1 arc-second DEM from GEBCO 2025 and reduces elevation errors relative to marine-only training.",
+          "Independent test regions and ICESat-2 validation support improved coastal and marine terrain reconstruction, providing a high-resolution global elevation baseline."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3751156",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Global land and ocean",
+        "method": "DEM super-resolution; transfer learning",
+        "onlineDate": "2026-11-06",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780260.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Time-Lapse Seismic Inversion Based on Ensemble Smoother with Multiple Data Assimilation and Probabilistic Pattern Transformation",
+        "doi": "10.1109/tgrs.2026.3751180",
+        "authors": "Bo Yu, Jialiang Xu, Songling Li, Yamei Cao, Shichao Wang, Bing Zhang",
+        "abstract": "Ensemble-based inversion integrates information on reservoir dynamics with time-lapse seismic data to quantify subsurface property changes, supporting reservoir monitoring and remaining oil prediction. However, the Gaussian prior representation commonly adopted in these frameworks may inadequately capture the non-Gaussian characteristics of reservoir-induced parameter changes, which can compromise inversion accuracy. To address this issue, a probabilistic pattern transformation approach is proposed and incorporated into a time-lapse seismic inversion framework based on the ensemble smoother with multiple data assimilation (ESMDA), yielding PT-ESMDA. Using time-lapse ESMDA (T-ESMDA) as its basic framework, PT-ESMDA estimates relative impedance differences from the baseline and monitor seismic datasets. The proposed transformation keeps the model parameters Gaussian-distributed during ensemble updating and restores their distribution to that constrained by well-log data or reservoir dynamics after assimilation. PT-ESMDA can effectively address the mismatch between the non-Gaussian distribution of parameter differences and the prior Gaussian assumption underlying the ensemble-based model updater, thereby improving the accuracy of ensemble-based inversion. Synthetic experiments and 3D field data tests demonstrate that PT-ESMDA provides inversion results that match reservoir dynamics better than those obtained using conventional T-ESMDA.",
+        "keyPoints": [
+          "Probabilistic pattern transformation improves ensemble-based time-lapse seismic inversion by reconciling non-Gaussian parameter changes with Gaussian assimilation updates.",
+          "Synthetic and 3D field tests better match reservoir dynamics than conventional ensemble smoothing, supporting monitoring of subsurface property changes."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3751180",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Method-focused",
+        "method": "Time-lapse seismic inversion; ensemble smoothing",
+        "onlineDate": "2026-11-06",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780614.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "A Multi-track InSAR deformation field mosaicking algorithm incorporating external GNSS constraints and a robust Kalman filter for mining areas",
+        "doi": "10.1109/tgrs.2026.3751214",
+        "authors": "Shuangcheng Zhang, Jingtao Li, Ning Liu, Zhipeng Ren, Jinzhao Si, Fan Wen, Sijiezi Li, Shuai Gao",
+        "abstract": "Interferometric synthetic aperture radar (InSAR) enables precise deformation mapping and has been widely used in mining areas. However, its limited single-track/frame coverage necessitates multi-orbit/frame mosaicking, which introduces inconsistencies in reference frames, viewing geometries and noise. To address these issues, we have developed a multi-orbit deformation field mosaicking algorithm framework. This framework integrates coherence-weighted observations, external GNSS constraints and a robust Kalman filter. It is specifically designed to enhance robustness in regions characterised by large-gradient deformation and sparse GNSS coverage. Between March 2017 and December 2023, we processed 3,852 Sentinel-1 interferograms covering six frames over the northern Shaanxi mining area. The inter-frame relative observation equation was derived by averaging overlapping regions using coherence weighting. Time series data from GNSS stations were used as absolute constraints, and a leave-one-station-out cross-validation strategy was adopted. In each fold, two stations were used as constraints, while the remaining station was completely withheld for validation. The robust Kalman filter then estimated frame-wise systematic deviations, yielding a vertically unified deformation field with spatial continuity. Validation against nine overlapping zones and leave-one-station-out GNSS validation demonstrated that the proposed method reduces the root mean square error (RMSE) in overlapping areas by 30.7% and decreases the RMSE and mean absolute error (MAE) relative to GNSS measurements by 30% and 28% respectively. The 95% confidence intervals were obtained by bootstrap resampling. We further compared the Kalman filter with least-squares adjustment and analyzed the effect of orbital incidence-angle differences on multi-track InSAR, and we discuss the limitations of constant-bias correction. Results show that the Kalman filter preserves the absolute GNSS datum more effectively than least-squares adjustment and mitigates overlap inconsistencies, while pixel-wise incidence angles reduce geometry-induced discrepancies. These results confirm the suitability of the framework for large-scale, high-precision deformation monitoring and risk management in mining regions.",
+        "keyPoints": [
+          "GNSS-constrained robust Kalman filtering mosaics six InSAR frames over northern Shaanxi, reducing overlap RMSE by 30.7%.",
+          "Independent GNSS validation shows improved deformation accuracy and datum preservation, supporting large-scale monitoring of mining-induced ground motion."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3751214",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Northern Shaanxi, China",
+        "method": "InSAR; GNSS; robust Kalman filtering",
+        "onlineDate": "2026-11-06",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11779521.pdf",
+        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "In Situ Demonstration of Passive Radar Using HF Jovian Bursts as a Source for Echo Detection",
+        "doi": "10.1109/tgrs.2026.3751587",
+        "authors": "Thorsteinn Hanning Kristinsson, Sean T. Peters, Joana R. C. Voigt, Gregor Steinbrügge, Christopher W. Hamilton, Serina Diniega, Jonathan Williams, Gustavo Alfonso, Andrew Romero-Wolf",
+        "abstract": "We present a single-channel passive radar experiment observing a Jovian decametric radio burst and its reflection off a cliff at Dante’s View in Death Valley, California. The system setup uses a high-frequency (HF) band active dipole antenna and high-bandwidth software defined radio (SDR). We describe the prediction of suitable windows for Jovian burst observation, along with initial signal processing results of recorded signals to detect the reflection and measure the path difference time delay. We then use a geometric model to convert the delay time to a set of reflection points given the knowledge of Jupiter’s position in the sky and a digital elevation model (DEM) at the field site. Our results provide the first demonstration for using Jovian decametric radio bursts as a source for passive echo detection, which is a critical step toward developing a low-resource passive HF radar system for terrestrial and planetary radar missions. We highlight that this work is particularly relevant for passive sounding of Jupiter’s icy moons, where Jovian radio bursts represent a powerful illumination source for passive sounding and a dominant interferer for active HF radar systems.",
+        "keyPoints": [
+          "A single-channel field experiment detects a Jovian radio burst reflected from a Death Valley cliff and measures the reflected-path time delay.",
+          "Combining the delay with Jupiter’s position and a terrain model constrains reflection points, demonstrating a low-resource passive HF radar concept for terrestrial and planetary use."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3751587",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Dante’s View, Death Valley, California",
+        "method": "Passive HF radar; Jovian decametric illumination",
+        "onlineDate": "2026-11-09",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "A Two-Stage Airborne Vector Gravimetry Method Based on Error Decoupling and Frequency-Division Correction",
+        "doi": "10.1109/tgrs.2026.3751811",
+        "authors": "Wenkai Xiang, Shaokun Cai, Zhiming Xiong, Guowei Pan, Juliang Cao, Ruihang Yu, Meiping Wu",
+        "abstract": "High-precision gravity vector data are essential for geological structure interpretation and resource exploration. Strapdown airborne vector gravimetry is the mainstream technique for efficient medium-to-high frequency gravity field acquisition. However, closed-loop coupling between horizontal gravity disturbance and attitude error has long constrained its horizontal accuracy. To tackle this limitation, we deduce the multi-source error propagation law of strapdown gravity vector measurement, and quantitative analysis confirms closed-loop coupling as the core factor degrading horizontal precision. On this basis, we propose a two-stage airborne vector gravimetry method based on error decoupling and frequency-division correction. In the error decoupling stage, we design a gyro-standalone attitude update (GSAU) framework to isolate the reverse error transmission channel where gravity disturbances contaminate attitude computation, achieving mechanistic decoupling between attitude errors and gravity signals. In the error correction stage, a tapered-band division complementary filtering (TBDCF) module is constructed for frequency-division correction, which suppresses Gibbs ringing artifacts induced by traditional frequency-domain correction and realizes measured gravity data calibration constrained by EGM2008. Airborne gravimetry experiments show that at 3.6 km half-wavelength resolution, the internal consistency accuracies reach 0.77, 0.92 and 0.45 mGal for east, north and upward components respectively. Relative to the conventional scheme, horizontal and upward internal consistency accuracy gains exceed 66% and 33%, respectively. Requiring only mechanism-level optimization and algorithmic improvements, the method needs no extra hardware and integrates directly into existing strapdown airborne gravimetry systems.",
+        "keyPoints": [
+          "Two-stage airborne vector gravimetry decouples attitude and gravity errors and applies frequency-division correction, achieving 0.77, 0.92 and 0.45 mGal component consistency at 3.6 km half-wavelength.",
+          "Internal consistency improves by over 66% horizontally and 33% vertically relative to the conventional scheme, without requiring additional hardware."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3751811",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Airborne survey",
+        "method": "Strapdown vector gravimetry; gyro-standalone attitude update; complementary filtering",
+        "onlineDate": "2026-11-09",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "GlaTMNet: A Universal Frequency-Aware State Space Model for High-Precision Glacier Mapping",
+        "doi": "10.1109/tgrs.2026.3752172",
+        "authors": "Fawei Kang, Xin Luo, Zhaofeng Deng",
+        "abstract": "Glaciers serve as critical indicators of climate change and as major natural freshwater reservoirs. High-precision glacier mapping is essential for assessing the climate impacts and safeguarding water resources. However, accurate glacier mapping remains challenging in complex mountainous environments. The presence of supraglacial debris, seasonal snow, glacial lakes, and floating thin ice severely complicates glacier identification, thereby significantly degrading mapping accuracy. In addition, existing deep learning approaches often generalize poorly across heterogeneous topography and multi-source satellite imagery. This vulnerability primarily arises because they over-rely on localized spatial features while underutilizing informative frequency-domain representations and failing to model the long-range spatial dependencies needed for robust, transferable feature extraction. To address these limitations, we propose a Glacier Twin-Mamba Network (GlaTMNet) for precise glacier delineation by integrating global contextual modeling with local feature extraction. Specifically, to overcome the trade-off between semantic integrity and boundary crispness, GlaTMNet innovates a frequency-aware bidirectional feature fusion strategy. Moving beyond conventional spatial models, it explicitly decouples hierarchical features in the frequency domain. This interactive two-way exchange leverages global semantics to maintain glacier continuity, while using high-frequency details to sharply delineate complex boundaries. Furthermore, to facilitate robust learning of glacier characteristics across diverse regions and satellite sensors, we construct a high-quality, multi-source glacier benchmark dataset using Landsat 5/7/8/9 and Sentinel-2 imagery. Extensive experiments on this benchmark dataset demonstrate that GlaTMNet achieves a state-of-the-art mean Intersection over Union (mIoU) of 97.07%. Compared to existing mainstream deep learning methods, the proposed network exhibits superior segmentation accuracy and robust performance. Notably, GlaTMNet demonstrates remarkable capability in highly complex terrain, effectively mitigating misclassifications induced by terrain shadows and successfully distinguishing glaciers from challenging background classes such as glacial lakes and floating thin ice. Ablation studies quantitatively confirm that incorporating a Digital Elevation Model (DEM) yields a substantial mIoU improvement of 2.48%, particularly in refining ambiguous ice boundaries. Overall, these results highlight GlaTMNet’s strong potential for accurate, large-scale glacier inventories across diverse and challenging mountainous environments.",
+        "keyPoints": [
+          "GlaTMNet combines global context and frequency-aware feature fusion to map glaciers, achieving 97.07% mean intersection over union on a multisensor benchmark.",
+          "Adding elevation data improves mean intersection over union by 2.48%, supporting glacier inventories in complex mountainous terrain."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3752172",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "",
+        "method": "Frequency-aware Twin-Mamba segmentation of Landsat and Sentinel-2 imagery",
+        "onlineDate": "2026-11-10",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Multi-frequency microwave radiometry for estimation of the soil moisture profile: A machine learning approach",
+        "doi": "10.1109/tgrs.2026.3752543",
+        "authors": "Foad Brakhasi, Jeffrey P. Walker, Jasmeet Judge, Pang-Wei Liu, Xiaoji Shen, Nan Ye, Xiaoling Wu, In-Young Yeo, Richa Prajapati, Edward Kim, Yann Kerr, Thomas Jackson",
+        "abstract": "L- and P-band radiometry have different emission depths, potentially providing important information on the soil moisture profile. The performance of four machine learning algorithms, including Random Forest (RF), eXtreme Gradient Boosting (XGBoost), Support Vector Regression (SVR), and Deep Learning (DL), were compared for estimating the soil moisture profile using combined L- and P-band radiometry observations obtained during a long-term (2017-2021) tower-based experiment in Australia. The soil moisture profile was estimated using i) a second-order polynomial, parameterized by its three coefficients (Pn2), and ii) a Layer-Wise Sequential (LWS) approach, estimating soil moisture at each of the twelve depth intervals in sequence. Results showed that the RF and XGBoost consistently outperformed SVR and DL algorithms, achieving maximum cross-validated r² values of 0.60 (RF) and 0.59 (XGBoost) for Pn2, and 0.66 (RF) and 0.67 (XGBoost) for LWS. Feature importance analysis revealed a clear depth dependency: when trained across all land cover conditions (bare soil, grass, wheat, and corn) simultaneously, L-band Brightness Temperature (TB) was the leading predictor for shallow layers (0–10 cm), with P-band TB and Normalized Difference Vegetation Index (NDVI) also contributing strongly; however, when models were fitted separately for each land cover type, P-band TB consistently emerged as the leading feature under bare soil, grass, and wheat, while NDVI (an indicator of vegetation water content) and its derived vegetation indices became dominant under corn. At deeper layers, the sequentially propagated soil moisture estimates from shallower layers became the primary predictors, confirming the complementary roles of L- and P-band across different surface conditions and soil depth ranges. Independent testing further showed that the RF algorithm with the LWS method outperformed other algorithms and functions, achieving an average soil moisture estimation depth of ~30 cm with a root mean square error (RMSE) of less than 0.04 m3/m3and correlation (R) of 0.82. Thus, this study has demonstrated that machine learning algorithms can be employed as an alternative to complex passive microwave emission models for estimating the soil moisture profile using combined L- and P-band radiometry.",
+        "keyPoints": [
+          "Combined L- and P-band radiometry with layer-wise random-forest estimation retrieves soil-moisture profiles to about 30 cm, with independent-test RMSE below 0.04 m³/m³ and correlation 0.82.",
+          "Predictor importance varies with depth and land cover, showing complementary microwave-band sensitivity and offering an alternative to complex passive-emission models."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3752543",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Australia",
+        "method": "L- and P-band microwave radiometry; random-forest soil-moisture inversion",
+        "onlineDate": "2026-11-11",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Theoretical Bounds on Detectability of Tunnel-Induced Subsidence using SBAS-InSAR",
+        "doi": "10.1109/tgrs.2026.3752975",
+        "authors": "Lakshmi Annamalai, Imran Ahmed Syed, Bishwajit Sharma, Arshad Jamal",
+        "abstract": "Tunnel-induced ground subsidence can progressively compromise overlying infrastructure, making reliable monitoring essential for urban risk management. Although SBAS-InSAR enables wide-area, millimeter-level deformation monitoring, its ability to detect tunnel-induced settlement is fundamentally limited by interferometric phase noise, coherence, sensor resolution, and tunnel geometry. Existing studies are largelyposterior, demonstrating detection after deformation has been observed, with limited capability fora priorifeasibility assessment. This article develops a theoretical framework that establishes closed-form detectability limits for tunnel-induced subsidence under SBAS-InSAR. By coupling Peck’s settlement model with a Cramér– Rao bound on interferometric phase variance and the SBAS inversion geometry, analytical expressions are derived for the minimum detectable tunnel length, width, and depth, as well as the maximum detectable depth, as functions of radar wavelength, spatial resolution, coherence, and soil properties. The bounds are evaluated across five radar bands (P, L, S, C, and X) and corroborated through SBAS time-series simulations, which show close agreement with the predicted thresholds. A Sentinel-1 case study over the Dangjin tunnel construction site in South Korea provides a relative, field-based illustration of the coherence-dependent detectability mechanism. The proposed framework delineates the blind zones of SBAS-InSAR and enablesa prioriassessment of monitoring feasibility, providing a principled basis for sensor selection, acquisition planning, and monitoring-cost optimization.",
+        "keyPoints": [
+          "Coupling a settlement model, phase-noise bounds and SBAS geometry yields analytical detectability limits for tunnel-induced subsidence, corroborated by time-series simulations.",
+          "A Sentinel-1 tunnel case illustrates coherence-dependent detection; the framework identifies monitoring blind zones and supports sensor selection before construction."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3752975",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Dangjin, South Korea",
+        "method": "SBAS-InSAR; Peck settlement model; Cramér–Rao bounds",
+        "onlineDate": "2026-11-12",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "A Curvilinear-Grid Eikonal Framework for Passive Seismic Source Location in Anisotropic Media: Theory and Numerical Validation",
+        "doi": "10.1109/tgrs.2026.3753029",
+        "authors": "Xiaole Zhou, Haiqiang Lan, Gaoshan Guo",
+        "abstract": "Accurate localization of passive seismic sources is important for geophysical applications such as reservoir characterization and seismic-hazard assessment. Traveltime-based location methods are widely used for this purpose, but their accuracy can be significantly affected by complex surface topography and seismic anisotropy, which alter seismic traveltimes and may lead to biased source parameters when these effects are neglected or inadequately represented. To address this issue, we develop a passive-source location framework based on a topography-dependent eikonal equation formulated for anisotropic media on boundary-conforming curvilinear grids. The hypocenter is determined by globally minimizing a stationpair double-difference traveltime objective function, in which the origin time is eliminated, and the origin time is subsequently estimated from the absolute-traveltime residuals with the hypocenter fixed. Synthetic experiments involving complex topography and anisotropy are conducted to evaluate the accuracy, computational performance, and sensitivity of the method to observational and modeling errors. The results show that the proposed framework provides accurate hypocenter and origin-time estimates under various model configurations, whereas neglecting topographic or anisotropic effects can produce systematic biases in the estimated source parameters. The proposed method provides an effective traveltime-based approach for passive-source location in complex topographic and anisotropic media.",
+        "keyPoints": [
+          "A boundary-conforming anisotropic eikonal framework locates passive seismic sources by minimizing station-pair double-difference traveltimes, then estimates origin time separately.",
+          "Synthetic tests recover accurate source parameters across complex models and show systematic location biases when topography or anisotropy is neglected."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3753029",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Synthetic topographic and anisotropic models",
+        "method": "Curvilinear-grid eikonal modeling; double-difference source location",
+        "onlineDate": "2026-11-12",
+        "volume": "64",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11793746.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "Deep Learning Inversion for Electrical Resistivity Tomography with Dynamic Hybrid Supervision",
+        "doi": "10.1109/tgrs.2026.3753294",
+        "authors": "Weixin Zhang, Yafei Wang, Guanqun Zhou, Yongxin Gao, Shengzhe Si, Yong Xu, Fangkun Zheng, Jinsuo Liu, Ya Dong",
+        "abstract": "Karst development can induce roof instability, differential settlement, and soil cave collapse, challenging cross‑river bridge foundations. Electrical resistivity tomography (ERT), a method sensitive to groundwater, is a key geophysical technique for detecting karst zones. Inversion of the subsurface electrical structure remains ill-posed and unstable. Deep learning has been widely adopted for such inverse problems due to its strong nonlinear mapping capabilities. However, data-driven supervised training is the current mainstream approach. It relies on large amounts of labeled data. Inversion and generalization are limited by sample diversity, while physical information in apparent resistivity remains unexploited. Although physics-driven iterative methods, such as the Gauss-Newton method, ignore the graphical information in apparent resistivity, they are strongly constrained by physics and naturally complement supervised training. To this end, we propose a dynamic hybrid training strategy based on knowledge distillation, a hybrid loss function, and a dynamic intervention scheme. First, a high-capacity U-Net with residual blocks was constructed as the inversion network. Second, the Gauss-Newton method is used to construct the physical supervision loss function, applied as a soft constraint with dynamic intervention, so that the network can simultaneously learn the apparent resistivity mapping information and the underlying physical law information from the database. Numerical simulations and field tests show that the hybrid supervised training method improves the imaging precision of anomalies and the fit to observed data. It represents a promising hybrid supervised training approach for resistivity inversion networks.",
+        "keyPoints": [
+          "Dynamic hybrid supervision combines residual U-Net inversion with Gauss–Newton physical constraints and knowledge distillation for electrical resistivity tomography.",
+          "Numerical and field tests improve anomaly imaging and observed-data fit, supporting subsurface characterization where karst threatens bridge foundations."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3753294",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Karst-bearing bridge foundations",
+        "method": "Electrical resistivity tomography; dynamic hybrid supervision; Gauss–Newton constraints",
+        "onlineDate": "2026-11-12",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Three-Dimensional Parallel Inversion of Controlled-Source Electromagnetic Data Using Dual Unstructured Meshes",
+        "doi": "10.1109/tgrs.2026.3753473",
+        "authors": "Yixin Ye, Ruodan Yang, Zhixin Liu, Shengping Gong, Chaofeng Wu",
+        "abstract": "Three-dimensional (3-D) numerical inversion of controlled-source electromagnetic (CSEM) data is the current trend for geophysical prospecting. In this paper, we propose a 3-D parallel inversion approach for CSEM data based on dual unstructured meshes. The forward modeling is employed using an unstructured finite element method, while the inversion problem is solved using the computationally efficient limited-memory Broyden–Fletcher–Goldfarb–Shanno (L-BFGS) method, which employs the reciprocity theorem to compute the sensitivity. This paper adopts dual unstructured meshes for forward and inverse modeling separately. The inversion mesh is used for discretizing model parameters. The forward mesh is locally refined from the inversion mesh based on frequency, field source, receiver positions, and the distance between elements and these points. This dual-mesh strategy reduces singularities at source positions and improves modeling accuracy at receiver positions without increasing the number of inversion parameters, thereby enhancing the inversion efficiency and flexibility of CSEM data with multi-sources and multi-frequencies. Subsequently, an MPI-based parallel strategy is implemented to enhance computational efficiency. The convergence and reliability of the proposed algorithm are validated through single anomaly model, basin model and complex model cases. It is further applied to field data in Karamay region in Xinjiang Province, China, to test its applicability. Results demonstrate that the algorithm exhibits a certain degree of noise resistance and good reliability, further validating its practicality and robustness.",
+        "keyPoints": [
+          "Dual unstructured meshes separate forward discretization from inversion parameters, while L-BFGS optimization and MPI parallelization improve 3-D controlled-source electromagnetic inversion.",
+          "Synthetic anomaly and basin tests and Karamay field data demonstrate reliable recovery and noise resistance without expanding the parameter set for local forward-mesh refinement."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3753473",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Karamay, Xinjiang, China",
+        "method": "3-D controlled-source electromagnetic inversion; finite elements; MPI parallelization",
+        "onlineDate": "2026-11-12",
+        "volume": "64",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11793745.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Seismic Blind Deconvolution Based on Nested EM-SMC Algorithm",
+        "doi": "10.1109/tgrs.2026.3753511",
+        "authors": "Dokku Tejaswi, Nakka Shekhar, Anup Kumar Mandpura, Sunil Chinnadurai, Karthikeyan Elumalai",
+        "abstract": "Seismic blind deconvolution is an ill-posed problem due to unknown source wavelet and reflectivity sequence. In this work, we propose a nested blind deconvolution method, which combines both Expectation-Maximization (EM) and Sequential Monte Carlo (SMC) method for simultaneous estimation of both wavelet and reflectivity sequence. In the proposed work, we initially assume priors for wavelet, reflectivity sequence, and noise. The EM method estimates hyperparameters of assumed priors. Meanwhile, SMC estimates posterior distributions by leveraging prior distributions within a Bayesian inference method. The proposed method is applied on synthetic, field, and well-log datasets for deconvolution. Quantitative metrics like Signal-to-Noise Ratio (SNR), Mean Square Error (MSE), and Structural Similarity Index Measure (SSIM) are used to evaluate the proposed method. Results indicate that the proposed method accurately estimates the wavelet and reflectivity sequence when applied to synthetic dataset, field dataset, and well-log datasets.",
+        "keyPoints": [
+          "A nested expectation-maximization and sequential Monte Carlo method jointly estimates seismic source wavelets and reflectivity sequences within a Bayesian framework.",
+          "Synthetic, field and well-log tests show accurate wavelet and reflectivity estimates, addressing the coupled unknowns that make blind deconvolution ill posed."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3753511",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Synthetic, field and well-log datasets",
+        "method": "Seismic blind deconvolution; expectation-maximization; sequential Monte Carlo",
+        "onlineDate": "2026-11-12",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Space-time adaptive 3-D forward modeling algorithm for semi-airborne transient electromagnetic method with IP effect",
+        "doi": "10.1109/tgrs.2026.3753615",
+        "authors": "Peihang Xie, Yanfu Qi, Yuhui Zhao, Chenchen Shu, Shuangyan Yang, Hui Chen",
+        "abstract": "The coupling between the induced polarization (IP) effect and electromagnetic induction significantly complicates the semi-airborne transient electromagnetic (TEM) diffusion process, leading to substantial distortion of the observed responses. High-precision 3-D forward modeling of IP effects imposes stringent requirements on mesh quality and time-step discretization. Traditional manual mesh generation and time-step discretization methods rely heavily on empirical judgment, which is subjective and requires a high level of user expertise, thereby seriously restricting the popularization and application of 3-D forward modeling technology. To address this limitation, we develop a 3-D forward modeling algorithm based on the space-time adaptive finite-element method. This algorithm requires only a very coarse initial mesh and time step, and subsequently employs the adaptive strategy to simultaneously refine the spatial mesh and time step to obtain high‑accuracy forward modeling results. To some extent, this reduces the dependence on prior experience and improves the usability of the algorithm. First, the Caputo fractional derivative is introduced to incorporate the Cole-Cole model into the time-domain finite-element governing equations, enabling 3-D simulation of semi-airborne TEM responses with IP effects directly in the time domain. To alleviate the storage requirement and computational burden arising from the memory-dependent nature of the fractional derivative, the sum-of-exponentials (SOE) approximation is adopted. A space-time adaptive optimization strategy is established. A temporal posterior error is defined based on the continuity of observation data over time, while a spatially weighted hybrid posterior error is derived from the continuities of tangential magnetic fields and normal current densities. These error indicators are used to guide the automatic local refinement of time steps and mesh cells, achieving synchronous space-time optimization. Finally, the effectiveness of the proposed algorithm is validated using a polarizable half-space model and polarizable anomalous body models with topography. Numerical results demonstrate the validity of the proposed method. This method offers an effective path for high‑accuracy 3-D forward modeling of complex polarizable geological models. It also exhibits good user‑friendliness, and is expected to effectively promote the practical application of 3-D forward modeling techniques.",
+        "keyPoints": [
+          "A space-time adaptive finite-element algorithm models semi-airborne transient electromagnetic responses with induced polarization, refining meshes and time steps from coarse inputs.",
+          "Tests on polarizable half-space and topographic anomaly models validate the method, reducing dependence on manual discretization expertise."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3753615",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "",
+        "method": "Space-time adaptive finite-element transient electromagnetic modeling",
+        "onlineDate": "2026-11-16",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Stepwise Azimuthal Seismic Inversion for Fracture Prediction in Orthorhombic Media based on Modified Reflection Coefficient",
+        "doi": "10.1109/tgrs.2026.3754088",
+        "authors": "Bing Wang, Xingyao Yin, Zhengqian Ma, Kun Lang, Liangyi Deng, Kun Li",
+        "abstract": "Media with orthorhombic symmetry are widely prevalent in nature. The inversion of anisotropic parameters in orthorhombic media is essential for reservoir identification, reserve estimation, and development plan optimization, playing a fundamental role in hydrocarbon exploration. However, due to the large number of parameters involved and the significant differences in their contributions to the reflection coefficients, multi-parameter simultaneous inversion in orthorhombic anisotropic media is generally ill-posed and unstable. To address this issue, a modified PP-wave reflection coefficient approximation is derived, and a stepwise azimuthal seismic inversion is proposed. Firstly, to reduce the number of inversion parameters and to minimize the variations in their contribution to the reflection coefficients, a novel reflection coefficient approximation for orthorhombic anisotropic media, dependent on only five parameters, is derived using a parameter-combination strategy. Mathematical experiments confirm the sufficient accuracy of the proposed equation, in which all parameters are physically well-defined and exhibit comparable contributions. Based on the rock-physical relationships among these parameters, fracture detection can be effectively conducted. Also, by exploiting the distinct variation patterns of parameter contributions across different symmetry planes, the reflection coefficient can be decomposed into an isotropic background and components associated with different symmetries, leading to a stepwise azimuthal seismic inversion approach. Ultimately, each step of the inversion is implemented within a Bayesian framework by leveraging a Gaussian prior model. Application of both synthetic and field seismic data demonstrate the superior stability and feasibility of the proposed stepwise inversion method compared with conventional multi-parameters simultaneous inversion.",
+        "keyPoints": [
+          "A five-parameter PP-wave reflection approximation enables stepwise azimuthal inversion for fractures in orthorhombic media.",
+          "Synthetic and field seismic tests show greater stability than simultaneous multiparameter inversion, supporting fracture characterization in reservoirs."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3754088",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "",
+        "method": "Bayesian stepwise azimuthal seismic inversion",
+        "onlineDate": "2026-11-16",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Viscoacoustic Least-Squares Reverse-Time Migration Using Wasserstein-2 Distance Objective Function",
+        "doi": "10.1109/tgrs.2026.3754461",
+        "authors": "Jihang Han, Hui Zhou, Mingkun Zhang, Hanming Chen, Lingqian Wang",
+        "abstract": "Least-squares reverse-time migration (LSRTM) has become an advanced technology for imaging complex subsurface structures because it can provide migration image with higher resolution and more balanced amplitude than conventional reverse-time migration (RTM). However, the absorption and attenuation characteristics of the subsurface media will lead to the amplitude attenuation and phase dispersion of the seismic wavefield, resulting in inaccurate reflectivity profile obtained by LSRTM. In addition, since LSRTM is a linear inversion method based on the weak scattering assumption, its migration imaging results usually have high background model dependence. The traditional LSRTM is based on theL2norm as the objective function. When the background model is poor, the inverted result is easy to fall into local minimum. To alleviate these issues, we propose a data-domain viscoacoustic LSRTM (QLSRTM) algorithm based on one-dimensional (1D) Wasserstein-2 (W2) distance objective function. In particular, we use the decoupled constantQfractional Laplace viscoacoustic wave equation to describe the attenuation effect of the subsurface, and reduce the dependence of the LSRTM on the background model by using theW2distance objective function with better convexity. Since theW2distance in the optimal transport theory has better convexity than theL2norm, it can better avoid the inversion falling into local minimum. In this paper, we perform non-negative normalization preprocessing on seismic data to meet the requirements of the optimal transport distance for data. We verify the effectiveness and practicability of the proposed strategy by numerical tests of synthetic and field data. The migration results show that even in the case of poor background model,W2-based QLSRTM can effectively compensate the attenuation effect, improve the resolution, and suppress the migration artifacts in the inversed reflectivity profile.",
+        "keyPoints": [
+          "Viscoacoustic least-squares reverse-time migration uses a Wasserstein-2 objective to compensate attenuation and reduce dependence on the background velocity model.",
+          "Synthetic and field tests show improved resolution and fewer imaging artifacts even with poor background models."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3754461",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "",
+        "method": "Wasserstein-2 viscoacoustic least-squares reverse-time migration",
+        "onlineDate": "2026-11-16",
+        "volume": "64",
+        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11797953.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Robust retrieval of weak bathymetric signals for ICESat-2 coastal mapping: A novel terrain continuity-constrained approach",
+        "doi": "10.1109/tgrs.2026.3755110",
+        "authors": "Ruoqi Wu, Ronggang Huang, Xiping Yang, Liming Jiang, Zhen Dong, Bisheng Yang",
+        "abstract": "The Ice, Cloud, and Land Elevation Satellite-2 (ICESat-2) provides new opportunities for coastal bathymetry mapping from space, particularly in remote and inaccessible regions. However, extracting underwater terrain photons (UTPs) still remains difficult due to weak and sparse signals in deeper or complex waters, leading to underestimation of maximum detectable depth and limiting the calibration of empirical satellite-derived bathymetry (SDB). To address these problems, we develop a novel bathymetric photon extraction method with the constraint of terrain continuity and the improvement of density difference between UTP and noise. An along-track scale transformation is firstly developed to reduce photon density variations and enhance the density differences between UTPs and noises. Then, the method extracts highly reliable UTPs using a globally adaptive density threshold. Following this, an improved density index is designed to better identify potential weak UTPs, and a terrain continuity constraint is used to recover weak signals. Comprehensive experiments on six ICESat-2 tracks with varying Signal-to-Noise Ratios (SNRs) showed that the proposed method achieved an average F1-score of 0.96 compared with manual labels, an R^{2} of 0.99 and an RMSE of 0.52 m against in-situ depths. Notably, the method significantly improved the extraction of weak UTPs in deeper water, extending a maximum detection depth to 33.04 m far beyond existing methods. Moreover, the method outperformed the official ATL24 product, with a 34% higher F1-score, a 55% lower RMSE, and over 3 m greater detection depth. In a word, it demonstrates the method’s robustness and high accuracy in weak photon extraction, and shows a great potential for empirical SDB calibration.",
+        "keyPoints": [
+          "A terrain-continuity-constrained ICESat-2 method retrieves weak bathymetric photons, reaching 0.52 m depth RMSE and a maximum detected depth of 33.04 m across six test tracks.",
+          "Improved deep-water photon recovery outperforms ATL24 in the tests and supports calibration of empirical satellite-derived bathymetry."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3755110",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Coastal waters",
+        "method": "ICESat-2 photon bathymetry",
+        "onlineDate": "2026-11-18",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Adjoint-Gradient Representation Learning for Seismic Velocity Inversion",
+        "doi": "10.1109/tgrs.2026.3755173",
+        "authors": "Zhijun Ma, Xiangbo Gong, Xiaofeng Yi, Zhuo Xu, Bin Hu",
+        "abstract": "Seismic velocity model building is fundamental to high quality imaging and reservoir characterization. Conventional full waveform inversion updates the model using the adjoint gradient of the data misfit, but this gradient is often distorted by limited acquisition aperture, uneven illumination, and complex wave propagation. Its conversion into an effective update therefore relies on empirical preconditioning, regularization, and optimization strategies. In contrast, deep learning methods that directly infer velocity models from seismic records may not explicitly incorporate wave-equation constraints, potentially limiting their generalization capability and physical reliability. To address these issues, this paper proposes an adjoint-gradient representation learning network, termed AGR-Net, which incorporates physical sensitivity information from conventional inversion into data-driven velocity prediction. For a given initial model, multi-shot forward modeling computes the misfit between synthetic and observed records, and automatic differentiation obtains the discrete adjoint gradient of each shot misfit with respect to the velocity model. The multi-shot gradients are fused along the channel dimension and fed into an improved U-Net to learn the nonlinear mapping from gradient representations to velocity perturbations, and the final model is obtained through residual updating. The adjoint gradient encodes the physical relationship among observed data, the initial model, and the wave equation, providing physically meaningful representations for the network to learn effective velocity perturbations. Tests on synthetic salt dome models and the SEG/EAGE benchmark salt model show that AGR-Net outperforms existing methods, including multiscale full waveform inversion, in velocity amplitude recovery, interface delineation, and structural reconstruction. Field application to seismic data from the Songliao Basin, China, further demonstrates its potential for real observations.",
+        "keyPoints": [
+          "AGR-Net maps wave-equation adjoint gradients to velocity perturbations, outperforming comparison methods on synthetic salt models in amplitude and structural recovery.",
+          "Application to Songliao Basin seismic data demonstrates potential for field velocity-model building with physically informed network inputs."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3755173",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Songliao Basin, China",
+        "method": "Adjoint-gradient representation learning for seismic velocity inversion",
+        "onlineDate": "2026-11-18",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Deep Learning Inversion in the Laplace domain: An Integrated Workflow for Real Data",
+        "doi": "10.1109/tgrs.2026.3755205",
+        "authors": "Jun Hyeon Jo, Wansoo Ha",
+        "abstract": "Deep-learning-based seismic inversion has been introduced to overcome inherent limitations of conventional full waveform inversion, and numerous advanced deep learning techniques have been explored to complement or replace traditional approaches. However, most studies have demonstrated the superiority of deep-learning-based seismic inversion over full waveform inversion using synthetic data, whereas applications to field data remain relatively limited. Moreover, although considerable effort has been devoted to noise suppression and removal, studies that explicitly address source estimation are still scarce. In this article, we present a deep-learning-based seismic inversion framework in the Laplace domain, specifically designed as an integrated workflow for real-data applications. The proposed framework integrates essential procedures for field data processing, including noise handling and source estimation in the Laplace domain. This approach provides several distinct advantages over its time- and frequency-domain counterparts: it is robust to both cycle skipping and the absence of low-frequency components in field data, and it yields reliable inversion results with favorable computational efficiency. Furthermore, unlike the time and frequency domains, the Laplace domain accounts solely for the amplitude parameters of the source wavelet, thereby simplifying the denoising and source estimation processes. The workflow uses an improved network within transfer-learning-based network parameterization. For the Gulf of Mexico field data, it achieves lower data misfits than conventional Laplace-domain inversion under the same preprocessing conditions, with migration and common-image-gather analyses providing additional evidence of improved local migration-velocity consistency.",
+        "keyPoints": [
+          "A Laplace-domain deep-learning workflow combines seismic inversion, noise handling and source estimation while addressing cycle skipping and missing low frequencies.",
+          "Gulf of Mexico field data yield lower misfits than conventional Laplace-domain inversion, with migration analyses supporting improved local velocity consistency."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3755205",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Gulf of Mexico",
+        "method": "Laplace-domain deep-learning seismic inversion and source estimation",
+        "onlineDate": "2026-11-19",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Physics-Constrained Intelligent Inversion and Marine Caprock Identification Driven by Rock Physics",
+        "doi": "10.1109/tgrs.2026.3755844",
+        "authors": "Xuan Zheng, Zhaoyun Zong",
+        "abstract": "Marine caprock plays a crucial role in hydrocarbon exploration and development. However, its spatial distribution remains insufficiently characterized in deep marine clastic formations. Traditional physics-based inversion relies on simplified statistical rock physics models with limited generalization capability under sparse-well conditions. Purely data-driven deep learning methods, on the other hand, suffer from insufficient labeled samples and lack physical interpretability, often yielding unreliable lithology predictions. Moreover, inappropriate parameters weaken caprock discrimination and reduce prediction stability. To overcome these challenges, this study proposes a physics-constrained staged deep learning framework for marine caprock prediction. The framework integrates rock physics mechanisms, including an AVO approximation equation with caprock-sensitive parameters and a pore-stiffness-based dual-pore-type rock physics model, into the learning process step by step. Assuming isotropic elasticity and dilute pore inclusions, the model characterizes mineral- and pore-related elastic variations in low-porosity marine clastic formations. Stage I performs stepwise prediction of caprock-sensitive parameters and mineral compositions under explicit rock physics constraints. Stage II subsequently conducts lithology identification based on the physically constrained inversion results guided by rock physics. To improve training stability under sparse-well conditions, a periodic-shift cosine annealing learning-rate strategy with warm-up (PS-CALR) is additionally adopted. Synthetic-model experiments independently evaluate individual prediction modules using reference inputs, thereby preventing error propagation from preceding stages from affecting comparisons with conventional methods. The complete staged framework is subsequently evaluated using and independent blind-well validation. The overall lithology prediction accuracies of conventional physics-based inversion, purely data-driven deep learning, and the proposed approach are 72.18%, 66.20%, and 88.73%, respectively. These results demonstrate the practical potential of integrating rock-physics constraints with staged deep learning for marine caprock identification under limited well control.",
+        "keyPoints": [
+          "A staged deep-learning framework embeds rock-physics constraints in caprock parameter inversion and lithology identification, attaining 88.73% lithology accuracy in blind-well validation.",
+          "The approach outperforms conventional physics-based and purely data-driven inversion in the reported comparison, supporting marine caprock identification under sparse well control."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3755844",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Marine clastic formations",
+        "method": "Rock-physics-constrained deep learning; seismic inversion",
+        "onlineDate": "2026-11-20",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "2.5D Acoustoelastic Modeling of Anisotropic Wave Propagation in Prestressed Vertically Transverse Isotropic Media",
+        "doi": "10.1109/tgrs.2026.3756061",
+        "authors": "Jingkun Sui, Enjiang Wang, Fengquan Pang, Shuwei Zhang, Wei Jia, Bo Zhu",
+        "abstract": "Anisotropic wave propagation can be significantly influenced by the in-situ stress, a phenomenon that can be effectively modeled by the theory of acoustoelasticity. Previous studies on acoustoelastic modeling have neglected intrinsic anisotropy and are therefore incapable of accurately modeling the stress-induced anisotropic modification. Moreover, previous modelings are limited to 2D or 3D cases. The 2D modeling might not be sufficiently accurate because of its line-source assumption, whereas the 3D modeling suffers from a huge computational cost. The 2.5D modeling has the advantage of producing a 3D wavefield for a 2D model while being much more computationally efficient than the full 3D solution. In this work, we assume 2D intrinsically VTI media with a 3D point source and develop an efficient 2.5D acoustoelastic modeling method. The effective elastic stiffnesses under confining, uniaxial, and triaxial stresses are derived, and optimal 2.5D staggered-grid finite-difference schemes are proposed. Numerical examples on a homogeneous VTI model and the complicated Hess VTI model demonstrate the superiority of 2.5D modeling over 2D and 3D modeling in terms of accuracy and efficiency, respectively. The simulated results reveal a significant dependence of anisotropic wave propagation on orientation of the applied prestress. Confining and vertically uniaxial stresses modify the VTI anisotropic parameters, whereas horizontally uniaxial stress transforms the anisotropy from VTI to orthorhombic, making the wavefields more complicated. The triaxial stress affects the anisotropy multidirectionally, with the strongest influence along the direction of maximum stress. The irregular Gauss–Legendre sampling results in a more pronounced improvement in 2.5D modeling efficiency than uniform sampling. These findings validate the substantial advantage of 2.5D modeling and the pronounced effects of prestressing conditions on anisotropic wave propagation.",
+        "keyPoints": [
+          "A 2.5D acoustoelastic method models prestressed VTI media with a 3-D point source, improving accuracy over 2-D modeling and efficiency over full 3-D modeling.",
+          "Prestress orientation alters seismic anisotropy: horizontal uniaxial stress produces orthorhombic behavior, highlighting the need to represent stress direction in wavefield modeling."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756061",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Synthetic VTI media",
+        "method": "2.5D acoustoelastic finite-difference modeling",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "A Ridge-Regularized Block Adjustment for Robust InSAR Velocity Fields Mosaicking",
+        "doi": "10.1109/tgrs.2026.3756224",
+        "authors": "Zhengyang Wang, Wei Feng, Zhongshan Jiang, Zhou Wu, Baoming Tian, Yuhao Xiong",
+        "abstract": "Interferometric Synthetic Aperture Radar (InSAR) enables large-scale surface deformation mapping, with its key challenge residing in generating a seamless wide-area velocity field through mosaicking numerous overlapping frames. Ordinary least-squares (LS) block adjustment with a polynomial model can achieve wide-area mosaicking but introduces systematic biases when critical control points are sparse or absent, particularly in edge frames. To address this ill-posed problem, we incorporate a ridge regression constraint into the LS adjustment. The proposed method is applied to Alaska Bay, where large-scale long-wave-length uplift arises from a low-viscosity mantle responding to post-Little Ice Age glacier wastage. We evaluate the method using both synthetic and Sentinel-1 datasets under sparse Global Navigation Satellite System (GNSS) control-point constraints. Synthetic experiments show that the root mean square errors (RMSEs) of the corrected ascending-and descending-track velocity fields are reduced to 0.83 mm/yr and 0.76 mm/yr, respectively, corresponding to improvements of approximately 31% and 38% over the ordi-nary LS solution. Validation using Sentinel-1 data and nine independent GNSS stations confirms that the ridge-regularized adjustment reduces the discrepancies in the east–west and vertical veloc-ity components, improving accuracy by approximately 48% and 68%, respectively. Furthermore, under varying GNSS distributions, edge control points improve ordinary LS performance, while ridge-regularized LS maintains robustness. With extremely sparse interior control points, the constant model is more applicable than the first-order polynomial model.",
+        "keyPoints": [
+          "Ridge-regularized block adjustment improves InSAR velocity mosaics under sparse GNSS control, reducing Sentinel-1 discrepancies in east-west and vertical velocities by about 48% and 68%.",
+          "Regularization stabilizes wide-area deformation estimates when control points are poorly distributed; with extremely sparse interior control, a constant model is more suitable than a first-order polynomial."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756224",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Alaska Bay",
+        "method": "Ridge-regularized InSAR block adjustment; GNSS validation",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Time-varying Matching Squeezing Transform and Its Application in Deep Carbonate Sedimentary Cycle Division",
+        "doi": "10.1109/tgrs.2026.3756344",
+        "authors": "Chenyi Niu, Xiuquan Hu, Hui Chen, Yutao Xie, Ying Hu",
+        "abstract": "Accurate sedimentary cycle division is essential for high-resolution characterization of deep carbonate reservoirs. Since sedimentary cycles are associated with lithological variations and corresponding seismic frequency responses, time-frequency analysis (TFA) provides an effective approach for cycle characterization. However, conventional TFA methods suffer from fixed-window resolution limitations and inaccurate instantaneous frequency (IF) estimation when dealing with complex non-stationary seismic signals, reducing their capability for reliable cycle identification. To overcome these limitations, this study proposes a Time-varying Matching Squeezing Transform (TMST). By introducing a time-varying window into the IF estimation process, TMST improves frequency tracking accuracy for complex non-stationary signals. Furthermore, an adaptive frequency-band reassignment strategy is developed to selectively concentrate effective TF energy rather than performing global squeezing, enhancing TF resolution and reducing interference from irrelevant components. Synthetic signal tests and field deep carbonate reservoir data demonstrate that TMST provides superior TF localization under noisy and complex conditions. The extracted frequency variation characteristics enable more reliable sedimentary cycle division, with well-log lithological interpretations further confirming its effectiveness in characterizing cyclic stratigraphic architecture.",
+        "keyPoints": [
+          "A time-varying matching squeezing transform combines adaptive windows and selective frequency-band reassignment to improve seismic time-frequency localization in noisy, nonstationary signals.",
+          "Synthetic and deep-carbonate field tests, supported by well-log interpretations, show more reliable sedimentary-cycle division and characterization of cyclic stratigraphic architecture."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756344",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Deep carbonate reservoirs",
+        "method": "Time-varying matching squeezing transform; seismic time-frequency analysis",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Total-field Magnetometric Resistivity Method for Hydraulic Fracturing Monitoring with the Presence of Steel-Cased Wells",
+        "doi": "10.1109/tgrs.2026.3756538",
+        "authors": "Zhongchang Chen, Dikun Yang",
+        "abstract": "Determining the spatial distribution of injected fluid—and thus the stimulated reservoir volume (SRV)—remains a fundamental challenge in hydraulic fracturing monitoring. The electrical conductivity contrast between fracturing fluid and surrounding formations provides a physical basis for electromagnetic (EM) monitoring; however, conventional ground-contact electrical measurements are constrained by grounding conditions, limiting their efficiency and reliability for rapid wellsite surveys. Magnetic-field measurements, which require no ground contact, offer an alternative observational mode that may overcome these limitations. The total-field magnetometric resistivity (TFMMR) method, which measures total magnetic intensity (TMI) anomalies generated by a steady-state current source, is a promising candidate, yet its application to fracturing monitoring has not been systematically explored. This study proposes a TFMMR-based monitoring approach with a near-casing source configuration that employs the fracturing-well steel casing as a long electrode to guide excitation current directly to the reservoir depth, enabling non-contacting magnetic-field acquisition in complex wellsite environments. We develop a three-dimensional forward modeling algorithm based on the equivalent resistor network (RESnet) approach, which integrates cell-, face-, and edge-conductivity parameters to achieve cross-scale EM simulation—from centimeter-scale well casings to kilometer-scale reservoirs—and is validated through both numerical benchmarking and controlled physical modeling experiments. Numerical simulations characterize the TFMMR responses to varying SRV sizes, extension directions, and multi-stage fracturing scenarios, and reveal the modulation mechanisms of vertical well clusters acting as “current-injecting wells” and “current-returning wells” on surface magnetic anomalies. The effects of background resistivity and steel-casing conductivity on anomaly amplitudes are quantitatively assessed. Results demonstrate that TFMMR anomaly patterns exhibit significant sensitivity to SRV spatial distribution, enabling discrimination among different extension directions. Measured data from a field fracturing experiment agree well with simulation results in both spatial pattern and anomaly amplitude, validating the engineering feasibility of TFMMR under steel-cased wellsite conditions. This study provides a complete proof-of-concept for TFMMR in hydraulic fracturing monitoring and establishes the theoretical and experimental foundations for developing semi-airborne rapid-observation systems.",
+        "keyPoints": [
+          "Total-field magnetometric resistivity uses steel casing as a long electrode to monitor injected-fluid distributions through non-contact magnetic measurements; field anomalies agree with simulations.",
+          "Sensitivity to stimulated-reservoir extent and direction establishes a proof of concept for hydraulic-fracturing monitoring and future semi-airborne rapid-observation systems."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756538",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Steel-cased hydraulic-fracturing wells",
+        "method": "Total-field magnetometric resistivity; 3-D resistor-network modeling",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Physics-Informed Deep Learning Reveals Divergent Urban Land Subsidence Regimes",
+        "doi": "10.1109/tgrs.2026.3756731",
+        "authors": "Kouao Laurent Kouadio, Liu Rong, Zhuo Liu, Shiyu Jiang, Serge Kouamelan Kouamelan, Wenxiang Liu, Zhanhui Qing, Zhiwen Zheng",
+        "abstract": "Urban land subsidence threatens infrastructure, groundwater security, and coastal adaptation, yet forecasting remains difficult because purely data-driven models often extrapolate without physical accountability. We present the Geomechanical Prior-Informed Subsidence Network (GeoPriorSubsNet), a reduced-physics forecasting framework that couples an attentive spatio-temporal backbone to a rate-form consolidation scaffold and constrains the relaxation timescale through a (K; Ss;Hd) closure. Applied to Nansha (a reclaimed coastal delta) and Zhong-shan (a more competent stratigraphic setting), the model predicts the observed 2020–2022 subsidence of held-out pixels from a 2015–2019 history with a three-seed mean absolute error (MAE) of 10:3mm and 2:4mm and an 80% prediction-interval (PI) coverage of 0:82 and 0:81; with 1–5km spatial blocks held out, the three-seed MAE is 9:7–10:6mm and 2:0–2:3 mm. The inferred timescale τ stays consistent with the closure, and the scaled consolidation residual, of order 10−3, provides an explicit physics audit. External validation against Zhongshan boreholes supports the inferred thickness pathway, and benchmarks against non-physics baselines and a poroelastic PINN surrogate show that, under a common training budget, data-driven attentive models reach lower point errors, whereas GeoPriorSubsNet matches the surrogate and adds physics audits and interpretable effective fields. Rolling-origin backtests against no-change and last-rate baselines characterise forecast skill outside the training period. Transfer experiments show that zero-shot reuse degrades under basin-scale distribution shift, whereas warm-start adaptation restores calibration and part of the accuracy but recovers hotspot locations in only one direction.",
+        "keyPoints": [
+          "GeoPriorSubsNet couples subsidence forecasting to a consolidation scaffold in Nansha and Zhongshan, producing interpretable effective fields and explicit physical-consistency audits.",
+          "Data-driven baselines retain lower point errors under equal training budgets; transfer tests show that warm-start adaptation improves calibration after basin-scale distribution shifts."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756731",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Nansha; Zhongshan, China",
+        "method": "Physics-informed deep learning; consolidation modeling",
+        "onlineDate": "2026-11-23",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Autoregressive Mark-Tracing for Radiostratigraphy: A Lightweight Model for Annotating Internal Reflection Horizons in Ice Sheets",
+        "doi": "10.1109/tgrs.2026.3756795",
+        "authors": "Hameed Moqadam, Olaf Eisen, Daniel Steinhage, Adalbert Wilhelm, Troels Arnfred Bojesen",
+        "abstract": "Internal reflection horizons (IRHs) in radio-echo sounding data provide critical insights into the structure and evolution of ice sheets. We present HorizonART, a deep autoregressive model that traces IRHs sequentially by predicting one point at a time, conditioned on previously traced points. This stepwise approach mimics expert annotations and offers clear advantages over direct segmentation-based methods, including interpretability through probability maps, and adaptability to partially annotated radargrams. At each step, the model outputs a spatial probability distribution together with a termination estimate. These outputs allow uncertainty to be quantified and decisions to be checked by an expert. Because it does not rely on dense pixel-wise annotations or heavy post-processing, the model reduces both annotating effort and computational cost. This makes it trainable across different radar systems.",
+        "keyPoints": [
+          "HorizonART traces ice-sheet internal radar horizons sequentially, producing spatial probability maps and termination estimates that support uncertainty assessment and expert review.",
+          "The model accommodates partial annotations without dense pixel labels or heavy post-processing, reducing annotation and computational demands across radar systems."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3756795",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Ice sheets",
+        "method": "Radio-echo sounding; autoregressive horizon tracing",
+        "onlineDate": "2026-11-24",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Multi-Horizon Sea-Level Prediction during Storm Surges under Degraded GNSS-IR Observations Using Residual-Based Multi-Source Fusion",
+        "doi": "10.1109/tgrs.2026.3757126",
+        "authors": "Mengjia Yao, Weixin Li, Xiangle Li, Dong Wang, Dandan Wang, Lei Yang, Feng Wang",
+        "abstract": "Forecasts based on GNSS interferometric reflectometry (GNSS-IR) must remain reliable when water levels derived from reflected signals deteriorate during storm surges. This study develops a framework based on residual prediction and multiple data sources that predicts the future non-tidal residual from GNSS-IR residuals, local meteorological variables, and lagged observations from the tide gauge, and then reconstructs total water level with the corresponding astronomical tide. A model comprising a temporal convolutional network (TCN), an attention mechanism, and a bidirectional long short term memory (BiLSTM) network is trained on four hurricanes at CALC and FLCK and evaluated at six lead times from 30 min to 9 h on Hurricanes Helene and Delta, which were reserved for evaluation. Across the six complete hurricane events, GNSS-IR retrieval attains RMSEs of 0.075–0.226 m andR2values of 0.800–0.908. Compared with direct prediction of total water level, the residual formulation reduces RMSE over the complete event by 30–51% for Helene and 10–28% for Delta. Predictor ablations further show that the value of complementary meteorological information and verified water level differs between the two events: the complete input set provides the largest gains for Helene, whereas configurations dominated by GNSS-IR remain competitive for Delta. Without retraining, the complete model yields RMSEs over the complete event of 0.119–0.268 m for Hurricane Dorian at the unseen SCFJ station and outperforms the persistence of the observed residual at 6 and 9 h. At a lead of 9 h, the predicted maximum within the storm window occurs within 25 min of the observed peak. These results show that GNSS-IR can support coastal forecasts at multiple horizons, while its most effective use depends on retrieval conditions and complementary local observations.",
+        "keyPoints": [
+          "A GNSS-IR residual-prediction framework fuses meteorological and tide-gauge observations, reducing storm-event water-level RMSE by 30–51% for Helene and 10–28% for Delta versus direct prediction.",
+          "Transfer to an unseen station during Dorian supports multihorizon coastal forecasting, while the value of complementary observations depends on retrieval conditions and the storm event."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3757126",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "CALC; FLCK; SCFJ coastal stations",
+        "method": "GNSS interferometric reflectometry; residual forecasting",
+        "onlineDate": "2026-11-25",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Suppression of Non-Stationary Magnetotelluric Interference Based on Time-Frequency Spectra Derived from Improved ALIF",
+        "doi": "10.1109/tgrs.2026.3757458",
+        "authors": "Zhenyu Guo, Aoxiang Li, Tao Hong, Wen Jiang, Jiangtao Han, Hongxu Li",
+        "abstract": "Non-stationary anthropogenic electromagnetic interference violates the stationary assumption of Fourier transform for signals, which severely restricts the accuracy of traditional magnetotelluric (MT) denoising and impedance estimation. Anthropogenic interference, characterized by high amplitude and diverse forms, also degrades the performance of existing advanced denoising methods. To address this problem, we propose an MT interference suppression method based on an improved Adaptive Local Iterative Filtering (ALIF) method. The algorithm constructs local adaptive filters and optimizes the solution of ALIF instantaneous parameters. It generates high-precision time-frequency spectra without the constraint of signal non-stationarity, enabling dynamic description of the time-varying frequency evolution of non-stationary components. Based on the differences in amplitude and phase features on the time-frequency spectrum, the proposed method distinguishes various types and amplitudes of noise contained in signals. Combining with the distribution characteristics of signals and noise in electric and magnetic channels, the proposed method carries out targeted suppression to eliminate the disturbance of noise segments on spectral frequency points, so as to obtain stable MT impedance estimation. Processing results of synthetic signals with added noise and measured field data verify that the proposed method can effectively identify and suppress complex interference in low signal-to-noise ratio data, and significantly improve the convergence and reliability of impedance estimation results.",
+        "keyPoints": [
+          "Improved adaptive local iterative filtering resolves time-varying electromagnetic interference and suppresses noise using amplitude, phase, and cross-channel characteristics.",
+          "Synthetic and field tests show improved convergence and reliability of magnetotelluric impedance estimates in low-signal-to-noise, nonstationary interference conditions."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3757458",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Synthetic and field magnetotelluric data",
+        "method": "Adaptive local iterative filtering; magnetotelluric denoising",
+        "onlineDate": "2026-11-25",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "DipMInver: Structurally Informed 3-D Seismic Impedance Inversion via Dip-Modeled Training Dataset and Physics-Consistency Regularization",
+        "doi": "10.1109/tgrs.2026.3757864",
+        "authors": "Bocheng Tao, Huailai Zhou, Xiao Meng, Xiaolong Yu, Junping Liu, Kejing Zhao",
+        "abstract": "Learning-based seismic impedance inversion has shown clear advantages in recovering fine-scale subsurface variations, but its performance in structurally complex areas is still limited by two factors: oversmoothed training labels under sparse well control and insufficient physical consistency between predicted impedance and observed seismic data. To address these issues, we propose DipMInver, a structurally informed 3-D seismic impedance inversion framework that integrates dip-modeled training labels, a 3-D multi-scale group-convolutional U-Net, and physics-consistency regularization (PCR). In the proposed method, seismic dip estimated from the observed data is used to deform a conventional interpolated impedance model, generating training labels that better preserve stratigraphic undulations, reflector curvature, and local structural variations. A 3-D multi-scale network is then employed to learn both local impedance contrasts and larger-scale structural patterns. Meanwhile, PCR jointly enforces impedance-domain supervision, seismic-domain forward consistency, and structural consistency, thereby improving the physical reliability of the inversion results. Experiments on a 3-D overthrust model show that the proposed dip-modeled labels contain richer structural information than conventional interpolated labels and lead to lower inversion errors, better lateral continuity, and stronger robustness to noise. Application to field data from the Sichuan Basin further demonstrates that the proposed method produces more continuous and geologically coherent impedance volumes and achieves better agreement with well logs than the comparison methods. These results indicate that DipMInver improves the structural reliability, spatial continuity, and practical interpretability of learning-based 3-D seismic impedance inversion under sparse well control.",
+        "keyPoints": [
+          "DipMInver combines seismic-dip-informed training labels, a 3-D multiscale network, and physical-consistency regularization to improve impedance inversion under sparse well control.",
+          "Overthrust-model and Sichuan Basin tests show better structural continuity, noise robustness, and agreement with well logs, supporting more coherent subsurface interpretation."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3757864",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Sichuan Basin, China",
+        "method": "3-D seismic impedance inversion; dip-modeled deep learning",
+        "onlineDate": "2026-11-27",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "An Adaptive Frequency-Extension Network for Non-Stationary Post-Stack Seismic Data",
+        "doi": "10.1109/tgrs.2026.3757950",
+        "authors": "Zhenyu Jiang, Bingluo Gu, Jianguang Han, Rui Han, Yuhang Ma, Yujie Wang",
+        "abstract": "Broadband post-stack seismic data are important for thin-bed identification, fault delineation, and reservoir prediction. In field surveys, however, the effective bandwidth is limited by the seismic wavelet, formation absorption, noise, and processing, leading to deficient low frequencies, attenuated high frequencies, and waveform distortion. This paper proposes the Adaptive Frequency-Extension Network (AFENet), a size-preserving residual network for non-stationary post-stack seismic bandwidth extension, within a unified data–network–loss framework. At the data level, a non-stationary convolution model combines complex structures, wavelet variations, attenuation, and noise to construct plausible paired band-limited inputs and broadband targets. At the network level, AFENet integrates seismic prior embedding, a multi-scale encoder–decoder backbone, and the adaptive frequency-extension residual block (AFE-ResBlock) to learn a full-band correction residual. Dual-scale adaptive spectral modulation adjusts compensation at sample and local levels. At the loss level, a multi-domain objective constrains waveforms, amplitude spectra, and common-band complex spectra, enabling dual-end recovery while preserving the reliable band. On the independent synthetic test set, AFENet achieves an effective-region peak signal-to-noise ratio (PSNR) of 40.77 dB, exceeding U-Net by 1.81 dB. Its low- and high-frequency extension-band correlations reach 0.953 and 0.921, respectively. Experiments on synthetic data, the Marmousi2 model, and field data demonstrate stable post-stack bandwidth extension with favorable waveform fidelity, spectral consistency, structural recovery, and artifact suppression.",
+        "keyPoints": [
+          "AFENet extends nonstationary post-stack seismic bandwidth using seismic priors, adaptive spectral modulation, and a multidomain loss; synthetic-test PSNR exceeds U-Net by 1.81 dB.",
+          "Synthetic, Marmousi2, and field tests show stable frequency extension while preserving waveform fidelity and spectral consistency, supporting recovery of fine subsurface structure."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3757950",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Synthetic and field seismic data",
+        "method": "Post-stack seismic bandwidth extension; residual neural network",
+        "onlineDate": "2026-11-27",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Compressed Sensing Back-Projection Imaging Algorithm for FMCW Ice Sounding Radar",
+        "doi": "10.1109/tgrs.2026.3758077",
+        "authors": "Shinan Lang, Mingchi Xia, Xiangbin Cui, Xiaojun Liu",
+        "abstract": "Ice sounding radar is a key tool for probing ice sheet internal structure. Frequency-modulated continuous wave (FMCW) radar waith de-chirp reception is one widely used architecture, as it provides high range resolution while digitizing only the beat signal at a low sampling rate; yet existing FMCW imaging methods suffer from either motion compensation difficulties (frequency-domain) or heavy data processing burdens (time-domain). Although compressive sensing has been successfully applied to surface SAR imaging, its direct extension to ice sounding is infeasible due to multilayered propagation media. This paper proposes a compressive sensing-based fast back-projection (CS-FBP) method specifically designed for FMCW ice sounding radar. The method integrates random Gaussian compressive acquisition, compressed-domain back-projection, and sparsity-constrained reconstruction to significantly improve imaging efficiency and maintain imaging resolution. Simulation and real data experiments are conducted to validate the effectiveness of the proposed method for ice sheet imaging. The proposed method is also compared with conventional fast back-projection (FBP) and frequency scaling algorithm (FSA) on real Antarctic survey data, in terms of signal-to-noise ratio (SNR), imaging resolution and imaging time. Comparison results demonstrate that the proposed method can improve imaging efficiency while maintaining imaging resolution.",
+        "keyPoints": [
+          "A compressed-sensing fast back-projection method combines random acquisition, compressed-domain imaging, and sparse reconstruction for FMCW ice-sounding radar.",
+          "Simulation and Antarctic survey comparisons show improved imaging efficiency while maintaining resolution, reducing the processing burden of ice-sheet internal-structure imaging."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1109/tgrs.2026.3758077",
+        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
+        "region": "Antarctica",
+        "method": "FMCW ice-sounding radar; compressed-sensing back-projection",
+        "onlineDate": "2026-11-27",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "science-394-6827",
+    "date": "2026-11-30",
+    "journal": "Science",
+    "issue": "Volume 394, Issue 6827",
+    "issueDate": "2026-11-26",
+    "source": "",
+    "articles": [
+      {
+        "title": "Rough fracture zone as a gateway to the 2025 <i>M</i> <sub>w</sub> 8.8 Kamchatka earthquake",
+        "doi": "10.1126/science.aef2089",
+        "authors": "Haipeng Luo, Fengzhou Tan, Zhangfeng Ma, Kejie Chen, Jian Zhang, Xin Wang, Shiqing Xu, Matías Carvajal, Hang Xu, Sang-Ho Yun, Ling Chen",
+        "abstract": "Rough fault segments typically terminate giant earthquakes but are rarely reported to foster them. However, rupture characteristics of the 2025 moment magnitude ( M w ) 8.8 Kamchatka megathrust earthquake are consistent with initiation in a rough zone. Its early rupture was sluggish, lasting ~50 seconds with limited slip but strong, scattered high-frequency radiation. Rupture then propagated southward into a smoother segment, producing >20 meters slip with less intense high-frequency radiation. Using also the rupture characteristics of four M w 7+ foreshocks and aftershocks, we reveal variably sized seismic patches within the rough zone. We interpret these behaviors as manifestations of stress or frictional heterogeneities on the rough segment that favor localized failures yet can foster a giant rupture when spatially connected to a smooth, locked neighboring segment, a scenario previously underrecognized and meriting consideration in seismic hazard assessments.",
+        "keyPoints": [
+          "Analysis of the 2025 Mw 8.8 Kamchatka earthquake shows about 50 seconds of sluggish, high-frequency-radiating rupture in a rough zone before southward propagation into a smoother segment with over 20 m slip.",
+          "Rough fault patches can foster giant ruptures when connected to a smooth, locked neighbor, indicating a fault configuration that deserves consideration in seismic hazard assessment."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1126/science.aef2089",
+        "journal": "Science",
+        "region": "Kamchatka",
+        "method": "Earthquake rupture and high-frequency radiation analysis",
+        "onlineDate": "2026-11-26",
+        "volume": "394",
+        "issueNumber": "6827",
+        "pdfLink": "https://www.science.org/doi/pdf/10.1126/science.aef2089",
+        "pdfLinkSource": "publisher-pattern",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Millisecond-scale imaging of fragmented earthquake rupture by near-source fiber-optic sensing",
+        "doi": "10.1126/science.aei0507",
+        "authors": "Sangwoo Han, YoungHee Kim, Jaewoo Kim, Avinash Nayak, Fu Yin, Jonathan Ajo-Franklin",
+        "abstract": "Small earthquakes [i.e., those of magnitude ( M ) <3] are commonly modeled as simple circular ruptures, leaving the fine-scale spatial attributes of rupture dynamics unresolved. We used near-source distributed acoustic sensing to image the millisecond-scale rupture of an M 2 earthquake within a swarm sequence in California’s Brawley Seismic Zone. Inverting fiber-derived apparent source time functions revealed two distinct rupture episodes separated by 42 milliseconds, reflecting rupture arrest followed by dynamic renucleation. Analysis of a 3-hour sequence showed adjacent, largely nonoverlapping fault patches activated in succession, forming complementary slip partitioning. These fragmented failure patterns within the M 2 rupture and its sequence limited rupture growth, consistent with the absence of a dominant mainshock. Microearthquakes, which are now accessible by fiber-optic sensing, provide direct constraints on fault mechanics across scales bridging laboratory experiments and large earthquakes.",
+        "keyPoints": [
+          "Near-source fiber-optic sensing and source-time-function inversion resolve two episodes separated by 42 milliseconds in an M 2 earthquake, indicating rupture arrest and dynamic renucleation.",
+          "Sequential activation of adjacent, mostly nonoverlapping patches limited rupture growth in the swarm, providing observations of fault mechanics between laboratory and large-earthquake scales."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1126/science.aei0507",
+        "journal": "Science",
+        "region": "Brawley Seismic Zone, California",
+        "method": "Distributed acoustic sensing; apparent source-time-function inversion",
+        "onlineDate": "2026-11-26",
+        "volume": "394",
+        "issueNumber": "6827",
+        "pdfLink": "https://www.science.org/doi/pdf/10.1126/science.aei0507",
+        "pdfLinkSource": "publisher-pattern",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      }
+    ]
+  },
+  {
     "id": "geophysical-journal-international-2026-11",
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "journal": "Geophysical Journal International",
     "issue": "November 2026",
-    "issueDate": "2026-11-20",
+    "issueDate": "2026-11-26",
     "source": "",
     "articles": [
       {
@@ -1700,268 +3334,276 @@ const reports = [
         "researchAreas": [
           "earth-interior-rock-physics"
         ]
-      }
-    ]
-  },
-  {
-    "id": "communications-earth-environment-2026-11",
-    "date": "2026-11-23",
-    "journal": "Communications Earth & Environment",
-    "issue": "November 2026",
-    "issueDate": "2026-11-20",
-    "source": "",
-    "articles": [
+      },
       {
-        "title": "Transitional calcite-aragonite stacking as a signature of hexagonal aragonite in biogenic and inorganic deposits",
-        "doi": "10.1038/s43247-026-04166-8",
-        "authors": "Péter Németh, Attila Demény, Péter Pekker, Aleksander Rečnik, Vesna Ribić, Pavel N. Gavryushkin, Maksim Banaev, Marco Bruno, Christoph Spötl, Michael Pettauer, Martin Dietzel, Levente Illés, Mihály Pósfai",
-        "abstract": "Aragonite abundantly crystallizes in marine and continental environments and occurs ubiquitously in biominerals, despite being metastable under ambient conditions. To resolve this apparent contradiction, we studied the crystal structure of aragonite that grew on calcite of biogenic (Berger Károly cave; Hungary) and inorganic (Sonnenberg; Italy and Erzberg; Austria) origin, in a range of natural settings and temperatures. Electron microscopy measurements show (001) stacking faults (SFs) in the first-grown aragonite. Structural modeling combined with theory-based optimization suggests that the crystal structure of this new type of SF can be explained by the presence of (0001) calcite-like layers within aragonite. Abundant (0001) calcite twins occur in the last-grown calcite, and hexarag, the hypothetical hexagonal polymorph of aragonite, was identified across the calcite twin interfaces. Oxygen isotope data indicate that both the Berger-Károly and Sonnenberg samples formed under non-equilibrium conditions, whereas the Erzberg aragonite formed near equilibrium, possibly explaining the defect-free structure. The presence of (001) SFs and (0001) calcite twins testifies to the formation of transitional calcite-aragonite structures, suggests the occurrence of a hexarag precursor phase, and provides new insights into the long-debated mechanism of metastable aragonite formation in dynamically evolving (bio)geologic environments.",
+        "title": "Quantifying Core Tilt with AMS for Stratigraphic and Paleomagnetic Corrections: Deep Sedimentary Drilling from Weihe Basin, China",
+        "doi": "10.1093/gji/ggag510",
+        "authors": "Y Zheng, H Zheng, C Deng, B Wang, Q Yang, B Zhou, M He, X Zhou, K Zhao, X Li",
+        "abstract": "Deviation and tilting of drill cores can substantially bias stratigraphic thickness estimates and compromise sedimentary and paleomagnetic reconstructions. Here, we employ the anisotropy of magnetic susceptibility (AMS) method to correct deviated sediment cores from the Luyanghu area of the Weihe Basin, China. Paleomagnetic and AMS analyses were conducted on drill cores LYH1 (0–625.5 m) and LYH3 (603.6–1074.6 m). Systematic downcore decrease in the inclination of the minimum magnetic susceptibility axis (κmin), together with inclined bedding, indicates significant core deviation. We correct apparent core depths using the sine of κmin inclination, revising the stratigraphic intervals to 0–557.2 m for LYH1 and 603.6–920.2 m for LYH3. Bedding dip and strike derived from the κmin axis were further used to restore paleomagnetic directions. After correction, characteristic remanent magnetization inclinations exhibited a nearly symmetric bimodal distribution centred at +44° and -35°, consistent with the expected Geocentric Axial Dipole (GAD) field. Based on the corrected depth and paleomagnetic data, a magnetostratigraphic framework was established for the late Cenozoic sedimentary sequence, spanning ∼5.3 Myr. This study demonstrates that AMS provides a robust constraint for correcting deviated sediment cores, enabling reliable estimates of true stratigraphic thickness and paleomagnetic restoration. This proposed method offers a transferable approach for improving stratigraphic and tectonic interpretations in core-based basin studies.",
         "keyPoints": [
-          "Electron microscopy and structural modeling reveal calcite-like stacking layers in early aragonite and hexagonal aragonite across calcite twin interfaces in natural deposits.",
-          "Transitional calcite–aragonite structures support a precursor pathway for metastable aragonite formation under evolving geological conditions."
+          "Magnetic susceptibility anisotropy corrects drill-core tilt in the Weihe Basin, reducing apparent sediment thicknesses and restoring paleomagnetic directions.",
+          "The corrected cores establish a roughly 5.3-million-year magnetostratigraphic framework and demonstrate a transferable method for reliable basin stratigraphy."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04166-8",
-        "journal": "Communications Earth & Environment",
-        "region": "Berger Károly cave, Hungary; Sonnenberg, Italy; Erzberg, Austria",
-        "method": "Electron microscopy; structural modeling; oxygen isotope analysis",
-        "onlineDate": "2026-11-02",
+        "link": "https://doi.org/10.1093/gji/ggag510",
+        "journal": "Geophysical Journal International",
+        "region": "Weihe Basin, China",
+        "method": "Anisotropy of magnetic susceptibility; paleomagnetism",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag510/73964123/ggag510.pdf",
+        "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Three dimensional non-singular mollified elastic dislocation theory for extended width fault zones and inhomogeneous boundary element models",
+        "doi": "10.1093/gji/ggag511",
+        "authors": "Brendan Meade",
+        "abstract": "Classical elastic dislocation theory (CEDT) has two challenges when applied to faulting problems: 1) fictitious on-fault stresses not defined by ordinary integration and 2) the geometric unreality of infinitely thin fault zones. We show that both can be resolved by a mollified elastic dislocation theory (MEDT) built on Cortez blob Cortez blob (Cortez 2001) mollified displacement discontinuity Green’s functions, which represent deformation across spatially distributed fault zones of finite scale ε and produce singularity-free displacements and stresses everywhere. Analytical integration of the mollified source solution over arbitrary planar triangular elements is done with AI, and the resulting closed-form solutions allow for the calculation of non-singular stresses across geometrically complex fault systems. Further, we demonstrate the decoupling of the fault-zone width scale ε from the mesh length scale h, the elasticity analog of a result established for regularized viscous flow Stokeslets (Ferranti & Cortez 2024). We use these mollified kernels to demonstrate numerically stable collocation boundary element models including spatially extended fault zones, material property variations and non-planar topography.",
+        "keyPoints": [
+          "Mollified elastic dislocation theory yields singularity-free displacement and stress fields for finite-width fault zones using analytically integrated triangular elements.",
+          "Decoupling fault width from mesh size enables stable boundary element models of complex faults, material contrasts and non-planar topography."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag511",
+        "journal": "Geophysical Journal International",
+        "region": "",
+        "method": "Elastic dislocation theory; boundary element modelling",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag511/73966399/ggag511.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Surface-Wave Tomography of the South American Lithosphere",
+        "doi": "10.1093/gji/ggag500",
+        "authors": "L Quadros, A El-Sharkawy, M Assumpção, F Eckel, L Wiesenberg, S Lebedev, M Timkó, M Bianchi, T Meier",
+        "abstract": "The South American lithosphere has been shaped by complex geodynamic processes. In the east, these included the amalgamation of Archean and Proterozoic cratonic lithosphere into the South American Platform (SAP), and in the west subduction of the Nazca Plate beneath the Andes since the Mesozoic. The SAP has been modified by a sequence of magmatic episodes since the Neoproterozoic. However, the extent of lithospheric modification by subduction and major magmatic events is still debated. Here, we apply seismic surface-wave tomography to obtain a 3D shear-wave velocity model of the crust and upper mantle down to 300 km depth. We use seismograms of 10 799 earthquakes from 1 020 broadband seismographic stations across South America, Antarctica and the Caribbean and an automated interstation method to compute Rayleigh-wave phase-velocity curves for 19 522 interstation paths, in a 4–315 s period range. We invert for azimuthally anisotropic phase-velocity maps of South America. The maps show close agreement with previous ambient-noise tomography at 6–14 s periods, demonstrating the robustness of the earthquake-based approach at short periods. The phase-velocity maps are the input to a stochastic inversion for a 3D shear-wave velocity (Vsv) model of South America’s crust and upper mantle (SARE2026). A South American Moho topography map is also derived by the stochastic inversion, including in areas with sparse station coverage. SARE2026 reveals pronounced lateral heterogeneity in the crust and mantle lithosphere of South America. In the crust, the Central Andes are characterized by low Vsv, deep Moho (> 55 km), and trench-parallel fast velocity directions, whereas the SAP exhibits Moho depths of about 40 km and higher Vsv beneath cratons and mobile belts. In the mantle lithosphere, high Vsv and weak anisotropy beneath the Central Brazil Shield and the São Francisco Craton indicate largely preserved cratonic roots, while lower Vsv and larger azimuthal anisotropy in the mantle lithosphere of the Guyana Shield may reflect Mesozoic lithospheric reworking. The Amazon and Paraná basins are characterized by a significant reduction in Vsv across the crust and mantle lithosphere, consistent with their modification by the Mesozoic magmatism from the Central Atlantic Magmatic Province and the Paraná-Etendeka Large Igneous Province, respectively. A prominent low-Vsv anomaly beneath the Pantanal Basin is aligned with the Transbrasiliano Lineament and associated with NE-SW fast velocity directions at periods sampling the asthenosphere. This indicates localized lithospheric thinning and asthenospheric flow guided by the lithosphere-asthenosphere boundary topography.",
+        "keyPoints": [
+          "Surface-wave tomography produces a 3D crust and upper-mantle model to 300 km depth, revealing preserved cratonic roots and strong lateral lithospheric heterogeneity across South America.",
+          "Low velocities beneath the Amazon and Paraná basins support magmatic modification, while the Pantanal anomaly indicates localized thinning and topographically guided asthenospheric flow."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag500",
+        "journal": "Geophysical Journal International",
+        "region": "South America",
+        "method": "Surface-wave tomography; stochastic inversion",
+        "onlineDate": "2026-11-24",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag500/73987816/ggag500.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Regional Sea Level Change and Budget Closure Considering Regionally Detailed Ice and Land Water Sources (2002–2025)",
+        "doi": "10.1093/gji/ggag513",
+        "authors": "Fenghe Qiu, Thomas Gruber, Roland Pail",
+        "abstract": "Regional sea level change reflects the combined effects of thermohaline variability and mass redistribution, yet the relative contributions of individual ice and land water sources remain poorly quantified at the basin scale. This study evaluates regional sea level budget closure from April 2002 to September 2025 across 90 ocean basins. Regional sea level changes arising from the Earth’s gravitational, rotational, and deformational (GRD) effects due to mass redistribution across 272 terrestrial source regions are calculated, with the regions grouped into four categories: the Antarctic Ice Sheet, the Greenland Ice Sheet, glaciers, and terrestrial water storage. Regional sea level budget closure is assessed by comparing altimetry-derived total sea level with two reconstructed sea level estimates: steric component combined with GRD-induced component, and steric component combined with the manometric component derived from the Gravity Recovery and Climate Experiment (GRACE) and GRACE-Follow On missions. The GRD-induced sea levels vary among basins because of their source-dependent spatial patterns. Near Greenland, West Antarctica, and major glacierized regions, the regional sea level contributions from nearby ice loss are lower than their corresponding global mean equivalents and can be negative. In an illustrative southeast Pacific basin, Greenland Ice Sheet accounts for nearly half of the GRD-induced trend, whereas the largest individual annual amplitudes are associated with terrestrial water storage sources. For each reconstruction, comparison with the observed total variations yields correlations above 0.8 in most basins and root- mean-square differences (RMSDs) generally below 20 mm over the open ocean. The GRD-based reconstructions yield RMSDs below 10 mm in more basins than the GRACE-based reconstructions and more closely reproduces the observed sea level trends. Steric component is the most spatially variable component in most basins. The GRD-based reconstruction shows better overall closure in coastal or near-source seas and low- and mid-latitude open-ocean basins, with mean RMSDs of about 11 mm and mean trend ratios of about 89 percent, compared with 43 mm and 64 percent, respectively, in enclosed or semi-enclosed seas. These results show that source-specific GRD effects provide more detailed information for regional sea level attribution than the manometric approach.",
+        "keyPoints": [
+          "A sea-level budget for 90 basins resolves gravitational, rotational and deformational effects from 272 ice and land-water regions over 2002–2025.",
+          "Source-specific reconstructions improve closure in many coastal and open-ocean basins and distinguish local ice-loss fingerprints from global mean contributions."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag513",
+        "journal": "Geophysical Journal International",
+        "region": "Global ocean basins",
+        "method": "Satellite altimetry; GRACE gravimetry; gravitational-rotational-deformational modelling",
+        "onlineDate": "2026-11-24",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag513/73987810/ggag513.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geodesy-crustal-deformation"
+        ]
+      },
+      {
+        "title": "Pronounced postseismic deformation following a moderate normal-faulting earthquake: insights from the 2020 Mw 5.6 Dingri earthquake, Tibet",
+        "doi": "10.1093/gji/ggag516",
+        "authors": "Lidong Bie, Conor Rutland",
+        "abstract": "Stress accumulated on faults is released through both seismic and aseismic processes. Distinguishing and quantifying these modes is essential for seismic hazard assessment, as they control shaking intensity, aftershock triggering, and the rate at which faults regain strength following rupture. In this study, we investigate a moderate-magnitude (Mw 5.6) normal-faulting earthquake that occurred in 2020 in the highly dilatational Dingri region of southern Tibet. Our aim is to provide geodetic observations and modelling constraints on the post- to co-seismic moment ratio (PCMR) for moderate-magnitude earthquakes, which are currently underrepresented in the global catalogue. Our results indicate that approximately five years of afterslip accounts for 56.6% of the coseismic moment, placing this event among the highest PCMR values reported for normal-faulting earthquakes of this size. The lithological setting near the Lhagoi Kangri gneiss dome, including a siliciclastic sedimentary cover of at least 3 km, combined with localised high strain rate in the southern Pumqu-Xainza rift, likely promotes shallow aseismic slip and helps explain the elevated PCMR. Our results also highlight the difficulty of identifying active normal faults where geomorphic expression is subtle or inconsistent with expected surface features. Together, these results underscore the value of interseismic coupling analyses for mapping asperities and creeping sections, as well as for assessing strain partitioning on conjugate normal faults.",
+        "keyPoints": [
+          "Geodetic modelling indicates that five years of afterslip following the 2020 Mw 5.6 Dingri earthquake released 56.6% of its coseismic moment.",
+          "Sedimentary cover and localized high strain likely favor shallow aseismic slip, highlighting the importance of coupling analyses for mapping creeping and locked normal-fault sections."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag516",
+        "journal": "Geophysical Journal International",
+        "region": "Dingri, southern Tibet",
+        "method": "Geodetic observations; postseismic deformation modelling",
+        "onlineDate": "2026-11-24",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag516/73987795/ggag516.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "geodesy-crustal-deformation",
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "Conditional topographic contribution to azimuth-dependent ambient-noise HVSR from network observations and 3D simulations",
+        "doi": "10.1093/gji/ggag512",
+        "authors": "Jianbin Duan, Junju Xie, Wanbo Xiao, Jieyuan Ning, Xiaojun Li",
+        "abstract": "Although the horizontal-to-vertical spectral ratio (HVSR) is commonly assumed to be azimuth-independent, azimuthal variations have been reported in sedimentary basins and at rock sites affected by fractures or fault-damage zones. To assess the contribution of surface geometry to these variations, we analysed ambient-noise and earthquake recordings and conducted three-dimensional simulations. The dataset comprised 191 stations not preselected based on directional or topographic characteristics, of which 103 had both ambient-noise and earthquake data. We analysed azimuth-dependent HVSR across five frequency bands from 0.10 to 4.00 Hz, applying four criteria to identify significant directional responses. Among the 103 stations, 18 met all four criteria in both datasets for at least one common frequency band, with preferred azimuths agreeing within 30° between the two datasets, yielding 27 station–frequency-band combinations. After terrain screening, 19 combinations at 12 stations remained. We evaluated the potential topographic influence on the observed HVSR directionality by comparing paired flat-bedrock (FB) and topographic-bedrock (TB) models driven by matched random-source realizations. In the paired simulations, topography increased the within-band maximum HVSR in 177 of 180 comparisons. However, only 5 of 60 TB combinations met the directional criteria across all realizations, whereas none of the 60 FB combinations did. Among the 19 observation-derived combinations, only one TB combination met the criteria in all realizations. Adding an idealized 30-m low-velocity layer (LVL) increased the number of combinations meeting the directional criteria from 5 (TB) to 10 (TB+LVL) of 60 in all realizations. Within the observation-derived subset, the corresponding count increased from 1 to 2 of 19. We conclude that, under the tested conditions, topography generally elevates the within-band maximum HVSR, yet this enhancement does not consistently yield reproducible directionality or preferred-azimuth alignment with observations.",
+        "keyPoints": [
+          "Network observations and paired 3D simulations show that topography usually increases maximum ambient-noise HVSR but seldom produces reproducible azimuthal directionality.",
+          "Adding a low-velocity layer strengthens directional responses, yet observed preferred azimuths remain poorly reproduced, limiting topography-only interpretations."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag512",
+        "journal": "Geophysical Journal International",
+        "region": "",
+        "method": "Ambient-noise HVSR; earthquake recordings; 3D simulations",
+        "onlineDate": "2026-11-25",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag512/74029068/ggag512.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes",
           "earth-interior-rock-physics"
         ]
       },
       {
-        "title": "Sedimentary controls on pyrite sulfur isotopes in euxinic settings",
-        "doi": "10.1038/s43247-026-04178-4",
-        "authors": "Virgil Pasquier, Itay Halevy, Johanna Marin-Carbonne, Clive Jones, Jennifer Houghton, Alexander V. Dubinin, Alexey Klyuvitkin, David A. Fike",
-        "abstract": "Pyrite is widely used to reconstruct ancient euxinic (anoxic and sulfidic) conditions, yet whether its sulfur isotope composition ( δ 34 S) preserves primary water-column signals remains debated. Here, we show combined bulk and microscale δ 34 S data from pyrite grains collected across the Black Sea water-column and deep-basin sediments. Water-column-derived pyrite consists exclusively of framboidal grains with narrow size and δ 34 S ranges, consistent with formation from local aqueous sulfide and minimal alteration during nucleation and settling. Upon sedimentation, however, these grains undergo progressive textural and isotopic modification. With increasing burial, framboids are supplemented by larger, more 34 S-enriched recrystallized grains formed during dissimilatory sulfate reduction in diffusion-limited sedimentary microenvironments. Only ≈17% of pyrite grains that match WC framboids in size, texture, and δ 34 S signature retain a water-column-consistent isotopic composition in the uppermost sediment, declining to ≤4% at depth. Sulfide profiles and gene abundances further indicate that most water-column sulfide diffuses upward from sediments. Consequently, δ 34 S records from black shales likely integrate complex diagenetic histories rather than reflect direct snapshots of WC chemistry.",
+        "title": "Extensive crustal magma storage beneath the broad Changbaishan intraplate volcanic field (China–DPRK) revealed by synchronous and asynchronous ambient noise imaging",
+        "doi": "10.1093/gji/ggag517",
+        "authors": "Xingli Fan, Yunjie Ji, Changlin Yu, Jianfeng Yang, Qi-Fu Chen, Yanru An, Jianhong Kang, Sheng Guan",
+        "abstract": "The Changbaishan–Tianchi volcano, located on the China–DPRK border, is one of the world’s most hazardous active volcanoes. Episodes of volcanic unrest during 2002–2005 and in December 2020 have raised concerns about its potential future eruption. Despite its enormous size and violent eruptive history, the structure of its underlying magma plumbing system remains debated. Furthermore, other volcanoes in the broad Changbaishan volcanic field, such as Wangtian’e, Namphothe, and Zengfengshan, remain largely unexplored. In this study, we use seismic data from 152 densely distributed broadband stations to construct a new high-resolution 3-D S-wave velocity model with synchronous and asynchronous ambient noise tomography. Our results reveal a pronounced upper- to mid-crustal low-velocity anomaly beneath the Tianchi volcano, consistent with shallow magma storage, and an underlying lower-crustal high-velocity anomaly that may represent cumulate residues formed during past magmatic differentiation. Notably, we find distinct mid-crustal low-velocity anomalies beneath the Wangtian’e, Namphothe, Tudingzi, Yingbishan, and Zengfengshan volcanoes, indicating that magmatic and/or thermal processes have affected a broad region of the volcanic field rather than being confined to the Tianchi volcano. Furthermore, two narrow, vertically elongated low-velocity anomalies are imaged in the uppermost mantle, one beneath the Tianchi volcano and another ∼80 km to its north. These features may reflect branched upwelling conduits supplying magma to the overlying crustal reservoirs. Our findings provide new insights into the spatially distributed magmatic systems beneath the broad Changbaishan volcanic field and underscore the need for expanded high-resolution imaging and long-term monitoring across its multiple volcanic centers.",
         "keyPoints": [
-          "Bulk and microscale sulfur isotope data show that Black Sea pyrite undergoes progressive recrystallization and isotopic modification after deposition.",
-          "Only about 17% of matching grains retain water-column-consistent signatures in uppermost sediment, falling to 4% or less at depth; black shale records therefore integrate diagenetic histories."
+          "Ambient-noise imaging from 152 stations reveals upper- to mid-crustal low velocities beneath Tianchi and distinct mid-crustal anomalies beneath neighboring volcanoes.",
+          "Possible branched mantle conduits and distributed crustal reservoirs indicate a broad magmatic system, supporting imaging and monitoring beyond Tianchi alone."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04178-4",
-        "journal": "Communications Earth & Environment",
-        "region": "Black Sea",
-        "method": "Bulk and microscale sulfur isotope analysis; sediment mineralogy",
-        "onlineDate": "2026-11-02",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Reduced, fluorine-enriched mantle preconditions giant tin mineralization",
-        "doi": "10.1038/s43247-026-04199-z",
-        "authors": "Jinyu Yan, Xinghua Ma, Honghui Wang, Jingwen Mao, Guiqing Xie, Bernd Lehmann, Yue Yin",
-        "abstract": "Mantle redox conditions and halogen budgets influence crustal ore formation, yet mantle domains beneath intraplate magmatic provinces remain poorly understood. Here we combine zircon oxybarometry and apatite halogen data from 1,515 zircon and 309 apatite grains in Mesozoic mafic rocks across South China to investigate the underlying mantle. We identify a previously unrecognized domain that produced reduced, fluorine-enriched mafic magmas. This domain lies distal to the Paleo-Pacific subduction front and coincides with the world-class South China tin province, contrasting with the more oxidized, less fluorine-enriched magmas of the continental-margin arc. We attribute this signature to metasomatic enrichment involving phlogopite-bearing assemblages. Such a mantle reservoir may precondition tin-fertile transcrustal magmatic systems by stabilizing divalent tin, suppressing tetravalent tin incorporation into early titanium-bearing minerals, and promoting tin enrichment in highly differentiated, fluorine-rich melts. These findings highlight the redox and halogen architecture of the mantle as a key deep-seated control on continental-scale tin metallogeny.",
-        "keyPoints": [
-          "Zircon and apatite data from South China identify a reduced, fluorine-enriched mantle domain spatially associated with the giant tin province.",
-          "This mantle reservoir may favor tin-fertile transcrustal magmatic systems by stabilizing divalent tin and enhancing enrichment in differentiated fluorine-rich melts."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04199-z",
-        "journal": "Communications Earth & Environment",
-        "region": "South China",
-        "method": "Zircon oxybarometry; apatite halogen analysis",
-        "onlineDate": "2026-11-04",
+        "link": "https://doi.org/10.1093/gji/ggag517",
+        "journal": "Geophysical Journal International",
+        "region": "Changbaishan volcanic field, China–DPRK",
+        "method": "Synchronous and asynchronous ambient-noise tomography",
+        "onlineDate": "2026-11-25",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag517/74029071/ggag517.pdf",
+        "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
           "earth-interior-rock-physics",
           "volcanology-magmatism-geothermal"
         ]
       },
       {
-        "title": "Sustained crustal helium enrichment associated with postseismic viscoelastic relaxation following the 2025 Myanmar earthquake",
-        "doi": "10.1038/s43247-026-04099-2",
-        "authors": "Hongyi He, Zhi Chen, Yujiang Li, Zihan Gao, Zhaofei Liu, Zhikeng Huang, Ke Zhang, Ying Li, Qingyong Luo",
-        "abstract": "Earthquakes can alter fluid flow far from a rupture, but the processes that sustain such changes for months remain uncertain. Here we report a sustained increase in gas-phase helium concentration at a thermal spring on the Red River Fault, about 600 kilometres from the 2025 magnitude 7.7 Myanmar earthquake. Minute-scale monitoring recorded intermittent fluctuations before the earthquake and a progressive concentration increase afterwards. Groundwater level, rainfall, atmospheric pressure and conservative estimates of instrumental drift do not reproduce this evolution. He–Ne isotope measurements from a nearby spring indicate that the added helium was predominantly radiogenic and crustal, with no resolvable increase in mantle contribution. Regional seismicity and stress calculations are consistent with time-dependent postseismic Coulomb stress loading of the Red River Fault, involving positive shear and extensional normal-stress changes. In the model, time-dependent lower-crustal relaxation produces postseismic stress changes comparable to the coseismic change within about a decade. Together, these observations suggest that prolonged crustal deformation, potentially reinforced by local earthquakes, contributed to the sustained far-field helium-concentration anomaly.",
+        "title": "Bayesian inversion of Dʺ discontinuity properties beneath Central America using seismic array processing of shear waves",
+        "doi": "10.1093/gji/ggag519",
+        "authors": "Surya Pachhai, Michael S Thorne",
+        "abstract": "The lowermost mantle beneath Central and South America shows an abrupt seismic velocity change within the lowermost few hundred kilometers above the core–mantle boundary (CMB), known as the Dʺ discontinuity. Despite extensive study of the region, its physical origin remains uncertain. Past studies have extensively utilized waveform analysis of triplicated S waves interacting with the Dʺ layer (SdS), but the results vary depending on the methods considered. This study analyzes the travel time, slowness, and amplitude differences of SdS and ScS relative to the direct S-wave. This study further develops a Bayesian inversion approach to image S-wave velocity for Dʺ discontinuity along with uncertainties, using measurements obtained from array processing. After performing feasibility tests, we applied this approach to the high-quality deep earthquake data recorded by US array stations that sample the CMB beneath the Gulf of Mexico, east Pacific Ocean, and Colombia. Results reveal that the Dʺ discontinuity height above the CMB varies moderately from ∼145 km to 250 km beneath east Pacific Ocean and Colombia to the south. The inferred increase in S-wave velocity at the Dʺ discontinuity is also a moderate 2.5-4% in these regions. We found a discontinuity that is thicker, with a larger velocity increase beneath the Gulf of Mexico, consistent with previous studies but that are more uncertain due to fewer observations in this region. Comparison of 1-D models developed for this region and their prediction to the observed data shows that models derived in this study are equal to or better than most previously developed models.",
         "keyPoints": [
-          "Monitoring at a spring about 600 km from the 2025 Myanmar earthquake records sustained helium enrichment; nearby He–Ne isotope data indicate a predominantly crustal source.",
-          "Stress modeling and regional seismicity support prolonged postseismic deformation as a contributor to the far-field helium anomaly, without a resolvable rise in mantle helium."
+          "Bayesian inversion of array-measured shear waves places the Dʺ discontinuity about 145–250 km above the core–mantle boundary beneath the eastern Pacific and Colombia, with a 2.5–4% velocity increase.",
+          "A thicker discontinuity and larger velocity contrast beneath the Gulf of Mexico are less certain because of sparse observations, emphasizing the value of explicit uncertainty estimates."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04099-2",
-        "journal": "Communications Earth & Environment",
-        "region": "Red River Fault; Myanmar",
-        "method": "Continuous helium monitoring; He–Ne isotopes; Coulomb stress modeling",
-        "onlineDate": "2026-11-05",
-        "researchAreas": [
-          "seismology-earthquakes",
-          "geodesy-crustal-deformation",
-          "volcanology-magmatism-geothermal"
-        ]
-      },
-      {
-        "title": "Rapid transient uplift driven by active slab tear, southern Calabria, Italy",
-        "doi": "10.1038/s43247-026-04207-2",
-        "authors": "Rebecca J. Dorsey, Nathan D. Brown, Sergio G. Longhitano, Marco Meschis, Domenico Chiarella, Charles P. Ogle",
-        "abstract": "Southern Italy preserves a well-studied record of deformation and uplift related to migrating oblique collision, trench retreat, and tearing of subducted ocean slabs. However, the surface expression of these processes is incompletely understood due to a lack of reliable ages for marine terraces > 200 m above sea level. Here we use luminescence methods to date marine terrace sands from 118 to 955 m elevation in southern Calabria and interpolate the results with surface mapping. Burial ages overlap across the full range of sampled elevations with a weighted mean of 118.8 ± 8.7 thousand years before present. Calculated uplift rates vary from < 1 to ~ 12 mm yr −1 and throw rates on active normal faults are 0.8–4.2 mm yr −1 . We infer that rapid uplift is an ongoing isostatic response to active tearing in the Ionian slab, consistent with recent geophysical observations and predictions of geodynamic models. These results are useful for assessment of geohazards in southern Calabria and northeast Sicily, one of the highest seismic risk areas in the Mediterranean region.",
-        "keyPoints": [
-          "Luminescence ages of marine terraces from 118 to 955 m elevation cluster near 118.8 ± 8.7 ka, implying uplift rates from less than 1 to about 12 mm per year in southern Calabria.",
-          "Rapid uplift is interpreted as an ongoing response to Ionian slab tearing, with implications for geohazard assessment in Calabria and northeast Sicily."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04207-2",
-        "journal": "Communications Earth & Environment",
-        "region": "Southern Calabria, Italy",
-        "method": "Luminescence dating; marine terrace mapping",
-        "onlineDate": "2026-11-06",
-        "volume": "7",
-        "pdfLink": "https://www.nature.com/articles/s43247-026-04207-2.pdf",
+        "link": "https://doi.org/10.1093/gji/ggag519",
+        "journal": "Geophysical Journal International",
+        "region": "Central America; Gulf of Mexico; eastern Pacific; Colombia",
+        "method": "Seismic array processing; Bayesian inversion",
+        "onlineDate": "2026-11-25",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag519/74029056/ggag519.pdf",
         "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "tectonics-geodynamics",
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "Late Quaternary drainage reorganization of the Sutlej River system at the Himalaya mountain-foreland transition",
-        "doi": "10.1038/s43247-026-04204-5",
-        "authors": "Vimal Singh, Sampat K. Tandon, Debojyoti Basu Roy, R. J. Singh, Parv Kasana, Kartika Goswami, Manoj K. Jaiswal, Sanjay Pandey, Gyanendra Rai, H. S. Saini, Arkaprabha Sarkar, Andrew Carter",
-        "abstract": "The relative influence of tectonics and climate on the long-term evolution of Himalayan river systems remains debated. We investigated the Sutlej River, a major snow-fed tributary of the Indus River at its exit from the Himalayan Front. Using an integrated dataset of geomorphic mapping, subsurface stratigraphy, and Optically Stimulated Luminescence geochronology, we identify a previously misidentified uplifted surface (the Ropar Surface), abandoned paleovalleys and fluvial terraces. Our results show that the Sutlej River on long-timescales occupied multiple flow strands, including a west and a south-flowing strand. This drainage configuration was forced by tectonic uplift along a transverse structural zone linking segments of the Main Frontal Thrust. Notably, this drainage reorganization occurred through river bifurcation and avulsion between >60 and 15 ka—significantly predating the mid-Holocene collapse of the Harappan Civilization. These findings indicate that abandonment of the paleo-Sutlej was a prolonged tectonically controlled process rather than a short-lived climate-driven event, thereby querying existing models of Himalayan river network reorganization in the mountain to foreland transition zone that emphasised climate driven processes.",
-        "keyPoints": [
-          "Geomorphic, stratigraphic and luminescence data indicate Sutlej drainage reorganization through bifurcation and avulsion between more than 60 and 15 ka.",
-          "Tectonic uplift along a transverse structural zone drove prolonged abandonment of the paleo-Sutlej, challenging interpretations of a short-lived climate-driven reorganization."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04204-5",
-        "journal": "Communications Earth & Environment",
-        "region": "Sutlej River; Himalayan Front",
-        "method": "Geomorphic mapping; subsurface stratigraphy; optically stimulated luminescence dating",
-        "onlineDate": "2026-11-07",
-        "researchAreas": [
-          "tectonics-geodynamics",
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Radioactive fallout legacy of nuclear tests in soils of the Southern Hemisphere",
-        "doi": "10.1038/s43247-026-04218-z",
-        "authors": "Aydoğan Avcıoğlu, Gerald Dicen, Surya Gupta, Christine Alewell, Olivier Evrard, Pierre Sabatier, Hélène Angot, Rosalie Vandromme, Olivier Cerdan, Katrin Meusburger",
-        "abstract": "Fallout radionuclide (FRN) archived in soils are key tracers of soil redistribution, sediment dynamics, and associated carbon fluxes, yet their global application is limited by poorly constrained baselines in the Southern Hemisphere. Here, we present the first hemisphere-scale baseline and uncertainty maps of 137 Cs and 239+240 Pu soil inventories. Predictions exhibited lower spatial variability and relative uncertaintyfor 137 Cs across most landscapes, whereas 239+240 Pu showed greater spatial variability and larger relative uncertainty. The reconstructed inventories revealed strong latitudinal and topographic gradients, with the highest predicted fallout occurring in tropical and mountainous regions. We further show, under a standardized hypothetical 50% inventory-loss scenario, that uncertainty in low-inventory regions can propagate nonlinearly into soil erosion and carbon-budget estimates, producing carbon budget biases of up to 19.8 t C ha −1 . These findings provide a new benchmark for Southern Hemisphere fallout radionuclide applications and a scalable framework for integrating spatial uncertainty into sediment tracing, soil degradation assessment, and carbon cycle studies.",
-        "keyPoints": [
-          "Hemisphere-scale maps reconstruct caesium-137 and plutonium-239+240 soil inventories, revealing strong latitude and topography dependence and larger relative uncertainty for plutonium.",
-          "Under a hypothetical 50% inventory-loss scenario, propagated uncertainty can bias carbon budgets by up to 19.8 t C per hectare, supporting explicit uncertainty treatment in sediment tracing."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04218-z",
-        "journal": "Communications Earth & Environment",
-        "region": "Southern Hemisphere",
-        "method": "Fallout radionuclide inventory mapping; uncertainty propagation",
-        "onlineDate": "2026-11-07",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Sea level rise and subsidence compound flood risks on the century-old Treasure Island",
-        "doi": "10.1038/s43247-026-04158-8",
-        "authors": "Guoqiang Shi, Roland Bürgmann, Alessandro Ferretti, Qi Zhang, Zhendong Zhang, Zhuo Jiang",
-        "abstract": "Treasure Island, a century-old artificial landmass in San Francisco Bay, exemplifies the long-term climate vulnerabilities of reclaimed coastal lands under accelerating sea-level rise. Here we show, using historical records, multi-decadal satellite interferometric synthetic aperture radar, three-dimensional geomechanical modeling, and deep learning projections, that the island is undergoing persistent subsidence (5–11 mm yr−1) and lateral sliding (up to 6 mm yr−1) at its northwest corner. These patterns reflect the complex deformation within a compressible and heterogeneous foundation. Our analysis of land-water interactions projects that sea-level rise is likely to surpass subsidence as the dominant contributor to flood exposure by 2030, with high-emission scenarios indicating significant inland inundation risk by 2050. These findings reveal acute sustainability challenges for Treasure Island’s planned redevelopment and highlight the hidden risks inherent in aging artificial coastlines. While site-specific, this century-scale diagnostics provide a transferable framework for assessing relative sea-level rise and guiding adaptation on reclaimed coasts with similar geotechnical and climatic conditions.",
-        "keyPoints": [
-          "InSAR and geomechanical modelling reveal persistent subsidence of 5–11 mm/yr and lateral sliding up to 6 mm/yr at Treasure Island’s northwest corner.",
-          "Projected sea-level rise may overtake subsidence as the main flood-exposure driver by 2030, exposing redevelopment risks on reclaimed coasts."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04158-8",
-        "journal": "Communications Earth & Environment",
-        "region": "Treasure Island, San Francisco Bay",
-        "method": "InSAR; 3D geomechanical modelling; deep learning projections",
-        "onlineDate": "2026-11-12",
-        "researchAreas": [
-          "geodesy-crustal-deformation",
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Large-scale monitoring of Earth’s tidal response on the deep seafloor using fiber-optic sensing",
-        "doi": "10.1038/s43247-026-04189-1",
-        "authors": "Amine Mohammedi, Anthony Sladen, Hans-Georg Scherneck, Aurélien Ponte, Frédéric Bouchette, Jean-Paul Ampuero, Erlend Rønnekleiv, Sigmund Birkeland, Alexander Enzenhöfer",
-        "abstract": "The understanding of the seafloor tidal response in deep-sea environments remains sparse due to the logistical challenges associated with long-term deployment of sensors in such extreme environments. Here, we demonstrate the capability of Distributed Acoustic Sensing technology to monitor tidal deformation in the deep sea. Leveraging the thermal stability of the deep Mediterranean Sea and a signal processing approach for low-frequency noise suppression, we achieve a sensitivity on the order of picostrain per second. Although common-mode noise removal, a pivotal stage in data preprocessing, attenuates part of the tidal deformation signals, it effectively enhances the continuous monitoring of part of the Earth tides over tens of kilometers with kilometer-scale spatial resolution. This result is supported by agreement with theoretical predictions. These findings support the use of Distributed Acoustic Sensing for extracting sub-nanostrain signals at periods exceeding several hours, with potential applications to constraining the elastic and mechanical properties of the upper crust in offshore regions and calibrating ocean tide models.",
-        "keyPoints": [
-          "Deep-sea distributed acoustic sensing resolves tidal deformation over tens of kilometres with kilometre-scale resolution and picostrain-per-second sensitivity.",
-          "Agreement with tidal predictions supports offshore crustal monitoring, although common-mode noise removal attenuates part of the deformation signal."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04189-1",
-        "journal": "Communications Earth & Environment",
-        "region": "Deep Mediterranean Sea",
-        "method": "Distributed acoustic sensing; low-frequency noise suppression",
-        "onlineDate": "2026-11-13",
-        "researchAreas": [
-          "geodesy-crustal-deformation",
           "earth-interior-rock-physics"
         ]
       },
       {
-        "title": "Large-scale lithium mineralisation in the West Kunlun-Songpan-Ganzi Belt and its relationship to crustal thickening and crust–mantle interaction",
-        "doi": "10.1038/s43247-026-04176-6",
-        "authors": "Yongbao Gao, Cheng Liu, Wenyuan Li, Huanhuan Wu, Leon Bagas, Keiko Hattori, Guangli Ren, Huilei Kong, Rui Cao, Mingguo Zhai, Jun Deng",
-        "abstract": "Growing lithium demand motivates understanding of the tectonic and magmatic processes that form giant pegmatite-type lithium deposits. We present three-dimensional magnetotelluric imaging across three districts of the ~2800-km-long West Kunlun-Songpan-Ganzi belt, revealing a consistent lithospheric-scale electrical structure underlying the mineralisation. Geophysical imaging combined with seismic data reveals thickened crust exceeding 70 km along Paleo-Tethys suture zones, dome-shaped high-conductivity anomalies in the middle to lower crust that may extend into the uppermost mantle, and upper-crustal zones that coincide with granitic plutons. The lithium deposits lie directly above the conductive anomalies within suture-bounded blocks. These features indicate that subduction and closure of the Paleo-Tethys Ocean were followed by post-collisional mantle-derived magmatism, with thickened crust promoting the protracted magmatic differentiation required for lithium enrichment while long-lived sutures served as trans-crustal conduits. Our results are consistent with the interpretation that crustal thickening and suture zones are the primary controls on giant pegmatite-type lithium deposits, providing a framework for exploration in orogenic belts worldwide.",
+        "title": "From aftershocks to fluid-influenced seismicity: Nineteen years of seismic evolution following the 2004 Les Saintes earthquake (Guadeloupe)",
+        "doi": "10.1093/gji/ggag508",
+        "authors": "Marie-Paule Bouin, Claudio Satriano, Jeffrey Bermido, Hesaneh Mohammadi, Pascal Bernard",
+        "abstract": "On 21 November 2004, the Mw 6.3 Les Saintes earthquake ruptured the NW–SE-trending Roseau Fault system south of the Les Saintes archipelago (Guadeloupe, Lesser Antilles) and generated an exceptionally intense aftershock sequence. To investigate the long-term evolution of seismicity following this event, we combine a high-resolution aftershock catalogue derived from ocean-bottom seismometer (OBS) data acquired between 25 and 66 days after the mainshock, a nineteen-year seismic catalogue (2004–2023) relocated using the NonLinLoc (NLL) probabilistic location algorithm with source-specific station terms (SSST), and an analysis of repeating earthquakes. The OBS data provide a detailed image of the structures activated immediately after the mainshock. Relocated aftershocks delineate the northeast-dipping Roseau Fault down to ∼15 km depth and reveal a persistent seismic gap along its central portion, coincident with a region of limited coseismic slip in published finite-fault models of the mainshock. Repeating earthquakes are concentrated around the margins of this gap but are absent within it, suggesting a mechanically distinct fault segment. In contrast, the long-term relocated catalogue reveals the progressive emergence of a distinct mode of seismicity. While early activity was concentrated along the Roseau Fault system, seismicity subsequently migrated toward a previously weakly active Northern Segment beneath the Les Saintes islands. This segment is characterized by a dense volumetric cluster of earthquakes, persistent repeating events, and the absence of a well-defined planar fault geometry. Combined with previously reported high Vp/Vs anomalies and evidence for post-seismic hydrothermal perturbations, these observations suggest that seismicity is sustained by fluid–fault interactions within a fractured and mechanically heterogeneous crustal volume. We propose that the 2004 earthquake not only generated a classical aftershock sequence but also triggered a secondary seismic process consistent with fluid redistribution and transient fault weakening beneath the northern part of the archipelago. In addition, the southern part of the fault system, which ruptured in 2004, experienced a transient seismic burst in 2006, possibly reflecting a hydroshear transient or, if related to slow slip, a slow-slip event (SSE) of at least Mw ∼ 5. The Les Saintes sequence therefore illustrates how a moderate-to-large earthquake in a volcanic arc environment can initiate long-lived, fluid-influenced seismicity that persists for decades after the main rupture. The persistence of the central seismic gap nevertheless raises the possibility of either aseismic creep or a locked fault patch capable of future rupture, highlighting the need to better constrain seismic hazard in the Lesser Antilles.",
         "keyPoints": [
-          "Magnetotelluric imaging across three districts links lithium deposits to crust thicker than 70 km, deep conductive anomalies and suture-bounded blocks.",
-          "The inferred combination of prolonged magmatic differentiation and trans-crustal suture conduits provides a tectonic framework for lithium exploration in orogenic belts."
+          "Relocated catalogues and repeating earthquakes track a 19-year transition from Roseau Fault aftershocks to volumetric seismicity beneath Les Saintes.",
+          "The northern cluster is consistent with fluid redistribution and transient fault weakening, while a persistent central seismic gap could reflect creep or a locked patch."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04176-6",
-        "journal": "Communications Earth & Environment",
-        "region": "West Kunlun-Songpan-Ganzi Belt, China",
-        "method": "3D magnetotelluric imaging integrated with seismic data",
-        "onlineDate": "2026-11-18",
+        "link": "https://doi.org/10.1093/gji/ggag508",
+        "journal": "Geophysical Journal International",
+        "region": "Les Saintes, Guadeloupe",
+        "method": "Earthquake relocation; repeating-earthquake analysis; ocean-bottom seismometry",
+        "onlineDate": "2026-11-26",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag508/74115529/ggag508.pdf",
+        "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "geomagnetism-em-applied-geophysics",
-          "tectonics-geodynamics",
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Towards Whole-Wavefield Inversion in Highly Scattering Volcanic Environments using Fourier Neural Operators",
+        "doi": "10.1093/gji/ggag515",
+        "authors": "E J Totten, C J Bean, G S O’Brien",
+        "abstract": "Seismic imaging in volcanic environments is highly challenging due to significant scattering of seismic waves on multiple spatial scales. When these wavefields are recorded on the surface by seismic arrays, seismograms generally contain information-rich codas in addition to ballistic first arrivals. Later reflected and refracted arrivals are often completely masked by the scattered coda waves. Despite the potential information contained in the coda waves, their incoherency usually forces imaging to rely solely on first arrival travel time tomography, which smooths out fine scale detail, such as important individual feeder dykes. Volcanic regions such as Iceland may provide the opportunity to directly use the scattered wavefield to produce improved velocity models from seismic data, using machine learning approaches. Machine learning-driven inversion also has the potential to offer marked speed-up over conventional seismic inversion once a neural network is trained to acceptable performance. Rapid velocity model estimation is of particular importance in volcanic settings, where magmatic intrusions during periods of increased volcanic activity can pose a significant risk to society. In this study we show how machine learning could play a role in real-time seismic imaging of the upper crust beyond the current resolution of seismic tomography. We also show how machine learning could play a role in producing higher resolution images of the upper volcanic crust. We train a Fourier Neural Operator to invert for 2D P-wave velocity models from a single event gather. We first create a core dataset of 30,000 2D velocity models with depthwise gradients representative of Icelandic crust, perturbed by up to 25% with anti-persistent von Kármán series and 1000m correlation lengths. Secondly, we forward model the wavefield gather through each velocity model using SPECFEM2D, accounting for attenuation and broadband source properties. Thirdly we train a Fourier Neural Operator (FNO) to predict 2D P-wave velocity models from single event gathers. From here we show that FNO performance generalises to unseen event gathers not included during training, recovering the broadscale 2D velocity structure. Finally, we repeat FNO training with 4,000 additional models and event gathers with random walk-based, low-velocity dyke intrusions down to the order of 200m scale-widths. We show that the trained FNO model can successfully recover these fine-scale dykes using strongly scattered seismic data but that recovery fidelity is influenced by the source location. We discuss how FNO-based seismic inversion can complement cognate methodologies such as emerging fibre-optic geodesy and seismicity approaches to monitor for dyke and sill intrusions in real-time.",
+        "keyPoints": [
+          "Fourier neural operators trained on synthetic scattered wavefields recover broad 2D volcanic-crust velocity structure and low-velocity dykes about 200 m wide.",
+          "Fine-scale recovery depends on source location; the synthetic results suggest a route toward rapid intrusion imaging that uses information in scattered coda waves."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1093/gji/ggag515",
+        "journal": "Geophysical Journal International",
+        "region": "Icelandic crust (synthetic models)",
+        "method": "Fourier neural operators; synthetic seismic wavefield inversion",
+        "onlineDate": "2026-11-26",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag515/74115485/ggag515.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
           "volcanology-magmatism-geothermal"
         ]
       },
       {
-        "title": "Long-term limits on maximum ice sheet thickness around central Antarctic Peninsula nunataks",
-        "doi": "10.1038/s43247-026-04202-7",
-        "authors": "Ryan North, Timothy T. Barrows, Klaus Wilcken, Finlay M. Stuart, Luigia Di Nicola, Anne Le Brocq, Christopher J. Fogwill",
-        "abstract": "Understanding past ice sheet sensitivity to long-term climate cycles is essential to predict future sea-level rise. The Antarctic Peninsula Ice Sheet (APIS) is changing rapidly in one of Antarctica’s fastest warming regions. However, APIS thickness changes are poorly understood because there are limited terrestrial records of deglaciation. Here, the gap is filled by measuring cosmogenic nuclide ( 10 Be, 26 Al and 21 Ne) concentrations in 34 bedrock and boulder samples from high elevation nunataks in the APIS interior. Samples near the current ice surface record repeated burial by non-erosive ice mostly since ~890 ka. Nuclide ratios indicate that surfaces more than 121 – 170 m above current ice levels at Mount Faith, Mount Sullivan, and Engel Peaks have been ice-free for millions of years, reaching production-decay-erosion equilibrium with erosion rates as low as 0.14 ± 0.02 m Myr -1 . These limits contrast with numerical models which predict >250 m of thinning since the last glacial maximum, suggesting they are overestimating sea-level contribution from the central and eastern Antarctic Peninsula.",
+        "title": "Recent Seismic Swarm Activity at Laacher See Volcano (East Eifel, Germany): Insights from Multi-Disciplinary Monitoring",
+        "doi": "10.1093/gji/ggag520",
+        "authors": "G Petersen, P Laumann, T Dahm, M Isken, Z Deng, C Voigt, H Woith, M Hensch, J Ritter, B Schmidt, B Strauch, M Zeckra, M Zimmer, H Zhang",
+        "abstract": "The Laacher See Volcano (LSV) is the youngest explosive centre in the East Eifel Volcanic Field (EEVF). Despite a violent eruption 13 ka BP, the current depth and state of the magma reservoir are unknown. The ongoing massive release of magma-derived CO2 at the LSV indicates an active system. Since 2013, deep low-frequency (DLF) earthquakes have been detected at ∼10-45 km depth, suggesting magmatic recharge into the lower lithosphere as well as lower and middle crust. Furthermore, earthquake swarms have been observed at depths of 7 - 12 km since mid-2017, raising questions about whether magma or magmatic fluids may feed the upper-crustal reservoirs beneath the former explosive centre. Following up on these observations, a multi-sensor monitoring network has been set up in the EEVF, integrating seismic and GNSS stations, a superconducting gravimeter, and a broad range of fluid parameters. On October 9, 2025, a short-lived (<12 h) microseismic swarm (Mw ≤ 1.4) occurred at 8 km depth beneath the south-western LSV caldera rim. For the first time, this swarm allowed comparison of multi-sensor data. We systematically revisit seismic activity near the LSV between 01/2017 and 01/2026, developing a high-precision earthquake and moment-tensor catalogue. The in-depth analysis of the 2025 swarm shows that earthquakes were highly self-similar, activating a small seismogenic source volume (<0.1 km3) with oblique transtensional strike-slip mechanisms that match the first-order regional stress field, the geometry of the caldera, and assumed magma chamber of the last eruption. Notably, the short-lived 2025 swarm occurred near previously described month-long swarm sequences close to Glees in 2017, which exhibited significantly lower rates of seismicity scattered over larger areas. Based on our microseismicity analysis, we discuss signatures of fluid-controlled seismicity beneath the EEVF. Small micro-earthquake clusters occur regularly in the Ochtendung Seismic Zone SE of the LSV, likely generated by the interaction of recently discovered reservoirs at about 14 km depth and pre-existing faults above. To date, all earthquake swarms have occurred at depths between 7 km and 12 km and have not reached the inferred depth of the shallow, zoned reservoir associated with the 13 ka LSV eruption. The proposed deeper-level recharge activity is consistent with the lack of correlated transients in GNSS, fluid, or gravity data as such signals could not be associated with the 2025 seismic swarm at the LSV caldera.",
         "keyPoints": [
-          "Cosmogenic nuclides from 34 bedrock and boulder samples indicate that surfaces 121–170 m above current ice levels at three Antarctic Peninsula nunataks remained ice-free for millions of years.",
-          "The exposure limits challenge models predicting more than 250 m of thinning since the last glacial maximum and suggest overestimated regional sea-level contributions."
+          "A high-precision catalogue shows the October 2025 Laacher See swarm activated a small volume at 8 km depth with oblique transtensional strike-slip mechanisms.",
+          "Swarms remain at 7–12 km depth, without correlated GNSS, gravity or fluid transients, consistent with deeper activity rather than evidence of shallow reservoir recharge."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04202-7",
-        "journal": "Communications Earth & Environment",
-        "region": "Central Antarctic Peninsula",
-        "method": "Cosmogenic 10Be, 26Al and 21Ne measurements",
-        "onlineDate": "2026-11-20",
-        "volume": "7",
-        "pdfLink": "https://www.nature.com/articles/s43247-026-04202-7.pdf",
+        "link": "https://doi.org/10.1093/gji/ggag520",
+        "journal": "Geophysical Journal International",
+        "region": "Laacher See, East Eifel, Germany",
+        "method": "Earthquake relocation; moment tensors; GNSS; gravity and fluid monitoring",
+        "onlineDate": "2026-11-26",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag520/74115487/ggag520.pdf",
         "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
+          "seismology-earthquakes",
+          "volcanology-magmatism-geothermal"
         ]
       },
       {
-        "title": "Tectonic modulation of mid-Proterozoic black shale formation and carbon cycling in the North China Craton",
-        "doi": "10.1038/s43247-026-04226-z",
-        "authors": "Juye Shi, Quanyou Liu, Ming Jiang, Tailiang Fan, Zhiqian Gao, Yifan Li, Gongda Li, Xinyue Lin, Zhijun Jin",
-        "abstract": "Black shales are widely distributed throughout Earth history and serve as important archives of long-term carbon cycling and climate evolution. However, the formation of mid-Proterozoic black shales and their implications for long-term carbon cycling remain poorly constrained. Here we investigate representative mid-Proterozoic black shale successions from the North China Craton using integrated sedimentological, geochemical, and statistical analyses. Results indicate three successive enrichment stages linked to rift, passive-margin, and back-arc basin settings. Organic-matter enrichment during the rift stage was mainly controlled by redox conditions, with only minor δ¹³C carb shifts. In the passive-margin stage, enhanced productivity and preservation efficiency lowered δ¹³C carb to ~−4.4‰, whereas persistent anoxic–sulfidic conditions in the back-arc stage further reduced δ¹³C carb to ~−5.5‰. These three enrichment modes highlight a relatively stable yet dynamically modulated mid-Proterozoic carbon cycle, shaped by tectonic setting, nutrient supply, and episodic oxygenation. These findings improve our understanding of how tectonic setting influenced black shale formation, carbon burial, and climate evolution during the mid-Proterozoic.",
+        "title": "A Unified Treatment of SKS Splitting and Surface-Wave Anisotropy for Media with Arbitrary Elastic Symmetry",
+        "doi": "10.1093/gji/ggag521",
+        "authors": "Xiongwei Liu, Michael H Ritzwoller",
+        "abstract": "SKS splitting and azimuthal anisotropy of surface-wave phase speed are two of the primary observational constraints on crustal and upper-mantle anisotropy, yet anisotropy models derived from surface waves commonly underpredict the magnitude of observed SKS splitting. We present a unified treatment of the two observables for weakly anisotropic media with arbitrary elastic symmetry. We derive a new first-order asymptotic theory relating anisotropy to SKS splitting intensity, validate it against numerical simulations, and compare it directly with quasi-degenerate surface-wave theory that includes Rayleigh–Love coupling. Including Rayleigh–Love coupling in the surface-wave theory used to interpret azimuthal anisotropy changes the inferred elastic tensor in ways that can strongly affect predicted SKS splitting. We demonstrate these effects using surface-wave and SKS observations and anisotropy models from Alaska. First, accounting for Rayleigh–Love coupling changes the inferred anisotropy parameters that control splitting for vertically incident SKS waves, increasing the predicted splitting intensity. Second, at the small non-zero incidence angles characteristic of SKS propagation, additional anisotropy parameters associated with Rayleigh–Love coupling also contribute directly to SKS splitting. We show that at five example points in Alaska, a surface-wave anisotropy model derived using theory that includes Rayleigh–Love coupling reproduces the observed SKS splitting intensities. A reference model constructed without accounting for coupling systematically underpredicts them. Both models reproduce the fast-axis orientations reasonably well. We conclude that neglecting Rayleigh–Love coupling in surface-wave inversions can lead to substantial underestimation of the anisotropy relevant to SKS splitting, particularly where Rayleigh–Love coupling is strong, which may help explain the apparent need for anisotropy below the depth range sampled by surface waves.",
         "keyPoints": [
-          "Integrated analyses identify three mid-Proterozoic black-shale enrichment stages tied to rift, passive-margin and back-arc settings in the North China Craton.",
-          "Tectonic setting modulated redox conditions, productivity and preservation, connecting basin evolution to organic-carbon burial and carbon-cycle variability."
+          "Unified weak-anisotropy theory shows that including Rayleigh–Love coupling allows surface-wave models to reproduce observed SKS splitting at five Alaska locations.",
+          "Neglecting coupling can underestimate splitting-relevant anisotropy and may create an apparent need for anisotropy below depths sampled by surface waves."
         ],
         "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s43247-026-04226-z",
-        "journal": "Communications Earth & Environment",
-        "region": "North China Craton",
-        "method": "Sedimentological, geochemical and statistical analyses",
-        "onlineDate": "2026-11-20",
+        "link": "https://doi.org/10.1093/gji/ggag521",
+        "journal": "Geophysical Journal International",
+        "region": "Alaska",
+        "method": "SKS splitting theory; surface-wave anisotropy; numerical simulations",
+        "onlineDate": "2026-11-26",
+        "pdfLink": "https://academic.oup.com/gji/advance-article-pdf/doi/10.1093/gji/ggag521/74115503/ggag521.pdf",
+        "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
-          "tectonics-geodynamics"
+          "earth-interior-rock-physics",
+          "seismology-earthquakes"
         ]
       }
     ]
   },
   {
     "id": "seismological-research-letters-2026-11",
-    "date": "2026-11-23",
+    "date": "2026-11-30",
     "journal": "Seismological Research Letters",
     "issue": "November 2026",
-    "issueDate": "2026-11-19",
+    "issueDate": "2026-11-25",
     "source": "",
     "articles": [
       {
@@ -2284,6 +3926,326 @@ const reports = [
           "geodesy-crustal-deformation",
           "tectonics-geodynamics"
         ]
+      },
+      {
+        "title": "MultiDLFormer: A Vision Transformer-Based Deep Learning Model for Detecting Deep Low-Frequency Earthquakes Across Multiple Stations",
+        "doi": "10.1785/0220250221",
+        "authors": "Shinya Katoh, Hiromichi Nagao, Yoshihisa Iio",
+        "abstract": "Deep low-frequency earthquakes are seismic events generated by slow fault slips, and their unique source processes have attracted considerable attention. Deep low-frequency earthquakes (DLFs) in the nonvolcanic inland areas of Japan are related to subsurface structures and large inland earthquakes. Therefore, the accurate detection of DLFs in nonvolcanic inland areas of Japan is essential for understanding their generation mechanisms and their relation to subsurface structures and large inland earthquakes. Recently, deep learning-based methods have been developed to detect low-frequency events. Most of these models use data from a single seismic station, which may limit their ability to detect weak signals such as DLFs. In this study, we developed a new deep-learning model, MultiDLFormer, which uses waveform data from multiple stations and can integrate spatial information. This model is based on the vision transformer architecture and extracts both local and global waveform features using self-attention and convolutional layers. The model was trained and evaluated using labeled data of DLFs, regular earthquakes, and noise observed in northern Kyoto and western Tottori, Japan. The model achieved a classification accuracy of 96.78% and demonstrated high performance, particularly in distinguishing DLFs from regular earthquakes. Analysis of the attention maps suggested that the model focused on the S-wave duration. When applied to one month of continuous waveform data from western Tottori, the model detected approximately 2.6 times more DLFs compared with the matched-filter method, which was highly consistent with the existing catalog. In addition, this model demonstrates the ability to generalize DLFs in the Osaka Bay area, which were not included in the training data. Overall, the MultiDLFormer model provides a novel, accurate, and efficient solution for DLF detection, demonstrating strong potential for future seismic monitoring applications.",
+        "keyPoints": [
+          "MultiDLFormer integrates multi-station waveforms with a vision transformer, achieving 96.78% classification accuracy and detecting about 2.6 times more DLF events than matched filtering in a Tottori test.",
+          "Generalization to Osaka Bay and sensitivity to S-wave duration support multi-station deep learning as an efficient tool for monitoring weak deep low-frequency earthquakes."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1785/0220250221",
+        "journal": "Seismological Research Letters",
+        "region": "Japan: Kyoto, Tottori and Osaka Bay",
+        "method": "Vision transformers; multi-station waveform classification",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://pubs.geoscienceworld.org/ssa/srl/article-pdf/doi/10.1785/0220250221/8446949/srl-2025221.1.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "Deep Earthquakes in the Vrancea Slab: Insights from a Novel 3D Approach",
+        "doi": "10.1785/0220260047",
+        "authors": "Claudia Pandolfi, Matteo Taroni, Giuseppe Petrillo, Aybige Akinci",
+        "abstract": "The Vrancea region (Romania), located beneath the southeastern Carpathians, is one of the most distinctive examples of intracontinental intermediate-depth seismicity worldwide. It is known for frequent large earthquakes around magnitude 6.5 and larger, which have a strong impact on Central and Eastern Europe. Seismicity in the Vrancea Seismic Zone is concentrated within a narrow, near-vertical northeast-southwest structure extending from 70 to 200 km depth (Ismail-Zadeh et al., 2012). In this study, we develop and evaluate a continuous 3D earthquake rate model for the Vrancea intermediate-depth seismogenic volume using the 3D adaptive smoothed seismicity approach introduced by Pandolfi et al. (2023, 2024). The model is constructed from the ROMPLUS catalog (Oncescu et al., 1999), after assessing catalog completeness and earthquake recurrence parameters. To ensure a fully 3D treatment of the earthquake catalog and model calibration, we introduce two methodological developments. First, we implement a 3D nearest-neighbor (NN) declustering procedure in which earthquake clustering is evaluated using hypocentral rather than epicentral distances and a fractal dimension estimated from the 3D distribution of seismicity. Second, we extend the maximum-likelihood optimization of the adaptive smoothing parameter to three dimensions, allowing the optimal number of NNs to be calibrated directly against the hypocentral distribution of earthquakes. Earthquake occurrence rates are then distributed over a 3D computational grid using a depth-sensitive adaptive Gaussian kernel that explicitly incorporates hypocentral depth. The resulting model preserves the strong vertical organization of Vrancea seismicity and captures depth-dependent variations in earthquake occurrence that cannot be represented when seismicity is projected onto a 2D grid or assigned to a single representative depth. The proposed framework provides a fully 3D and transferable approach for characterizing complex intermediate-depth seismic sources and represents a suitable basis for future seismic hazard applications.",
+        "keyPoints": [
+          "A fully 3D adaptive seismicity model preserves the narrow vertical organization of Vrancea earthquakes using hypocentral declustering and depth-sensitive smoothing.",
+          "Three-dimensional parameter calibration captures depth-dependent occurrence rates lost in 2D projections and offers a transferable basis for intermediate-depth hazard modelling."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1785/0220260047",
+        "journal": "Seismological Research Letters",
+        "region": "Vrancea, Romania",
+        "method": "3D adaptive smoothed seismicity; nearest-neighbor declustering",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://pubs.geoscienceworld.org/ssa/srl/article-pdf/doi/10.1785/0220260047/8446969/srl-2026047.1.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "A Mixed-Effects Modeling Approach for Station-Aware <i>P</i> -to- <i>S</i> Ground-Motion Estimation in Earthquake Early Warning",
+        "doi": "10.1785/0220260247",
+        "authors": "Thanuri Eranthi, G. P. Lakraj, Danuka Ravishan, Raj Prasanna",
+        "abstract": "Estimating S-wave ground-motion intensity from the first seconds of P-wave recordings is a fundamental challenge in earthquake early warning (EEW), yet the relative influence of station-specific, subsoil-class, event-specific, and network-temporal effects on empirical P-to-S relationships remains poorly understood. This study develops a linear mixed-effects modeling framework to quantify these sources of variability using 40,797 waveform records from 10,079 earthquakes recorded at 297 GeoNet strong-motion stations across New Zealand. Eighteen candidate P-wave ground-motion parameters evaluated at 1, 2, and 3 s after the P-wave arrival were analyzed, with the 3 s P-wave integral of squared velocity (IV2) identified as the most effective predictor of subsequent S-wave peak ground velocity (PGV), which spans a log(PGV in cm s−1) range of −3.4 to 1.8 in the dataset. Variance decomposition demonstrates that station-specific effects are the dominant source of explainable variability, whereas event-to-event differences contribute more modestly, and the influence of the NZS 1170.5 site classification is largely absorbed by the P-wave predictor and station-level calibration. These findings motivate an operational EEW model that incorporates station-specific random intercepts and slopes to capture persistent differences in the P-wave-to-S-wave relationship across the network. For out-of-sample data, the proposed model achieved an explained variance (R2) of 0.869 and reduced prediction error by approximately 9% compared with a conventional ordinary least-squares regression, while maintaining negligible systematic bias and remaining stable over hypocentral distances of up to 313 km. By explicitly accounting for network heterogeneity through station-specific effects, the proposed framework provides a practical methodology for developing accurate, station-aware, and computationally efficient intensity prediction models for operational on-site EEW systems using historical ground-motion observations.",
+        "keyPoints": [
+          "Mixed-effects analysis of 40,797 records identifies station-specific effects as the dominant explainable variability in P-to-S ground-motion prediction.",
+          "Station-aware calibration achieves out-of-sample R² of 0.869 and approximately 9% lower error than ordinary least squares, supporting efficient on-site earthquake early warning."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1785/0220260247",
+        "journal": "Seismological Research Letters",
+        "region": "New Zealand",
+        "method": "Linear mixed-effects modelling; strong-motion analysis",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://pubs.geoscienceworld.org/ssa/srl/article-pdf/doi/10.1785/0220260247/8446938/srl-2026247.1.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "Real-Time Rupture Characterization to Improve Rapid ShakeMapNZ (Shaking Layers) for Aotearoa New Zealand’s Large Earthquakes",
+        "doi": "10.1785/0220260298",
+        "authors": "Anna Kaiser, Jen Andrews, Laetitia Foundotos, Nick Horspool, Emmanuel Caballero, Emily Warren-Smith, Calum J. Chamberlain, Biljana Lukovic, Chris Massey, Florent Aden, Yannik Behr, Elisabetta D’Anastasio, Tatiana Goded, Bill Fry",
+        "abstract": "Rapid impact assessment after large earthquakes relies on robust spatial ground-shaking models. Without finite-fault geometry or dense observations, real-time ShakeMaps can substantially underestimate near-source shaking and impacts. Here, we investigate how rapid source characterization can improve New Zealand (NZ) ShakeMaps (ShakeMapNZ), using retrospective replays of historical earthquakes and synthetic Alpine fault and Hikurangi subduction interface scenarios. The suite of tools examined in this study has been developed by the NZ Rapid Characterisation of Earthquakes and Tsunami (RCET) program, with the goal of characterizing NZ earthquakes, shaking, and impacts in near-real time. In our NZ case studies, approximations of 3D rupture extent substantially reduce underestimation of near-source shaking for large M 7+ earthquakes, and improve shaking estimates for M 6+ events. Our preferred operational approach utilizes the NZ RCET Finite-fault rupture Detector (FinDer) implementation. FinDer provides rupture estimates within minutes, and importantly, in our case studies, improves rather than degrades shaking estimates even when source geometry is inaccurate. Aftershock-based estimates of rupture extent (RT-EQcorrscan) produced alternative, more accurate source models for the two moderate-size M 6+ historical earthquakes studied. Each method has complementary strengths and limitations, with additional rupture information and tectonic insights able to be derived from the W-phase inversion and Geodetic First Approximation of Size and Time tools. Currently, operational real-time RCET tool outputs are available on a “best endeavors” basis for expert review and use in updating public-facing ShakeMapNZ models (Shaking Layers). Rapid finite-fault characterization can also improve Shaking Layers downstream products for large earthquakes, including newly developed real-time estimates of exposed population and landslide forecasts. This is illustrated in retrospective tests for the 2016 Kaikōura earthquake. Incorporating finite-fault characterization into end-to-end rapid impact forecasting workflows is expected to help more quickly and accurately identify the extent and severity of impacts for the largest events.",
+        "keyPoints": [
+          "Retrospective and synthetic New Zealand tests show that rapid 3D rupture estimates reduce near-source shaking underestimation for large earthquakes.",
+          "FinDer improves estimates even with inaccurate geometry in the studied cases; complementary aftershock and geodetic tools can strengthen rapid exposure and landslide forecasts."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1785/0220260298",
+        "journal": "Seismological Research Letters",
+        "region": "New Zealand",
+        "method": "Rapid finite-fault characterization; ShakeMap retrospective and synthetic testing",
+        "onlineDate": "2026-11-23",
+        "pdfLink": "https://pubs.geoscienceworld.org/ssa/srl/article-pdf/doi/10.1785/0220260298/8446980/srl-2026298.1.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "The 15 January 2022, Eruption at Hunga Tonga–Hunga Ha’apai, Recorded by Multiparametric Geophysical Stations in Italy",
+        "doi": "10.1785/0220260189",
+        "authors": "Thomas Braun, Claudio Cesaroni, Bellina Di Lieto, Marco Massa, Mariangela Sciotto, Alessandro Bonaccorso, Andrea Cannata, Luigi Carleo, Rosario Catania, Gilda Currenti, Gianfilippo De Astis, Marco Guerra, Alessandro Ippolito, Salvatore Roberto Maugeri, Massimo Orazi, Rosario Peluso, Andrea Luca Rizzo, Pierdomenico Romano, Luca Spogli",
+        "abstract": "On 15 January 2022, the main eruption of the Hunga volcano generated one of the most energetic atmospheric and geophysical disturbances ever instrumentally recorded. The explosion produced a global Lamb wave, tsunami waves across the Pacific Ocean, and ionospheric perturbations detectable worldwide. In Italy, the multiparametric monitoring networks operated by the Istituto Nazionale di Geofisica e Vulcanologia recorded the event through seismic, barometric, infrasonic, strain-meter, and Global Navigation Satellite System (GNSS) observations, providing a unique regional case study of long-range atmosphere–solid Earth coupling. In this work, we analyze observations from the Italian Seismic Network, volcano monitoring infrastructures at Etna, Stromboli, and Phlegraean Fields, meteorological and barometric stations, and the National GNSS Network. The eruption-generated atmospheric pressure wave was detected throughout Italy after propagating along the minor and major arcs of the globe, with an average velocity of approximately 310 m/s. Multiple passages of the Lamb wave were identified in barometric and infrasonic recordings over several days. Broadband seismic stations recorded not only teleseismic body and surface waves associated with the eruption, but also clear ground-coupled atmospheric waves at very low frequencies. Borehole strain meters unexpectedly showed highly correlated deformation signals induced by atmospheric pressure changes, highlighting strong seismoacoustic coupling. GNSS-derived total electron content measurements revealed traveling ionospheric disturbances linked to the upward propagation of atmospheric waves. The event shows that the GNSS network reliably detects the Lamb-wave-induced perturbations of an extreme, distant source within the same real-time infrastructure used for seismic and barometric monitoring. This confirms that total electron content can be produced and interpreted operationally alongside conventional parameters, supporting its use for closer, tsunamigenic sources as a complementary, globally distributed observable within a multiparametric early-warning framework. This study is the first of its kind in Italy, highlighting both the extraordinary nature of the volcanic eruption and the value of multiparameter data collected by instruments originally installed for other projects.",
+        "keyPoints": [
+          "Italian multiparametric stations recorded repeated Lamb waves from the 2022 Hunga eruption, ground-coupled seismic signals, correlated borehole strain and ionospheric disturbances.",
+          "Joint GNSS and conventional monitoring demonstrates the operational value of complementary observables for extreme volcanic disturbances and potential tsunami early warning."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1785/0220260189",
+        "journal": "Seismological Research Letters",
+        "region": "Italy; Hunga Tonga–Hunga Ha’apai",
+        "method": "Multiparametric seismic, barometric, infrasonic, strain and GNSS observations",
+        "onlineDate": "2026-11-25",
+        "pdfLink": "https://pubs.geoscienceworld.org/ssa/srl/article-pdf/doi/10.1785/0220260189/8448745/srl-2026189.1.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "volcanology-magmatism-geothermal",
+          "geodesy-crustal-deformation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nature-communications-2026-11",
+    "date": "2026-11-30",
+    "journal": "Nature Communications",
+    "issue": "November 2026",
+    "issueDate": "2026-11-25",
+    "source": "",
+    "articles": [
+      {
+        "title": "Earthquake-driven influx of organic matter enhances authigenic carbonate formation in hadal trenches",
+        "doi": "10.1038/s41467-026-79086-4",
+        "authors": "Yongxin Liu, Liguo Niu, Mingzhi Liu, Renbiao Tao, Chenxin Jing, Joel Johnson, Li Xu, Yong Guan, Yubin Hu, Min Luo, Ken Ikehara, Michael Strasser, Rui Bao",
+        "abstract": "Shallow marine carbonates are recognized as key agents in deep carbon cycling. However, the formation and burial of carbonates below the carbonate compensation depth still remain poorly understood. Here, we investigate carbonates from the > 7000 m water-depth Japan Trench hadal zone and find widespread authigenic calcium carbonate buried in these ultra-deep sediments. Stable and radiocarbon isotope depletions in the authigenic carbonates indicate an organic carbon (OC) source, likely primarily delivered by deep-sea landslides. Isotopic modeling suggests that subduction of these OC-derived carbonates can impart negative δ 13 C signatures to fluids released in the NE Japan subduction zone. The OC-derived carbonate flux in the Japan Trench is estimated to reach ~ 28.6 Tg C Myr –1 . We propose that earthquake-driven organic matter influx into the hadal zone may have facilitated sustained carbonate production. Thus, OC-derived authigenic carbonates in hadal trenches represent an underappreciated carbon sink and a potential mechanism for transferring OC into the deep Earth.",
+        "keyPoints": [
+          "Isotopic analyses identify organic-carbon-derived authigenic carbonates below 7,000 m in the Japan Trench, with an estimated flux of about 28.6 Tg C per million years.",
+          "Earthquake-driven organic matter delivery may sustain carbonate formation in hadal sediments, providing a carbon sink and a pathway for carbon transfer into the deep Earth."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79086-4",
+        "journal": "Nature Communications",
+        "region": "Japan Trench; northeast Japan",
+        "method": "Stable and radiocarbon isotope analysis; isotopic modeling",
+        "onlineDate": "2026-11-03",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Scale-dependent pathways of the graphite-to-diamond transition",
+        "doi": "10.1038/s41467-026-79277-z",
+        "authors": "Di Wang, Bo Zhao, Xiaoran Zhang, Hui Liang, Hao Chen, Bingchao Yang, Xiaobing Liu, Quan Li, Yanming Ma",
+        "abstract": "The transformation from graphite to diamond is a paradigmatic pressure-induced structural phase transition in solids with fundamental insights in condensed matter physics, geoscience, and materials science. However, the atomistic pathway remains a subject of longstanding debate due to the challenge in observing the ultrafast nucleation process. To overcome the limitations of traditional high-pressure and high-temperature (HPHT) experiments, which rely on post-mortem analyses that obscure early-stage dynamics, here we combine metadynamics simulations with HPHT synthesis using dimensionally distinct carbon precursors to elucidate the microscopic nucleation and growth mechanisms. Our simulations reveal scale-dependent transformation pathways in which fluctuations in interlayer bonding precede the formation of persistent sp 3 -bonded diamond-like nuclei. Experimentally, by exploiting the radial confinement of multi-walled carbon nanotubes to suppress growth kinetics, we successfully capture the elusive nucleation stage, identifying 2–6 nm diamond nuclei. Using highly oriented pyrolytic graphite, we demonstrate a temperature-driven shift from interlayer to intralayer growth, which subsequently governs the genesis of twin boundaries and hexagonal diamond lamellae during final grain coalescence. These findings not only reconcile disparate theoretical models regarding the kinetic pathway but also establish a robust, precursor-mediated framework for the microstructural design of high-performance diamond materials.",
+        "keyPoints": [
+          "Metadynamics and high-pressure synthesis reveal scale-dependent graphite-to-diamond pathways; confined carbon nanotubes preserve diamond nuclei only 2–6 nm across.",
+          "A temperature-driven shift between interlayer and intralayer growth explains twin boundaries and hexagonal diamond lamellae, reconciling competing transformation models."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79277-z",
+        "journal": "Nature Communications",
+        "region": "Laboratory",
+        "method": "Metadynamics simulations; high-pressure high-temperature synthesis",
+        "onlineDate": "2026-11-03",
+        "researchAreas": [
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Pressure-driven regime shifts in graphitization rewrite carbon fate during metamorphism",
+        "doi": "10.1038/s41467-026-79246-6",
+        "authors": "Yuhui Wang, Suping Yao, Takashi Yoshino, Jian Cao, Xiaoling Wang, Xiang Qin, Yuqiu Yang, Ming Lei, Yang Liu, Chang Xu, Xi Zhang, Ning Zhu",
+        "abstract": "The fate of organic carbon at convergent margins depends in part on its transformation into relatively inert graphite, yet the influence of precursor composition remains poorly constrained. Here we show that two organic precursors, vitrinite and liptinite, follow distinct graphitization pathways under high-pressure and high-temperature conditions. Vitrinite undergoes progressive structural ordering, whereas liptinite transforms more slowly at intermediate pressures owing to inherited defects and inhibited structural coalescence. Although both precursors respond strongly to pressure, their chemistry governs transitions between the processes that ultimately limit transformation rates. In this work, we develop a precursor-specific kinetic framework that integrates graphitization along geological pressure-temperature histories. Applications to representative Alpine tectonic units indicate that graphitization can continue during post-peak decompression or reheating. Precursor-dependent path integration further influences the modeled partitioning between graphite-like carbon and low-order reactive carbon fluxes. These results highlight how precursor chemistry and geological history jointly control carbon ordering, retention potential, and flux partitioning at convergent margins.",
+        "keyPoints": [
+          "High-pressure and high-temperature experiments show distinct graphitization pathways for vitrinite and liptinite, with precursor chemistry controlling rate-limiting processes.",
+          "A precursor-specific kinetic framework predicts continued graphitization during decompression or reheating, linking geological history to carbon retention and flux partitioning."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79246-6",
+        "journal": "Nature Communications",
+        "region": "Alpine tectonic units; Laboratory",
+        "method": "High-pressure high-temperature experiments; kinetic modeling",
+        "onlineDate": "2026-11-04",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Global MORBs reveal a warmer present-day ambient mantle and moderate secular cooling of Earth",
+        "doi": "10.1038/s41467-026-79310-1",
+        "authors": "Jérôme Ganne, Ross N. Mitchell, Xiaojun Feng, Prince O. Amponsah",
+        "abstract": "Earth’s mantle temperature controls melting, crust formation and planetary cooling, but its present-day ambient value remains debated. Most geodynamic models assume ~1350 ± 50 °C, calibrated indirectly from experiments and the 6–7 km thickness of oceanic crust. Here we show, using primary-magma thermobarometry on >16,000 mid-ocean ridge basalts—seafloor lavas erupted where tectonic plates diverge—that only ~1% preserve primitive compositions that constrain mantle temperature. Under reduced redox conditions, these melts imply ~1421 °C, a value that would generate crust much thicker than seismic observations unless part of the melt is retained or crystallizes below the seafloor. More oxidized conditions lower estimates to ~1390 °C, reconciling basalt chemistry, crustal thickness and thermobarometers. Comparison with Palaeoproterozoic basalts suggests <150 °C of mantle cooling over 2 billion years. Present-day mantle is therefore modestly warmer than the canonical assumption and is better described by a dominant temperature range, with variability, than by a single value.",
+        "keyPoints": [
+          "Thermobarometry of over 16,000 mid-ocean ridge basalts identifies about 1% as primitive; inferred ambient mantle temperatures vary from about 1,390 to 1,421 °C with redox assumptions.",
+          "More oxidized conditions reconcile basalt chemistry with oceanic crustal thickness, while comparison with Palaeoproterozoic basalts suggests less than 150 °C cooling over 2 billion years."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79310-1",
+        "journal": "Nature Communications",
+        "region": "Global mid-ocean ridges",
+        "method": "Primary-magma thermobarometry",
+        "onlineDate": "2026-11-04",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "volcanology-magmatism-geothermal",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Crystal records of erupted vs. trapped magma in volcanic arcs",
+        "doi": "10.1038/s41467-026-78932-9",
+        "authors": "Daniela Parra-Encalada, Teresa Ubide, Gideon Rosenbaum, Yujin Jegal, Patricia Larrea, Emilce Bustos, Catharine Wang",
+        "abstract": "Arc andesites are hybrids generated by mixing of mafic and silicic magmas. The silicic endmember can contribute to crustal growth or trigger explosive eruptions, yet remains difficult to constrain due to limited representation in the erupted record. Here, we show that textural, elemental and isotopic records preserved in plagioclase can distinguish between trapped and erupted crystal mush, thus constraining conditions of magma storage vs. eruption in arc systems. We define the plagioclase eruptibility field, a narrow and recurrent anorthite range (An~61) that represents erupted melt across Central Andes volcanoes upon mafic recharge. The recycled plagioclase cargo is dominantly An~43, recording prolonged crystallisation and assimilation within silicic mushes. This pattern repeats in continental and composite arcs globally, indicating strong eruptive filtering of arc magmas and widespread occurrence of dormant felsic and mafic mushes that, in most cases, contribute to crustal growth; yet exceptionally, felsic mushes can rapidly remobilise to generate super-eruptions.",
+        "keyPoints": [
+          "Plagioclase records distinguish erupted melts near An~61 from recycled crystals near An~43, revealing selective eruption of arc magma mixtures.",
+          "The recurring crystal pattern indicates widespread dormant mushes that usually contribute to crustal growth but can occasionally remobilize into large eruptions."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-78932-9",
+        "journal": "Nature Communications",
+        "region": "Central Andes; global volcanic arcs",
+        "method": "Plagioclase textures, elemental and isotope analysis",
+        "onlineDate": "2026-11-09",
+        "volume": "17",
+        "pdfLink": "https://www.nature.com/articles/s41467-026-78932-9.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "volcanology-magmatism-geothermal",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "Geophysical conditions favoring precursory slip before major earthquakes",
+        "doi": "10.1038/s41467-026-79533-2",
+        "authors": "Peng Dong, Kaiwen Xia, Aitaro Kato, Kazushige Obara, Zhigang Peng, Jianbing Peng",
+        "abstract": "Precursory slow slip holds potential for reliable earthquake forewarning, yet the conditions conducive to it remain elusive. While quite a number of large earthquakes on smooth megathrust faults are preceded by precursory slow slip, laboratory experiments suggest such slip is inhibited on smooth faults. Here we capture diverse preseismic slow slip behaviors through laboratory experiments, and show that the occurrence pattern of precursory slow slip is dictated by both fault roughness and stress. We find that energetic slow slip producing pronounced acceleration in preseismic moment release prevails on smooth faults under low stress but diminishes as stress increases. For rougher faults, multiple slow slips yield moderate to pronounced acceleration depending on stress. Our results extend previous observations by showing that under lower normal stress, precursor signals on smooth faults can be more pronounced than those on rougher faults, reconciling the contradiction between field and laboratory observations. Our findings provide a mechanism for the prevalence of precursory phase for large earthquakes on smooth, fluid-rich megathrust faults.",
+        "keyPoints": [
+          "Laboratory experiments show that fault roughness and stress jointly govern precursory slow slip; smooth faults produce strong precursors at low normal stress.",
+          "The stress dependence reconciles laboratory and field observations and offers a mechanism for precursory slip on smooth, fluid-rich megathrust faults."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79533-2",
+        "journal": "Nature Communications",
+        "region": "Laboratory",
+        "method": "Laboratory fault-slip experiments",
+        "onlineDate": "2026-11-14",
+        "researchAreas": [
+          "seismology-earthquakes",
+          "earth-interior-rock-physics"
+        ]
+      },
+      {
+        "title": "Superionicity and premelting of iron-rich (Fe,Mg)O at Earth’s core-mantle boundary",
+        "doi": "10.1038/s41467-026-79523-4",
+        "authors": "Wei Zhang, Tao Wang, Guilin Liu, Zhongfa Zhou, Duck Young Kim, Yu He",
+        "abstract": "Core-mantle interactions are essential for understanding Earth’s interior dynamics and evolution. Experimental studies reveal that core-mantle reactions produce iron-rich (Fe,Mg)O (periclase‑wüstite solid solution). Here we show that Fe-rich (Fe,Mg)O exhibits pronounced superionic-onset and grain-boundary premelting behavior above ~0.9 T m ( T m : melting temperature). These effects are significant in (Fe x Mg 1-x )O (x > 0.8) under core-mantle boundary (CMB) conditions, causing elastic softening, enhanced elemental transport, and ultra-low viscosity. Enhanced diffusion may facilitate core-mantle reactions and the accumulation of Fe-rich material near the CMB, potentially contributing to a dense basal assemblage. Under mantle flow and/or thermal buoyancy, the low viscosity of connected Fe-rich (Fe,Mg)O could favor deformation and redistribution toward shallower depths. This process may contribute to the formation and evolution of some ultra-low velocity zones (ULVZs). The proposed scenario is consistent with the layered structures and inferred low viscosity of some ULVZs and suggests a potential role for Fe-rich (Fe,Mg)O in core-mantle material exchange and heat transfer.",
+        "keyPoints": [
+          "Fe-rich (Fe,Mg)O above about 0.9 of its melting temperature exhibits superionic onset and grain-boundary premelting at core–mantle boundary conditions, producing elastic softening, enhanced transport and very low viscosity.",
+          "Enhanced diffusion and low viscosity could facilitate core–mantle exchange and redistribution of Fe-rich material, potentially contributing to the formation and evolution of some ultra-low velocity zones."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79523-4",
+        "journal": "Nature Communications",
+        "region": "Earth core–mantle boundary",
+        "onlineDate": "2026-11-18",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "tectonics-geodynamics"
+        ]
+      },
+      {
+        "title": "A framework-driven pathway to dehydration embrittlement in gypsum fault gouge",
+        "doi": "10.1038/s41467-026-79093-5",
+        "authors": "Nick Harpers, David Storz, Leander Fox, Arthur Ng, James Gilgannon, Damien Freitas, Lisa Eberhard, Roberto E. Rizzo, Benoit Cordonnier, Eranga Jayawickrama, Florian Fusseis",
+        "abstract": "Mineral dehydration can alter the mechanics and hydraulics of fault zones and affects even plate boundaries, yet direct observations of how mineral replacement reorganises the architecture of a shearing fault gouge remain limited. Here, we combine a direct shear experiment with time-resolved synchrotron-based microtomography (4DSμCT) and digital volume correlation (DVC) to track shear deformation during the transformation of gypsum to its hemihydrate. The dehydration reaction progressively reorganises the load-bearing grain framework during shear, producing a transition from distributed granular deformation of gypsum gouge to localised brittle faulting of hemihydrate. By direct correlation between evolving microstructures and macroscopic mechanical and hydraulic behaviour, our results show that dehydration can induce a rheological transition, driving strengthening, embrittlement, and shear localisation even under drained conditions. Framework reorganisation therefore provides a direct pathway by which dehydration reactions may promote instability in fault gouges, complementing models that attribute dehydration embrittlement primarily to transient pore-pressure increases.",
+        "keyPoints": [
+          "Direct shear, time-resolved microtomography and digital volume correlation show gypsum dehydration reorganizes the load-bearing framework, changing distributed deformation into localized brittle faulting.",
+          "Dehydration strengthens and embrittles gouge even under drained conditions, identifying framework reorganization as a route to fault instability beyond transient pore-pressure increases."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79093-5",
+        "journal": "Nature Communications",
+        "method": "Direct shear experiment; time-resolved synchrotron microtomography; digital volume correlation",
+        "onlineDate": "2026-11-20",
+        "volume": "17",
+        "pdfLink": "https://www.nature.com/articles/s41467-026-79093-5.pdf",
+        "pdfLinkSource": "crossref-pdf",
+        "researchAreas": [
+          "earth-interior-rock-physics",
+          "seismology-earthquakes"
+        ]
+      },
+      {
+        "title": "Cyclical high-magnitude lake drainage slows Greenland ice sheet motion",
+        "doi": "10.1038/s41467-026-79659-3",
+        "authors": "Yefan Wang, Peter Nienow, Jaime Otero, Daniel N. Goldberg",
+        "abstract": "Global glacier recession is driving a rapid increase in the number and volume of ice-marginal lakes, leading to more frequent Glacial Lake Outburst Floods (GLOFs). The long-term impact of GLOFs on glacier dynamics remains poorly understood, including in Greenland, which holds the largest glacial lake volume in the world. Here, using multi-decadal observations from Isortuarsuup Sermia, Southwest Greenland, we reveal that cyclical GLOFs regulate ice sheet motion. We identify a ‘sawtooth’ pattern of ice-dynamics, whereby multi-year acceleration is terminated abruptly by high-magnitude lake-drainage that resets the glacier to a ‘quiescent’ state for several years. The 2022 event exemplifies this process: the near-terminus ice velocity accelerated briefly from a pre-event baseline of ~200 m a −1 to ~1000 m a −1 before dropping to ~50 m a −1 over subsequent years. Each GLOF releases an immense meltwater volume (mean discharge in 2022 ~17000 m³ s −1 ), carving a ~1.5-km-wide, efficient subglacial channel. This channel enables extensive lowering of the subglacial water pressure, increasing ice–bed friction and suppressing ice motion. As climate warming increases GLOF frequency, this powerful negative feedback will modulate ice sheet motion acting as a brake on ice-dynamics at the margins of the Greenland Ice Sheet.",
+        "keyPoints": [
+          "Multi-decadal Greenland observations show that cyclical lake outburst floods terminate years of glacier acceleration; after the 2022 flood, near-terminus velocity dropped to about 50 m/year.",
+          "Large floods carve efficient subglacial channels that lower water pressure and increase ice–bed friction, providing a negative feedback that suppresses subsequent ice motion."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79659-3",
+        "journal": "Nature Communications",
+        "region": "Isortuarsuup Sermia, Southwest Greenland",
+        "method": "Multi-decadal glacier observations",
+        "onlineDate": "2026-11-24",
+        "researchAreas": [
+          "geomagnetism-em-applied-geophysics"
+        ]
+      },
+      {
+        "title": "Basal mantle motion causes Pacific hotspot drift",
+        "doi": "10.1038/s41467-026-79518-1",
+        "authors": "Xianzhi Cao, Sanzhong Li, Nicolas Flament, Yanhui Suo, Zhaoxia Jiang, Heda Wang, Dingshan Deng, Qiuling Liu",
+        "abstract": "Hotspot-based reference frames are foundational to plate reconstructions yet increasing evidence indicates that individual Pacific hotspots have migrated over time. How the overall motion of Pacific hotspots relates to the evolution of the underlying Pacific basal mantle structure (BMS), the inferred source of Pacific mantle plumes, remains elusive. Here we combine plate reference frame analysis with global mantle flow simulations to quantify the average motion of Pacific hotspots and compare it with the predicted motion of the Pacific BMS. Comparisons between Pacific fixed-hotspot reference frames and other absolute reference frames suggest an average southward migration of Pacific hotspots of ~5–10° from 80 Ma. Mantle flow models driven by plate reconstructions independently predict comparable southward average migration of Pacific plumes and the underlying Pacific BMS. In the models, the coupled BMS-plume migration is driven by greater subduction flux along the northern Pacific than along the southern Pacific between ~80-45 Ma, which generated persistent southward lower-mantle flow. Our results indicate that the average drift of Pacific hotspots is linked to the motion of the Pacific BMS, highlighting dynamic coupling between surface hotspot motion and basal mantle evolution.",
+        "keyPoints": [
+          "Plate reference-frame analysis and mantle-flow models indicate average southward Pacific hotspot migration of about 5–10° since 80 Ma, coupled to motion of the basal mantle structure.",
+          "Greater northern Pacific subduction flux between about 80 and 45 Ma drives southward lower-mantle flow in the models, linking surface hotspot drift to basal mantle evolution."
+        ],
+        "keyPointsSource": "ai-generated",
+        "link": "https://doi.org/10.1038/s41467-026-79518-1",
+        "journal": "Nature Communications",
+        "region": "Pacific",
+        "method": "Plate reference-frame analysis; global mantle-flow simulations",
+        "onlineDate": "2026-11-25",
+        "researchAreas": [
+          "tectonics-geodynamics",
+          "earth-interior-rock-physics"
+        ]
       }
     ]
   },
@@ -2322,60 +4284,6 @@ const reports = [
     ]
   },
   {
-    "id": "nature-geoscience-2026-11",
-    "date": "2026-11-23",
-    "journal": "Nature Geoscience",
-    "issue": "November 2026",
-    "issueDate": "2026-11-19",
-    "source": "",
-    "articles": [
-      {
-        "title": "Seismic evidence for double slab tears at the Neo-Tethyan subduction–collision transition",
-        "doi": "10.1038/s41561-026-02129-4",
-        "authors": "Haiqiang Lan, Gaoshan Guo, Ling Chen, Morteza Talebian, Lingkai Meng, Xiaofeng Liang, Bo Wan, Yang Chu, Yaguang Chen, Sebastien Chevrot, Jianfeng Yang, Frederic Mouthereau, Yifan Gao, Zimu Wu, Xu Wang, Naeim Mousavi, Jimin Sun",
-        "abstract": "The transition from oceanic subduction to continental collision is a key stage in the Wilson Cycle. Yet, key processes governing this transition remain unclear owing to sparse observations of structure at depth. One such process is detachment of the subducting slab, which influences both deformation and magmatism in the overriding plate. Here we present seismic tomographic images that we interpret as evidence for two slab tears beneath southeastern Iran, where the Neo-Tethys Ocean is closing. Specifically, we show that in the Makran subduction zone, the oceanic lithosphere has continuously subducted to depths of at least 450 km, whereas in the Zagros collision zone to the west, the continental lithosphere has subducted no deeper than 300 km, resulting in east–southward slab tearing and detachment. We further identify another slab tear that probably initiated at the junction between the Makran Trench and the transform boundary and has propagated southward as the continental plate advances northward. The coexistence of these two tearing modes provides a rare snapshot of the short-lived early transition from oceanic subduction to continental collision.",
-        "keyPoints": [
-          "Seismic tomography reveals two interpreted slab tears beneath southeastern Iran, where the Makran slab extends to at least 450 km and the Zagros slab reaches no deeper than 300 km.",
-          "Coexisting tearing modes record an early subduction-to-collision transition and help constrain how slab detachment affects overriding-plate deformation and magmatism."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41561-026-02129-4",
-        "journal": "Nature Geoscience",
-        "region": "Southeastern Iran; Makran; Zagros",
-        "method": "Seismic tomography",
-        "onlineDate": "2026-11-04",
-        "pdfLink": "https://www.nature.com/articles/s41561-026-02129-4.pdf",
-        "pdfLinkSource": "crossref-pdf",
-        "researchAreas": [
-          "tectonics-geodynamics",
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Methane outburst driven by magma–sediment interactions at Fentale Volcano detected by satellite",
-        "doi": "10.1038/s41561-026-02137-4",
-        "authors": "E. W. Dualeh, J. Biggs, S. Sharma, J. Stix, W. Hutchison, G. Etiope, D. Jervis, L. Way, M. Dogniaux, J. D. Maasakkers, S. Aveni, D. Cusworth, B. Ireland, R. Grandin, M. Girard, A. Ramier, W. Zheng, T. Davis, K. Howell, D. Coppola, A. Hauck, R. D. Pancost, M. Nettles, E. Lewi",
-        "abstract": "Magmatic intrusions into sedimentary rocks can release carbon-based greenhouse gases, dominantly methane, and have been linked to rapid changes in past climate. However, modern volcanic systems typically emit very little methane, meaning that appropriate analogues are lacking. Here we report satellite measurements of an outburst of methane and carbon dioxide from a restless but non-erupting volcano in the East African Rift. Following a mega-dyke intrusion in 2025, Fentale Volcano (Ethiopia) released at least 38.2 ± 3.9 kt CH 4 over 3 months and at least 2.9 ± 1.0 MtCO 2 . The peak methane emission rate of 157 ± 41 t h −1 is comparable to major industrial blowouts and approximately four orders of magnitude higher than methane emission rates from other volcanic systems. The emissions coincided with localized ground subsidence and thermal anomalies within Fentale’s caldera. We propose that the intrusion disrupted an impermeable cap beneath which methane, derived from hydrocarbon-rich sediments, was trapped. This single outburst is small compared with annual emissions from natural and anthropogenic sources, but demonstrates an unrecognized source of episodic methane emissions, providing insight into greenhouse gas release from magmatic–sedimentary systems.",
-        "keyPoints": [
-          "Satellite observations show that Fentale released at least 38.2 ± 3.9 kt of methane over three months after a 2025 dyke intrusion, alongside subsidence and thermal anomalies.",
-          "Disruption of a methane-trapping cap above hydrocarbon-rich sediments offers an analogue for episodic greenhouse-gas release from magmatic-sedimentary systems."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1038/s41561-026-02137-4",
-        "journal": "Nature Geoscience",
-        "region": "Fentale Volcano, Ethiopia",
-        "method": "Satellite gas, deformation and thermal observations",
-        "onlineDate": "2026-11-19",
-        "pdfLink": "https://www.nature.com/articles/s41561-026-02137-4.pdf",
-        "pdfLinkSource": "crossref-pdf",
-        "researchAreas": [
-          "volcanology-magmatism-geothermal",
-          "geodesy-crustal-deformation"
-        ]
-      }
-    ]
-  },
-  {
     "id": "nature-659-8141",
     "date": "2026-11-16",
     "journal": "Nature",
@@ -2404,516 +4312,6 @@ const reports = [
         "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
           "tectonics-geodynamics",
-          "earth-interior-rock-physics"
-        ]
-      }
-    ]
-  },
-  {
-    "id": "ieee-transactions-on-geoscience-and-remote-sensing-2026-11",
-    "date": "2026-11-23",
-    "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-    "issue": "November 2026",
-    "issueDate": "2026-11-19",
-    "source": "",
-    "articles": [
-      {
-        "title": "Seismic Random Noise Suppression in Angle-Domain Gather Using Phase-Reconstructed Deconvolutive Adaptive S-Transform",
-        "doi": "10.1109/tgrs.2026.3749504",
-        "authors": "Xuefeng Wu, Huixing Zhang, Bingshou He",
-        "abstract": "Random noise is a kind of irregular interference that widely exists in seismic data, and suppressing random noise can effectively improve the data quality, which in turn improves the accuracy of subsequent data processing and interpretation. Usually, the random noise in angle domain gather is randomly distributed, while the effective signals have certain similarity. To address this characteristic, we propose an adaptive time-frequency filtering method based on the phase-reconstructed deconvolutive adaptive S-transform (PDAST). The method first applies Lucy-Richardson deconvolution to the adaptive fast sparse S-transform (AST) to enhance time-frequency resolution, yielding the deconvolutive adaptive S-transform (DAST). It then estimates the phase information via weighted least squares, resulting in a PDAST representation that combines high resolution with invertibility. Leveraging the similarity of effective signals in the angle-domain gather within the time-frequency domain, a two-dimensional time-frequency filter is constructed through multi-trace stacking and adaptive thresholding to effectively suppress random noise. Time-frequency analysis on synthetic signals shows that the proposed DAST and PDAST achieve good resolution and noise robustness, and the phase estimated by PDAST allows signal reconstruction with an error below 1%. Denoising tests on synthetic models further demonstrate that the method can effectively suppress both full-band and finite-band random noise while preserving the effective signals to the greatest extent. Finally, the method is applied to field angle-stacked data for noise suppression followed by Teager-Kaiser energy attribute extraction. The results confirm its strong applicability and practicality.",
-        "keyPoints": [
-          "Phase-reconstructed deconvolutive adaptive S-transform filtering suppresses random noise in angle-domain seismic gathers while preserving coherent signals.",
-          "Synthetic and field tests support improved seismic data quality; phase reconstruction produces signal reconstruction errors below 1%."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3749504",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "Seismic denoising; adaptive S-transform",
-        "onlineDate": "2026-11-02",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11770388.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Seismic Inversion Method Based on Anisotropic Spatial-Structure Kriging with Autocorrelation Parameters of Random Media",
-        "doi": "10.1109/tgrs.2026.3749631",
-        "authors": "Baoli Wang, Yongqiang Tan, Jianwu Sun, Guangzhi Zhang, Xingyao Yin",
-        "abstract": "Subsurface media generally exhibit heterogeneity and anisotropic characteristics. The assumption that the spatial structure of subsurface media is isotropic does not conform to the actual spatial structural features of subsurface media. Considering the varying trends of spatial data in different directions, this paper integrates random media theory with the simple Kriging method to establish an anisotropic spatial structure Kriging interpolation method based on statistical characteristic parameters. First, logging data and seismic data are utilized to estimate the statistical characteristic parameters, which are employed to calculate the spatial correlation lengths and covariance functions of the subsurface medium in various directions, thereby yielding Kriging interpolation results that better match the actual spatial structural characteristics of the subsurface medium. Furthermore, this paper incorporates the Kriging interpolation results into the inversion objective function based on Bayesian theory. By using the QA-MCMC inversion algorithm, perturbation updates are performed on the objective function to obtain inversion solutions that satisfy the posterior distribution. Through comparative experiments with the traditional Kriging interpolation method, model tests and real data applications demonstrate that the Kriging interpolation results obtained by the proposed method more closely conform to the actual anisotropic spatial structural characteristics of the subsurface medium. The inversion results exhibit clearer thin layers and better lateral continuity, further verifying the feasibility and practicality of the method presented in this paper.",
-        "keyPoints": [
-          "Anisotropic spatial-structure kriging constrained by random-media statistics improves seismic inversion with clearer thin layers and better lateral continuity.",
-          "Model and field tests show that direction-dependent covariance constraints better represent subsurface spatial structure than conventional kriging."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3749631",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "Seismic inversion; anisotropic kriging",
-        "onlineDate": "2026-11-02",
-        "volume": "64",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11770402.pdf",
-        "pdfLinkSource": "crossref-pdf",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Pre-stack Inverse <i>Q</i> Filtering Method Constrained by Reweighted L <sub>p</sub> -Norm Regularization",
-        "doi": "10.1109/tgrs.2026.3749633",
-        "authors": "Xin Huang, Dongyong Zhou, Linkun Shi, Xiaotao Wen, Bo Li",
-        "abstract": "Subsurface medium absorption causes seismic wave energy attenuation, waveform distortion, and bandwidth compression, which significantly degrade the resolution of seismic data. For pre-stack seismic data, stratigraphic absorption attenuation varies with wave propagation paths, further distorting AVA response characteristics, reducing the lateral continuity of gathers, and further impair high-accuracy prestack reservoir characterization. To address this issue, this paper proposes a novel pre-stack seismic inverseQfiltering method based on reweighted Lp-norm regularization. First, we derive the forward modeling formula of prestack gathers in attenuative media under the horizontally layered medium assumption. Second, attenuation compensation is formulated as an inverse problem, and the Lp-norm regularization term is reweighted simultaneously. Finally, the alternating direction method of multipliers (ADMM) is utilized to obtain the optimal solution to achieve attenuation compensation of prestack seismic data. Targeting the sparsity of reflection coefficients, the proposed method takes reflection coefficients as inversion compensation objectives. By combining a reweighting function with the Lp-norm sparsity constraint, a reweighting matrix is dynamically constructed during iterations to adaptively adjust the strength of sparsity regularization. This enables accurate capture of reflection features at stratigraphic interfaces and full exploitation of amplitude information carried by reflection coefficients, ultimately achieving high-precision seismic attenuation compensation. Numerical model tests and field applications demonstrate that, compared with post-stack compensation and conventional L1-norm constrained inverseQfiltering, the proposed method effectively corrects amplitude and phase distortions and accurately recovers the AVA characteristics of pre-stack gathers. It achieves superior overall accuracy and noise robustness, and can furnish reliable data support for high-precision pre-stack seismic inversion and reservoir prediction.",
-        "keyPoints": [
-          "Pre-stack inverse-Q filtering with reweighted Lp regularization corrects amplitude and phase distortion and recovers AVA characteristics in numerical and field tests.",
-          "Improved compensation accuracy and noise robustness support high-resolution pre-stack inversion and reservoir characterization."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3749633",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "Inverse Q filtering; regularization",
-        "onlineDate": "2026-11-02",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11770377.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "A Novel Ultradeep Transient Electromagnetic Logging Based on Multicomponent Electric Sources",
-        "doi": "10.1109/tgrs.2026.3750392",
-        "authors": "Xiaozhuang Wang, Jie Gao, Yuzhu Wang, Shizhen Ke, Jun Zhu",
-        "abstract": "An electric-source transient electromagnetic (TEM) logging method is proposed for short-spacing ultradeep detection. Using generalized reflection-transmission theory and a fixed Talbot algorithm, triaxial magnetic and electric TEM responses in layered media are derived. Simulated voltages, geosignals, and field diffusion patterns are analyzed to investigate the detection properties and underlying mechanisms. The results show that magnetic TEM logging has limited sensitivity to deep resistive targets due to shielding by near-zone conductive formations. In contrast, boundary coupling enables electric TEM logging to detect both conductive and resistive targets under arbitrary dip angles, with earlier boundary responses and slower voltage decay. Detection distances quantified using voltage and geosignal thresholds further confirm the advantages of electric TEM logging in extending the detectable target and improving the depth of investigation. Deep detection properties of TEM logging are insensitive to transmitter-receiver spacing, and theoretical detection distance can reach the hundred-meter scale under the simulated conditions. Furthermore, a time-domain response interpretation framework is developed to rapidly estimate formation resistivity, dip angle, and distance to boundary (DTB). This study provide a theoretical basis for optimizing ultradeep EM logging tools and supporting proactive geosteering.",
-        "keyPoints": [
-          "Modeled electric-source transient electromagnetic logging detects conductive and resistive boundaries across dip angles, avoiding the deep resistive-target limitations of magnetic responses.",
-          "Under simulated conditions, detection reaches hundred-meter distances; a time-domain interpretation framework estimates formation resistivity, dip and distance to boundary for geosteering."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3750392",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Layered formation models",
-        "method": "Electric-source transient electromagnetic logging; reflection-transmission modeling",
-        "onlineDate": "2026-11-04",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Fully and Partially Coherent Scatterers Detection: Theoretical Analysis and Performance Comparison on Very High Resolution SAR Data",
-        "doi": "10.1109/tgrs.2026.3750404",
-        "authors": "Simona Verde, Cosmin Danisor, Gianfranco Fornaro, Antonio Pauciullo",
-        "abstract": "Persistent Scatterers (PS) and Distributed Scatterers (DS) detection is a key step in Multitemporal Differential Interferometric Synthetic Aperture Radar (MT-DInSAR) processing for the monitoring from the space of slow displacements of ground scatterers on the Earth. Available detection approaches - Generalized Likelihood Ratio Test (GLRT), Squeeze-SAR (SqueeSAR) and Component Analysis and Selection SAR (CAE-SAR) based detectors - were all designed assuming the absence of decorrelation, i.e. they implement a Fully-Coherent Detection (FCD) scheme. Starting from the theoretical analysis available in the literature, in this work we derive a Partially-Coherent Detection (PCD) scheme able to cope with single and (unfiltered and filtered) multilook data. We compare, under a fixed false alarm level, FCD and PCD schemes on both simulated and real data associated to a X-Band COSMO-SkyMed interferometric dataset. The work aims to provides for the first time evidences on experimental data of the effect of weighting of complex interferometric pairs in the process of PS and DS detection. Presented results show that, accounting for scattering coherence according to well-known, albeit basic angular and temporal decorrelation models, may lead to improvements in the detection of PS and DS, at both full and reduced resolution.",
-        "keyPoints": [
-          "Partially coherent scatterer detection accounts for angular and temporal decorrelation in multitemporal differential InSAR.",
-          "Simulations and COSMO-SkyMed data show improved persistent and distributed scatterer detection, supporting monitoring of slow ground displacement."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3750404",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "SAR coherent-scatterer detection",
-        "onlineDate": "2026-11-04",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11774911.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "Model Uncertainty Quantification in Seafloor Topography from Satellite Altimetry-Derived Gravity",
-        "doi": "10.1109/tgrs.2026.3750154",
-        "authors": "Ziwei Deng, Xiaohui Liu, Ling Peng, Chao Wang",
-        "abstract": "For mapping high-precision seafloor topography, inverting bathymetry from satellite altimetry-derived gravity data offers a highly cost-effective approach. To assess the quality and reliability of a seafloor topographic map, it is essential to quantify the uncertainty in inverted bathymetry. Existing inversion methods for bathymetry implicitly assume that errors follow an idealized white noise distribution. However, this assumption may be violated due to the inherent complexity and variability of deep-sea topography, with inversion residuals exhibiting spatial heterogeneity that correlates with topographic undulations. Building on advances in interval prediction, i.e., conformal prediction (CP), this study suggests a new inference framework for seafloor topography that incorporates locally weighted inductive conformal prediction (LWICP) to quantify uncertainty in seafloor topography mapping. The most outstanding advantage of LWICP is that it is data-driven and introduces a local weighting strategy to address spatial heterogeneity in inversion residuals, enabling spatially adaptive uncertainty quantification for bathymetric point predictions from different inversion models. LWICP is applicable to various bathymetry inversion methods, including three primary methods demonstrated in this paper. Experiments across three deep-sea study areas with distinct geomorphological characteristics in the Western Pacific show that the proposed LWICP method achieves empirical coverage rates of 90.03%–92.01% and 95.04%–95.58% at nominal confidence levels of 0.90 and 0.95, respectively. Compared with the three baseline uncertainty quantification methods, LWICP reduces the average uncertainty by 24.01%–38.43%, while adaptively capturing the dependence of inversion uncertainty on topographic variability. The source code for the proposed LWICP method is publicly available at https://doi.org/10.5281/zenodo.22139793.",
-        "keyPoints": [
-          "Locally weighted conformal prediction provides spatially adaptive uncertainty for gravity-derived bathymetry, with coverage close to nominal 90% and 95% levels in three Western Pacific areas.",
-          "Compared with three baseline approaches, average uncertainty falls by 24.01%–38.43% while retaining its dependence on seafloor relief."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3750154",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Western Pacific",
-        "method": "Satellite gravity bathymetry; locally weighted conformal prediction",
-        "onlineDate": "2026-11-05",
-        "researchAreas": [
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "Fast Asymptotic Modeling of Remote Acoustic Reflections From TTI Reflectors in VTI Boreholes: Monopole Excitation",
-        "doi": "10.1109/tgrs.2026.3750643",
-        "authors": "Tian Lin, Jiaqi Xu, Hengshan Hu",
-        "abstract": "Acoustic remote-reflection logging is widely used for characterizing geological structures surrounding boreholes, but in anisotropic formations, reflected-wave propagation exhibits strong directional dependence and mode-coupling effects, and conventional numerical simulations become computationally expensive for large-scale remote-detection problems. Existing asymptotic studies mainly focus on isotropic or simplified anisotropic models, leaving a gap in fast analytical methods for reflections from tilted transversely isotropic (TTI) interfaces received in vertically transversely isotropic (VTI) boreholes. To address this, a high-frequency asymptotic method based on generalized ray theory and the method of steepest descent (MSD) is developed for remote reflections in VTI boreholes. Under far-field conditions, borehole radiation, interface reflection, and reflected-wave reentry are asymptotically treated via successive MSD approximations. Generalized ray theory with Snell’s law determines the reflection path, yielding a compact frequency-domain formulation that requires only a single inverse Fourier transform to obtain transient responses. Finite-difference simulations validate the asymptotic solution at the waveform level for TTI formations, demonstrating good agreement in reflected-wave arrivals and waveform characteristics under representative anisotropic conditions. The method is applied to the Mesaverde Group and Green River Formation to analyze remote reflection responses in realistic sedimentary environments.",
-        "keyPoints": [
-          "A generalized-ray asymptotic method models remote acoustic reflections from tilted anisotropic interfaces in vertically anisotropic boreholes.",
-          "Agreement with finite-difference simulations supports fast characterization of formations surrounding boreholes, with applications to Mesaverde and Green River sedimentary settings."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3750643",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Mesaverde Group; Green River Formation",
-        "method": "Borehole acoustics; anisotropic wave modeling",
-        "onlineDate": "2026-11-05",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11775856.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Multi-Parameter Seismic Petrophysical Inversion Constrained by Rock Physics Modeling in Tight Sandstone Gas Reservoirs",
-        "doi": "10.1109/tgrs.2026.3750947",
-        "authors": "Han Jin, Zhiqi Guo, Zhifang Yang, Danyu Zhao, Cai Liu",
-        "abstract": "Accurate estimation of petrophysical parameters is critical for characterizing tight sandstone gas reservoirs. However, the complex relationships between petrophysical attributes and frequency-dependent elastic behaviors pose considerable challenges to reliable seismic prediction. To tackle this problem, this study develops a rock-physics-constrained seismic petrophysical inversion framework for the quantitative estimation of multiple reservoir parameters. A key feature of the proposed method is the integration of a frequency-dependent rock physics model into the forward modeling operator of seismic inversion. This comprehensive model incorporates the effects of mineralogical composition, pore structure, and mixed fluid distribution, and computes low-frequency elastic properties to guarantee frequency consistency for seismic-band modeling. Additionally, a model-based workflow is adopted to estimate microcrack porosity and fluid-patch parameter from well log data. These calibrated parameters, together with well-log-derived clay content, porosity, gas saturation, and permeability, are utilized to build initial models via Kriging extrapolation for Bayesian stochastic nonlinear inversion. Synthetic tests under both noise-free and noisy scenarios verify that the proposed method can reliably estimate petrophysical parameters, with inverted results consistent with the true models. Field seismic data applications further demonstrate that the inverted results match well with logging measurements. Overall, the integration of frequency-dependent rock physics modeling and Bayesian stochastic nonlinear inversion enables robust and quantitative multi-parameter characterization of tight sandstone gas reservoirs.",
-        "keyPoints": [
-          "Frequency-dependent rock physics and Bayesian stochastic inversion jointly estimate multiple petrophysical parameters in tight sandstone gas reservoirs.",
-          "Synthetic and field tests recover parameters consistent with reference models and well logs, supporting quantitative reservoir characterization."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3750947",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "Seismic petrophysical inversion; rock physics",
-        "onlineDate": "2026-11-06",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780283.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Land-Ocean Transfer Learning for Global 1 Arc-Second DEM Super-Resolution",
-        "doi": "10.1109/tgrs.2026.3751156",
-        "authors": "Chaofan Yang, Chenhao Wu, Mingjun Yang, Bo Zhang, Danfeng Hong, Meng Zhang, Qi Wang, Xiaomeng Huang, Chenhu Huang, Haifeng Zhang",
-        "abstract": "High-resolution global digital elevation models (DEMs) are essential for coastal and marine research, yet publicly available global bathymetric DEMs remain limited to 15 arc-second resolution. Producing a seamless 1 arc-second global DEM is challenging because high-resolution marine DEM data are scarce and LR-HR DEM pairs often come from different elevation products. Unlike prior DEM super-resolution studies focused on regional or synthetic-degradation settings, we formulate global land–ocean reconstruction as real cross-product super-resolution and propose GSDEM, integrating land–ocean transfer learning with a Swin Transformer backbone, SimpleGate-based feed-forward design, and cascaded ×3 followed by ×5 reconstruction. GSDEM is pretrained on large-scale terrestrial DEMs and fine-tuned on coastal and marine DEMs to transfer terrain knowledge from land to ocean. Compared with marine-only training, land–ocean transfer learning reduces mean RMSE, MAE, and Slope RMSE by 18%, 19%, and 20%, respectively. Across ten spatially independent test regions, GSDEM achieves the lowest RMSE in all cases. Compared with representative CNN-, GAN-, and Transformer-based learning baselines, GSDEM reduces average RMSE, MAE, and Slope RMSE by 9%, 11%, and 12%, respectively, improves PSNR by up to 2.9 dB, and increases mean SSIM to 0.9985. Applying GSDEM to GEBCO 2025 generates GLOD-1s, a seamless global 1 arc-second land–ocean DEM of about 2.4 TB. ICESat-2 ATL24 validation yields an overall RMSE of 2.75 m, and NCEI trackline-based checks support stable deep-ocean reconstruction. GLOD-1s provides a high-resolution elevation baseline for global coastal and marine applications.",
-        "keyPoints": [
-          "Land–ocean transfer learning generates a global 1 arc-second DEM from GEBCO 2025 and reduces elevation errors relative to marine-only training.",
-          "Independent test regions and ICESat-2 validation support improved coastal and marine terrain reconstruction, providing a high-resolution global elevation baseline."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3751156",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Global land and ocean",
-        "method": "DEM super-resolution; transfer learning",
-        "onlineDate": "2026-11-06",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780260.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Time-Lapse Seismic Inversion Based on Ensemble Smoother with Multiple Data Assimilation and Probabilistic Pattern Transformation",
-        "doi": "10.1109/tgrs.2026.3751180",
-        "authors": "Bo Yu, Jialiang Xu, Songling Li, Yamei Cao, Shichao Wang, Bing Zhang",
-        "abstract": "Ensemble-based inversion integrates information on reservoir dynamics with time-lapse seismic data to quantify subsurface property changes, supporting reservoir monitoring and remaining oil prediction. However, the Gaussian prior representation commonly adopted in these frameworks may inadequately capture the non-Gaussian characteristics of reservoir-induced parameter changes, which can compromise inversion accuracy. To address this issue, a probabilistic pattern transformation approach is proposed and incorporated into a time-lapse seismic inversion framework based on the ensemble smoother with multiple data assimilation (ESMDA), yielding PT-ESMDA. Using time-lapse ESMDA (T-ESMDA) as its basic framework, PT-ESMDA estimates relative impedance differences from the baseline and monitor seismic datasets. The proposed transformation keeps the model parameters Gaussian-distributed during ensemble updating and restores their distribution to that constrained by well-log data or reservoir dynamics after assimilation. PT-ESMDA can effectively address the mismatch between the non-Gaussian distribution of parameter differences and the prior Gaussian assumption underlying the ensemble-based model updater, thereby improving the accuracy of ensemble-based inversion. Synthetic experiments and 3D field data tests demonstrate that PT-ESMDA provides inversion results that match reservoir dynamics better than those obtained using conventional T-ESMDA.",
-        "keyPoints": [
-          "Probabilistic pattern transformation improves ensemble-based time-lapse seismic inversion by reconciling non-Gaussian parameter changes with Gaussian assimilation updates.",
-          "Synthetic and 3D field tests better match reservoir dynamics than conventional ensemble smoothing, supporting monitoring of subsurface property changes."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3751180",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Method-focused",
-        "method": "Time-lapse seismic inversion; ensemble smoothing",
-        "onlineDate": "2026-11-06",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11780614.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "A Multi-track InSAR deformation field mosaicking algorithm incorporating external GNSS constraints and a robust Kalman filter for mining areas",
-        "doi": "10.1109/tgrs.2026.3751214",
-        "authors": "Shuangcheng Zhang, Jingtao Li, Ning Liu, Zhipeng Ren, Jinzhao Si, Fan Wen, Sijiezi Li, Shuai Gao",
-        "abstract": "Interferometric synthetic aperture radar (InSAR) enables precise deformation mapping and has been widely used in mining areas. However, its limited single-track/frame coverage necessitates multi-orbit/frame mosaicking, which introduces inconsistencies in reference frames, viewing geometries and noise. To address these issues, we have developed a multi-orbit deformation field mosaicking algorithm framework. This framework integrates coherence-weighted observations, external GNSS constraints and a robust Kalman filter. It is specifically designed to enhance robustness in regions characterised by large-gradient deformation and sparse GNSS coverage. Between March 2017 and December 2023, we processed 3,852 Sentinel-1 interferograms covering six frames over the northern Shaanxi mining area. The inter-frame relative observation equation was derived by averaging overlapping regions using coherence weighting. Time series data from GNSS stations were used as absolute constraints, and a leave-one-station-out cross-validation strategy was adopted. In each fold, two stations were used as constraints, while the remaining station was completely withheld for validation. The robust Kalman filter then estimated frame-wise systematic deviations, yielding a vertically unified deformation field with spatial continuity. Validation against nine overlapping zones and leave-one-station-out GNSS validation demonstrated that the proposed method reduces the root mean square error (RMSE) in overlapping areas by 30.7% and decreases the RMSE and mean absolute error (MAE) relative to GNSS measurements by 30% and 28% respectively. The 95% confidence intervals were obtained by bootstrap resampling. We further compared the Kalman filter with least-squares adjustment and analyzed the effect of orbital incidence-angle differences on multi-track InSAR, and we discuss the limitations of constant-bias correction. Results show that the Kalman filter preserves the absolute GNSS datum more effectively than least-squares adjustment and mitigates overlap inconsistencies, while pixel-wise incidence angles reduce geometry-induced discrepancies. These results confirm the suitability of the framework for large-scale, high-precision deformation monitoring and risk management in mining regions.",
-        "keyPoints": [
-          "GNSS-constrained robust Kalman filtering mosaics six InSAR frames over northern Shaanxi, reducing overlap RMSE by 30.7%.",
-          "Independent GNSS validation shows improved deformation accuracy and datum preservation, supporting large-scale monitoring of mining-induced ground motion."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3751214",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Northern Shaanxi, China",
-        "method": "InSAR; GNSS; robust Kalman filtering",
-        "onlineDate": "2026-11-06",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/4358825/11779521.pdf",
-        "pdfLinkSource": "crossref-ieee-vor-path-user-verified-pattern",
-        "researchAreas": [
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "In Situ Demonstration of Passive Radar Using HF Jovian Bursts as a Source for Echo Detection",
-        "doi": "10.1109/tgrs.2026.3751587",
-        "authors": "Thorsteinn Hanning Kristinsson, Sean T. Peters, Joana R. C. Voigt, Gregor Steinbrügge, Christopher W. Hamilton, Serina Diniega, Jonathan Williams, Gustavo Alfonso, Andrew Romero-Wolf",
-        "abstract": "We present a single-channel passive radar experiment observing a Jovian decametric radio burst and its reflection off a cliff at Dante’s View in Death Valley, California. The system setup uses a high-frequency (HF) band active dipole antenna and high-bandwidth software defined radio (SDR). We describe the prediction of suitable windows for Jovian burst observation, along with initial signal processing results of recorded signals to detect the reflection and measure the path difference time delay. We then use a geometric model to convert the delay time to a set of reflection points given the knowledge of Jupiter’s position in the sky and a digital elevation model (DEM) at the field site. Our results provide the first demonstration for using Jovian decametric radio bursts as a source for passive echo detection, which is a critical step toward developing a low-resource passive HF radar system for terrestrial and planetary radar missions. We highlight that this work is particularly relevant for passive sounding of Jupiter’s icy moons, where Jovian radio bursts represent a powerful illumination source for passive sounding and a dominant interferer for active HF radar systems.",
-        "keyPoints": [
-          "A single-channel field experiment detects a Jovian radio burst reflected from a Death Valley cliff and measures the reflected-path time delay.",
-          "Combining the delay with Jupiter’s position and a terrain model constrains reflection points, demonstrating a low-resource passive HF radar concept for terrestrial and planetary use."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3751587",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Dante’s View, Death Valley, California",
-        "method": "Passive HF radar; Jovian decametric illumination",
-        "onlineDate": "2026-11-09",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "A Two-Stage Airborne Vector Gravimetry Method Based on Error Decoupling and Frequency-Division Correction",
-        "doi": "10.1109/tgrs.2026.3751811",
-        "authors": "Wenkai Xiang, Shaokun Cai, Zhiming Xiong, Guowei Pan, Juliang Cao, Ruihang Yu, Meiping Wu",
-        "abstract": "High-precision gravity vector data are essential for geological structure interpretation and resource exploration. Strapdown airborne vector gravimetry is the mainstream technique for efficient medium-to-high frequency gravity field acquisition. However, closed-loop coupling between horizontal gravity disturbance and attitude error has long constrained its horizontal accuracy. To tackle this limitation, we deduce the multi-source error propagation law of strapdown gravity vector measurement, and quantitative analysis confirms closed-loop coupling as the core factor degrading horizontal precision. On this basis, we propose a two-stage airborne vector gravimetry method based on error decoupling and frequency-division correction. In the error decoupling stage, we design a gyro-standalone attitude update (GSAU) framework to isolate the reverse error transmission channel where gravity disturbances contaminate attitude computation, achieving mechanistic decoupling between attitude errors and gravity signals. In the error correction stage, a tapered-band division complementary filtering (TBDCF) module is constructed for frequency-division correction, which suppresses Gibbs ringing artifacts induced by traditional frequency-domain correction and realizes measured gravity data calibration constrained by EGM2008. Airborne gravimetry experiments show that at 3.6 km half-wavelength resolution, the internal consistency accuracies reach 0.77, 0.92 and 0.45 mGal for east, north and upward components respectively. Relative to the conventional scheme, horizontal and upward internal consistency accuracy gains exceed 66% and 33%, respectively. Requiring only mechanism-level optimization and algorithmic improvements, the method needs no extra hardware and integrates directly into existing strapdown airborne gravimetry systems.",
-        "keyPoints": [
-          "Two-stage airborne vector gravimetry decouples attitude and gravity errors and applies frequency-division correction, achieving 0.77, 0.92 and 0.45 mGal component consistency at 3.6 km half-wavelength.",
-          "Internal consistency improves by over 66% horizontally and 33% vertically relative to the conventional scheme, without requiring additional hardware."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3751811",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Airborne survey",
-        "method": "Strapdown vector gravimetry; gyro-standalone attitude update; complementary filtering",
-        "onlineDate": "2026-11-09",
-        "researchAreas": [
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "GlaTMNet: A Universal Frequency-Aware State Space Model for High-Precision Glacier Mapping",
-        "doi": "10.1109/tgrs.2026.3752172",
-        "authors": "Fawei Kang, Xin Luo, Zhaofeng Deng",
-        "abstract": "Glaciers serve as critical indicators of climate change and as major natural freshwater reservoirs. High-precision glacier mapping is essential for assessing the climate impacts and safeguarding water resources. However, accurate glacier mapping remains challenging in complex mountainous environments. The presence of supraglacial debris, seasonal snow, glacial lakes, and floating thin ice severely complicates glacier identification, thereby significantly degrading mapping accuracy. In addition, existing deep learning approaches often generalize poorly across heterogeneous topography and multi-source satellite imagery. This vulnerability primarily arises because they over-rely on localized spatial features while underutilizing informative frequency-domain representations and failing to model the long-range spatial dependencies needed for robust, transferable feature extraction. To address these limitations, we propose a Glacier Twin-Mamba Network (GlaTMNet) for precise glacier delineation by integrating global contextual modeling with local feature extraction. Specifically, to overcome the trade-off between semantic integrity and boundary crispness, GlaTMNet innovates a frequency-aware bidirectional feature fusion strategy. Moving beyond conventional spatial models, it explicitly decouples hierarchical features in the frequency domain. This interactive two-way exchange leverages global semantics to maintain glacier continuity, while using high-frequency details to sharply delineate complex boundaries. Furthermore, to facilitate robust learning of glacier characteristics across diverse regions and satellite sensors, we construct a high-quality, multi-source glacier benchmark dataset using Landsat 5/7/8/9 and Sentinel-2 imagery. Extensive experiments on this benchmark dataset demonstrate that GlaTMNet achieves a state-of-the-art mean Intersection over Union (mIoU) of 97.07%. Compared to existing mainstream deep learning methods, the proposed network exhibits superior segmentation accuracy and robust performance. Notably, GlaTMNet demonstrates remarkable capability in highly complex terrain, effectively mitigating misclassifications induced by terrain shadows and successfully distinguishing glaciers from challenging background classes such as glacial lakes and floating thin ice. Ablation studies quantitatively confirm that incorporating a Digital Elevation Model (DEM) yields a substantial mIoU improvement of 2.48%, particularly in refining ambiguous ice boundaries. Overall, these results highlight GlaTMNet’s strong potential for accurate, large-scale glacier inventories across diverse and challenging mountainous environments.",
-        "keyPoints": [
-          "GlaTMNet combines global context and frequency-aware feature fusion to map glaciers, achieving 97.07% mean intersection over union on a multisensor benchmark.",
-          "Adding elevation data improves mean intersection over union by 2.48%, supporting glacier inventories in complex mountainous terrain."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3752172",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "",
-        "method": "Frequency-aware Twin-Mamba segmentation of Landsat and Sentinel-2 imagery",
-        "onlineDate": "2026-11-10",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Multi-frequency microwave radiometry for estimation of the soil moisture profile: A machine learning approach",
-        "doi": "10.1109/tgrs.2026.3752543",
-        "authors": "Foad Brakhasi, Jeffrey P. Walker, Jasmeet Judge, Pang-Wei Liu, Xiaoji Shen, Nan Ye, Xiaoling Wu, In-Young Yeo, Richa Prajapati, Edward Kim, Yann Kerr, Thomas Jackson",
-        "abstract": "L- and P-band radiometry have different emission depths, potentially providing important information on the soil moisture profile. The performance of four machine learning algorithms, including Random Forest (RF), eXtreme Gradient Boosting (XGBoost), Support Vector Regression (SVR), and Deep Learning (DL), were compared for estimating the soil moisture profile using combined L- and P-band radiometry observations obtained during a long-term (2017-2021) tower-based experiment in Australia. The soil moisture profile was estimated using i) a second-order polynomial, parameterized by its three coefficients (Pn2), and ii) a Layer-Wise Sequential (LWS) approach, estimating soil moisture at each of the twelve depth intervals in sequence. Results showed that the RF and XGBoost consistently outperformed SVR and DL algorithms, achieving maximum cross-validated r² values of 0.60 (RF) and 0.59 (XGBoost) for Pn2, and 0.66 (RF) and 0.67 (XGBoost) for LWS. Feature importance analysis revealed a clear depth dependency: when trained across all land cover conditions (bare soil, grass, wheat, and corn) simultaneously, L-band Brightness Temperature (TB) was the leading predictor for shallow layers (0–10 cm), with P-band TB and Normalized Difference Vegetation Index (NDVI) also contributing strongly; however, when models were fitted separately for each land cover type, P-band TB consistently emerged as the leading feature under bare soil, grass, and wheat, while NDVI (an indicator of vegetation water content) and its derived vegetation indices became dominant under corn. At deeper layers, the sequentially propagated soil moisture estimates from shallower layers became the primary predictors, confirming the complementary roles of L- and P-band across different surface conditions and soil depth ranges. Independent testing further showed that the RF algorithm with the LWS method outperformed other algorithms and functions, achieving an average soil moisture estimation depth of ~30 cm with a root mean square error (RMSE) of less than 0.04 m3/m3and correlation (R) of 0.82. Thus, this study has demonstrated that machine learning algorithms can be employed as an alternative to complex passive microwave emission models for estimating the soil moisture profile using combined L- and P-band radiometry.",
-        "keyPoints": [
-          "Combined L- and P-band radiometry with layer-wise random-forest estimation retrieves soil-moisture profiles to about 30 cm, with independent-test RMSE below 0.04 m³/m³ and correlation 0.82.",
-          "Predictor importance varies with depth and land cover, showing complementary microwave-band sensitivity and offering an alternative to complex passive-emission models."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3752543",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Australia",
-        "method": "L- and P-band microwave radiometry; random-forest soil-moisture inversion",
-        "onlineDate": "2026-11-11",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Theoretical Bounds on Detectability of Tunnel-Induced Subsidence using SBAS-InSAR",
-        "doi": "10.1109/tgrs.2026.3752975",
-        "authors": "Lakshmi Annamalai, Imran Ahmed Syed, Bishwajit Sharma, Arshad Jamal",
-        "abstract": "Tunnel-induced ground subsidence can progressively compromise overlying infrastructure, making reliable monitoring essential for urban risk management. Although SBAS-InSAR enables wide-area, millimeter-level deformation monitoring, its ability to detect tunnel-induced settlement is fundamentally limited by interferometric phase noise, coherence, sensor resolution, and tunnel geometry. Existing studies are largelyposterior, demonstrating detection after deformation has been observed, with limited capability fora priorifeasibility assessment. This article develops a theoretical framework that establishes closed-form detectability limits for tunnel-induced subsidence under SBAS-InSAR. By coupling Peck’s settlement model with a Cramér– Rao bound on interferometric phase variance and the SBAS inversion geometry, analytical expressions are derived for the minimum detectable tunnel length, width, and depth, as well as the maximum detectable depth, as functions of radar wavelength, spatial resolution, coherence, and soil properties. The bounds are evaluated across five radar bands (P, L, S, C, and X) and corroborated through SBAS time-series simulations, which show close agreement with the predicted thresholds. A Sentinel-1 case study over the Dangjin tunnel construction site in South Korea provides a relative, field-based illustration of the coherence-dependent detectability mechanism. The proposed framework delineates the blind zones of SBAS-InSAR and enablesa prioriassessment of monitoring feasibility, providing a principled basis for sensor selection, acquisition planning, and monitoring-cost optimization.",
-        "keyPoints": [
-          "Coupling a settlement model, phase-noise bounds and SBAS geometry yields analytical detectability limits for tunnel-induced subsidence, corroborated by time-series simulations.",
-          "A Sentinel-1 tunnel case illustrates coherence-dependent detection; the framework identifies monitoring blind zones and supports sensor selection before construction."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3752975",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Dangjin, South Korea",
-        "method": "SBAS-InSAR; Peck settlement model; Cramér–Rao bounds",
-        "onlineDate": "2026-11-12",
-        "researchAreas": [
-          "geodesy-crustal-deformation"
-        ]
-      },
-      {
-        "title": "A Curvilinear-Grid Eikonal Framework for Passive Seismic Source Location in Anisotropic Media: Theory and Numerical Validation",
-        "doi": "10.1109/tgrs.2026.3753029",
-        "authors": "Xiaole Zhou, Haiqiang Lan, Gaoshan Guo",
-        "abstract": "Accurate localization of passive seismic sources is important for geophysical applications such as reservoir characterization and seismic-hazard assessment. Traveltime-based location methods are widely used for this purpose, but their accuracy can be significantly affected by complex surface topography and seismic anisotropy, which alter seismic traveltimes and may lead to biased source parameters when these effects are neglected or inadequately represented. To address this issue, we develop a passive-source location framework based on a topography-dependent eikonal equation formulated for anisotropic media on boundary-conforming curvilinear grids. The hypocenter is determined by globally minimizing a stationpair double-difference traveltime objective function, in which the origin time is eliminated, and the origin time is subsequently estimated from the absolute-traveltime residuals with the hypocenter fixed. Synthetic experiments involving complex topography and anisotropy are conducted to evaluate the accuracy, computational performance, and sensitivity of the method to observational and modeling errors. The results show that the proposed framework provides accurate hypocenter and origin-time estimates under various model configurations, whereas neglecting topographic or anisotropic effects can produce systematic biases in the estimated source parameters. The proposed method provides an effective traveltime-based approach for passive-source location in complex topographic and anisotropic media.",
-        "keyPoints": [
-          "A boundary-conforming anisotropic eikonal framework locates passive seismic sources by minimizing station-pair double-difference traveltimes, then estimates origin time separately.",
-          "Synthetic tests recover accurate source parameters across complex models and show systematic location biases when topography or anisotropy is neglected."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3753029",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Synthetic topographic and anisotropic models",
-        "method": "Curvilinear-grid eikonal modeling; double-difference source location",
-        "onlineDate": "2026-11-12",
-        "volume": "64",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11793746.pdf",
-        "pdfLinkSource": "crossref-pdf",
-        "researchAreas": [
-          "seismology-earthquakes"
-        ]
-      },
-      {
-        "title": "Deep Learning Inversion for Electrical Resistivity Tomography with Dynamic Hybrid Supervision",
-        "doi": "10.1109/tgrs.2026.3753294",
-        "authors": "Weixin Zhang, Yafei Wang, Guanqun Zhou, Yongxin Gao, Shengzhe Si, Yong Xu, Fangkun Zheng, Jinsuo Liu, Ya Dong",
-        "abstract": "Karst development can induce roof instability, differential settlement, and soil cave collapse, challenging cross‑river bridge foundations. Electrical resistivity tomography (ERT), a method sensitive to groundwater, is a key geophysical technique for detecting karst zones. Inversion of the subsurface electrical structure remains ill-posed and unstable. Deep learning has been widely adopted for such inverse problems due to its strong nonlinear mapping capabilities. However, data-driven supervised training is the current mainstream approach. It relies on large amounts of labeled data. Inversion and generalization are limited by sample diversity, while physical information in apparent resistivity remains unexploited. Although physics-driven iterative methods, such as the Gauss-Newton method, ignore the graphical information in apparent resistivity, they are strongly constrained by physics and naturally complement supervised training. To this end, we propose a dynamic hybrid training strategy based on knowledge distillation, a hybrid loss function, and a dynamic intervention scheme. First, a high-capacity U-Net with residual blocks was constructed as the inversion network. Second, the Gauss-Newton method is used to construct the physical supervision loss function, applied as a soft constraint with dynamic intervention, so that the network can simultaneously learn the apparent resistivity mapping information and the underlying physical law information from the database. Numerical simulations and field tests show that the hybrid supervised training method improves the imaging precision of anomalies and the fit to observed data. It represents a promising hybrid supervised training approach for resistivity inversion networks.",
-        "keyPoints": [
-          "Dynamic hybrid supervision combines residual U-Net inversion with Gauss–Newton physical constraints and knowledge distillation for electrical resistivity tomography.",
-          "Numerical and field tests improve anomaly imaging and observed-data fit, supporting subsurface characterization where karst threatens bridge foundations."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3753294",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Karst-bearing bridge foundations",
-        "method": "Electrical resistivity tomography; dynamic hybrid supervision; Gauss–Newton constraints",
-        "onlineDate": "2026-11-12",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Three-Dimensional Parallel Inversion of Controlled-Source Electromagnetic Data Using Dual Unstructured Meshes",
-        "doi": "10.1109/tgrs.2026.3753473",
-        "authors": "Yixin Ye, Ruodan Yang, Zhixin Liu, Shengping Gong, Chaofeng Wu",
-        "abstract": "Three-dimensional (3-D) numerical inversion of controlled-source electromagnetic (CSEM) data is the current trend for geophysical prospecting. In this paper, we propose a 3-D parallel inversion approach for CSEM data based on dual unstructured meshes. The forward modeling is employed using an unstructured finite element method, while the inversion problem is solved using the computationally efficient limited-memory Broyden–Fletcher–Goldfarb–Shanno (L-BFGS) method, which employs the reciprocity theorem to compute the sensitivity. This paper adopts dual unstructured meshes for forward and inverse modeling separately. The inversion mesh is used for discretizing model parameters. The forward mesh is locally refined from the inversion mesh based on frequency, field source, receiver positions, and the distance between elements and these points. This dual-mesh strategy reduces singularities at source positions and improves modeling accuracy at receiver positions without increasing the number of inversion parameters, thereby enhancing the inversion efficiency and flexibility of CSEM data with multi-sources and multi-frequencies. Subsequently, an MPI-based parallel strategy is implemented to enhance computational efficiency. The convergence and reliability of the proposed algorithm are validated through single anomaly model, basin model and complex model cases. It is further applied to field data in Karamay region in Xinjiang Province, China, to test its applicability. Results demonstrate that the algorithm exhibits a certain degree of noise resistance and good reliability, further validating its practicality and robustness.",
-        "keyPoints": [
-          "Dual unstructured meshes separate forward discretization from inversion parameters, while L-BFGS optimization and MPI parallelization improve 3-D controlled-source electromagnetic inversion.",
-          "Synthetic anomaly and basin tests and Karamay field data demonstrate reliable recovery and noise resistance without expanding the parameter set for local forward-mesh refinement."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3753473",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Karamay, Xinjiang, China",
-        "method": "3-D controlled-source electromagnetic inversion; finite elements; MPI parallelization",
-        "onlineDate": "2026-11-12",
-        "volume": "64",
-        "pdfLink": "https://ieeexplore.ieee.org/ielx8/36/11333908/11793745.pdf",
-        "pdfLinkSource": "crossref-pdf",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Seismic Blind Deconvolution Based on Nested EM-SMC Algorithm",
-        "doi": "10.1109/tgrs.2026.3753511",
-        "authors": "Dokku Tejaswi, Nakka Shekhar, Anup Kumar Mandpura, Sunil Chinnadurai, Karthikeyan Elumalai",
-        "abstract": "Seismic blind deconvolution is an ill-posed problem due to unknown source wavelet and reflectivity sequence. In this work, we propose a nested blind deconvolution method, which combines both Expectation-Maximization (EM) and Sequential Monte Carlo (SMC) method for simultaneous estimation of both wavelet and reflectivity sequence. In the proposed work, we initially assume priors for wavelet, reflectivity sequence, and noise. The EM method estimates hyperparameters of assumed priors. Meanwhile, SMC estimates posterior distributions by leveraging prior distributions within a Bayesian inference method. The proposed method is applied on synthetic, field, and well-log datasets for deconvolution. Quantitative metrics like Signal-to-Noise Ratio (SNR), Mean Square Error (MSE), and Structural Similarity Index Measure (SSIM) are used to evaluate the proposed method. Results indicate that the proposed method accurately estimates the wavelet and reflectivity sequence when applied to synthetic dataset, field dataset, and well-log datasets.",
-        "keyPoints": [
-          "A nested expectation-maximization and sequential Monte Carlo method jointly estimates seismic source wavelets and reflectivity sequences within a Bayesian framework.",
-          "Synthetic, field and well-log tests show accurate wavelet and reflectivity estimates, addressing the coupled unknowns that make blind deconvolution ill posed."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3753511",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Synthetic, field and well-log datasets",
-        "method": "Seismic blind deconvolution; expectation-maximization; sequential Monte Carlo",
-        "onlineDate": "2026-11-12",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Space-time adaptive 3-D forward modeling algorithm for semi-airborne transient electromagnetic method with IP effect",
-        "doi": "10.1109/tgrs.2026.3753615",
-        "authors": "Peihang Xie, Yanfu Qi, Yuhui Zhao, Chenchen Shu, Shuangyan Yang, Hui Chen",
-        "abstract": "The coupling between the induced polarization (IP) effect and electromagnetic induction significantly complicates the semi-airborne transient electromagnetic (TEM) diffusion process, leading to substantial distortion of the observed responses. High-precision 3-D forward modeling of IP effects imposes stringent requirements on mesh quality and time-step discretization. Traditional manual mesh generation and time-step discretization methods rely heavily on empirical judgment, which is subjective and requires a high level of user expertise, thereby seriously restricting the popularization and application of 3-D forward modeling technology. To address this limitation, we develop a 3-D forward modeling algorithm based on the space-time adaptive finite-element method. This algorithm requires only a very coarse initial mesh and time step, and subsequently employs the adaptive strategy to simultaneously refine the spatial mesh and time step to obtain high‑accuracy forward modeling results. To some extent, this reduces the dependence on prior experience and improves the usability of the algorithm. First, the Caputo fractional derivative is introduced to incorporate the Cole-Cole model into the time-domain finite-element governing equations, enabling 3-D simulation of semi-airborne TEM responses with IP effects directly in the time domain. To alleviate the storage requirement and computational burden arising from the memory-dependent nature of the fractional derivative, the sum-of-exponentials (SOE) approximation is adopted. A space-time adaptive optimization strategy is established. A temporal posterior error is defined based on the continuity of observation data over time, while a spatially weighted hybrid posterior error is derived from the continuities of tangential magnetic fields and normal current densities. These error indicators are used to guide the automatic local refinement of time steps and mesh cells, achieving synchronous space-time optimization. Finally, the effectiveness of the proposed algorithm is validated using a polarizable half-space model and polarizable anomalous body models with topography. Numerical results demonstrate the validity of the proposed method. This method offers an effective path for high‑accuracy 3-D forward modeling of complex polarizable geological models. It also exhibits good user‑friendliness, and is expected to effectively promote the practical application of 3-D forward modeling techniques.",
-        "keyPoints": [
-          "A space-time adaptive finite-element algorithm models semi-airborne transient electromagnetic responses with induced polarization, refining meshes and time steps from coarse inputs.",
-          "Tests on polarizable half-space and topographic anomaly models validate the method, reducing dependence on manual discretization expertise."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3753615",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "",
-        "method": "Space-time adaptive finite-element transient electromagnetic modeling",
-        "onlineDate": "2026-11-16",
-        "researchAreas": [
-          "geomagnetism-em-applied-geophysics"
-        ]
-      },
-      {
-        "title": "Stepwise Azimuthal Seismic Inversion for Fracture Prediction in Orthorhombic Media based on Modified Reflection Coefficient",
-        "doi": "10.1109/tgrs.2026.3754088",
-        "authors": "Bing Wang, Xingyao Yin, Zhengqian Ma, Kun Lang, Liangyi Deng, Kun Li",
-        "abstract": "Media with orthorhombic symmetry are widely prevalent in nature. The inversion of anisotropic parameters in orthorhombic media is essential for reservoir identification, reserve estimation, and development plan optimization, playing a fundamental role in hydrocarbon exploration. However, due to the large number of parameters involved and the significant differences in their contributions to the reflection coefficients, multi-parameter simultaneous inversion in orthorhombic anisotropic media is generally ill-posed and unstable. To address this issue, a modified PP-wave reflection coefficient approximation is derived, and a stepwise azimuthal seismic inversion is proposed. Firstly, to reduce the number of inversion parameters and to minimize the variations in their contribution to the reflection coefficients, a novel reflection coefficient approximation for orthorhombic anisotropic media, dependent on only five parameters, is derived using a parameter-combination strategy. Mathematical experiments confirm the sufficient accuracy of the proposed equation, in which all parameters are physically well-defined and exhibit comparable contributions. Based on the rock-physical relationships among these parameters, fracture detection can be effectively conducted. Also, by exploiting the distinct variation patterns of parameter contributions across different symmetry planes, the reflection coefficient can be decomposed into an isotropic background and components associated with different symmetries, leading to a stepwise azimuthal seismic inversion approach. Ultimately, each step of the inversion is implemented within a Bayesian framework by leveraging a Gaussian prior model. Application of both synthetic and field seismic data demonstrate the superior stability and feasibility of the proposed stepwise inversion method compared with conventional multi-parameters simultaneous inversion.",
-        "keyPoints": [
-          "A five-parameter PP-wave reflection approximation enables stepwise azimuthal inversion for fractures in orthorhombic media.",
-          "Synthetic and field seismic tests show greater stability than simultaneous multiparameter inversion, supporting fracture characterization in reservoirs."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3754088",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "",
-        "method": "Bayesian stepwise azimuthal seismic inversion",
-        "onlineDate": "2026-11-16",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Viscoacoustic Least-Squares Reverse-Time Migration Using Wasserstein-2 Distance Objective Function",
-        "doi": "10.1109/tgrs.2026.3754461",
-        "authors": "Jihang Han, Hui Zhou, Mingkun Zhang, Hanming Chen, Lingqian Wang",
-        "abstract": "Least-squares reverse-time migration (LSRTM) has become an advanced technology for imaging complex subsurface structures because it can provide migration image with higher resolution and more balanced amplitude than conventional reverse-time migration (RTM). However, the absorption and attenuation characteristics of the subsurface media will lead to the amplitude attenuation and phase dispersion of the seismic wavefield, resulting in inaccurate reflectivity profile obtained by LSRTM. In addition, since LSRTM is a linear inversion method based on the weak scattering assumption, its migration imaging results usually have high background model dependence. The traditional LSRTM is based on theL2norm as the objective function. When the background model is poor, the inverted result is easy to fall into local minimum. To alleviate these issues, we propose a data-domain viscoacoustic LSRTM (QLSRTM) algorithm based on one-dimensional (1D) Wasserstein-2 (W2) distance objective function. In particular, we use the decoupled constantQfractional Laplace viscoacoustic wave equation to describe the attenuation effect of the subsurface, and reduce the dependence of the LSRTM on the background model by using theW2distance objective function with better convexity. Since theW2distance in the optimal transport theory has better convexity than theL2norm, it can better avoid the inversion falling into local minimum. In this paper, we perform non-negative normalization preprocessing on seismic data to meet the requirements of the optimal transport distance for data. We verify the effectiveness and practicability of the proposed strategy by numerical tests of synthetic and field data. The migration results show that even in the case of poor background model,W2-based QLSRTM can effectively compensate the attenuation effect, improve the resolution, and suppress the migration artifacts in the inversed reflectivity profile.",
-        "keyPoints": [
-          "Viscoacoustic least-squares reverse-time migration uses a Wasserstein-2 objective to compensate attenuation and reduce dependence on the background velocity model.",
-          "Synthetic and field tests show improved resolution and fewer imaging artifacts even with poor background models."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3754461",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "",
-        "method": "Wasserstein-2 viscoacoustic least-squares reverse-time migration",
-        "onlineDate": "2026-11-16",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Adjoint-Gradient Representation Learning for Seismic Velocity Inversion",
-        "doi": "10.1109/tgrs.2026.3755173",
-        "authors": "Zhijun Ma, Xiangbo Gong, Xiaofeng Yi, Zhuo Xu, Bin Hu",
-        "abstract": "Seismic velocity model building is fundamental to high quality imaging and reservoir characterization. Conventional full waveform inversion updates the model using the adjoint gradient of the data misfit, but this gradient is often distorted by limited acquisition aperture, uneven illumination, and complex wave propagation. Its conversion into an effective update therefore relies on empirical preconditioning, regularization, and optimization strategies. In contrast, deep learning methods that directly infer velocity models from seismic records may not explicitly incorporate wave-equation constraints, potentially limiting their generalization capability and physical reliability. To address these issues, this paper proposes an adjoint-gradient representation learning network, termed AGR-Net, which incorporates physical sensitivity information from conventional inversion into data-driven velocity prediction. For a given initial model, multi-shot forward modeling computes the misfit between synthetic and observed records, and automatic differentiation obtains the discrete adjoint gradient of each shot misfit with respect to the velocity model. The multi-shot gradients are fused along the channel dimension and fed into an improved U-Net to learn the nonlinear mapping from gradient representations to velocity perturbations, and the final model is obtained through residual updating. The adjoint gradient encodes the physical relationship among observed data, the initial model, and the wave equation, providing physically meaningful representations for the network to learn effective velocity perturbations. Tests on synthetic salt dome models and the SEG/EAGE benchmark salt model show that AGR-Net outperforms existing methods, including multiscale full waveform inversion, in velocity amplitude recovery, interface delineation, and structural reconstruction. Field application to seismic data from the Songliao Basin, China, further demonstrates its potential for real observations.",
-        "keyPoints": [
-          "AGR-Net maps wave-equation adjoint gradients to velocity perturbations, outperforming comparison methods on synthetic salt models in amplitude and structural recovery.",
-          "Application to Songliao Basin seismic data demonstrates potential for field velocity-model building with physically informed network inputs."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3755173",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Songliao Basin, China",
-        "method": "Adjoint-gradient representation learning for seismic velocity inversion",
-        "onlineDate": "2026-11-18",
-        "researchAreas": [
-          "earth-interior-rock-physics"
-        ]
-      },
-      {
-        "title": "Deep Learning Inversion in the Laplace domain: An Integrated Workflow for Real Data",
-        "doi": "10.1109/tgrs.2026.3755205",
-        "authors": "Jun Hyeon Jo, Wansoo Ha",
-        "abstract": "Deep-learning-based seismic inversion has been introduced to overcome inherent limitations of conventional full waveform inversion, and numerous advanced deep learning techniques have been explored to complement or replace traditional approaches. However, most studies have demonstrated the superiority of deep-learning-based seismic inversion over full waveform inversion using synthetic data, whereas applications to field data remain relatively limited. Moreover, although considerable effort has been devoted to noise suppression and removal, studies that explicitly address source estimation are still scarce. In this article, we present a deep-learning-based seismic inversion framework in the Laplace domain, specifically designed as an integrated workflow for real-data applications. The proposed framework integrates essential procedures for field data processing, including noise handling and source estimation in the Laplace domain. This approach provides several distinct advantages over its time- and frequency-domain counterparts: it is robust to both cycle skipping and the absence of low-frequency components in field data, and it yields reliable inversion results with favorable computational efficiency. Furthermore, unlike the time and frequency domains, the Laplace domain accounts solely for the amplitude parameters of the source wavelet, thereby simplifying the denoising and source estimation processes. The workflow uses an improved network within transfer-learning-based network parameterization. For the Gulf of Mexico field data, it achieves lower data misfits than conventional Laplace-domain inversion under the same preprocessing conditions, with migration and common-image-gather analyses providing additional evidence of improved local migration-velocity consistency.",
-        "keyPoints": [
-          "A Laplace-domain deep-learning workflow combines seismic inversion, noise handling and source estimation while addressing cycle skipping and missing low frequencies.",
-          "Gulf of Mexico field data yield lower misfits than conventional Laplace-domain inversion, with migration analyses supporting improved local velocity consistency."
-        ],
-        "keyPointsSource": "ai-generated",
-        "link": "https://doi.org/10.1109/tgrs.2026.3755205",
-        "journal": "IEEE Transactions on Geoscience and Remote Sensing",
-        "region": "Gulf of Mexico",
-        "method": "Laplace-domain deep-learning seismic inversion and source estimation",
-        "onlineDate": "2026-11-19",
-        "researchAreas": [
           "earth-interior-rock-physics"
         ]
       }
@@ -17937,6 +19335,8 @@ const reports = [
         "region": "FAMOUS segment, Mid-Atlantic Ridge",
         "method": "Mid-ocean-ridge olivine petrology and thermodynamic modeling",
         "onlineDate": "2026-08-18",
+        "pdfLink": "https://www.nature.com/articles/s43247-026-03908-y.pdf",
+        "pdfLinkSource": "crossref-pdf",
         "researchAreas": [
           "tectonics-geodynamics",
           "volcanology-magmatism-geothermal"
